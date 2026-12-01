@@ -1,75 +1,89 @@
-# React + TypeScript + Vite
+# Planet Crafter Guide
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Encyclopédie et planificateur de progression pour le jeu **The Planet Crafter** (Miju Games).
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Certaines ressources n'existent que sur une seule planète ou lune . Le guide remonte l'arbre des recettes jusqu'aux matières premières pour indiquer quelles planètes visiter avant de pouvoir construire un bâtiment.
 
-## React Compiler
+> 🚧 Projet en cours de développement.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Fonctionnalités
 
-## Expanding the ESLint configuration
+| Fonctionnalité | Statut |
+| --- | --- |
+| Fiches des planètes et lunes (accès, DLC, ressources exclusives) | ✅ |
+| Encyclopédie avec recherche et filtre par planète | 🚧 |
+| Extraction des icônes depuis les fichiers du jeu | 🚧 |
+| Extraction des recettes depuis les fichiers du jeu | ⏳ |
+| Calcul des planètes nécessaires pour fabriquer un objet | 🚧 |
+| Checklist de progression sauvegardée dans le navigateur | ⏳ |
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Stack technique
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- [React](https://react.dev) + [TypeScript](https://www.typescriptlang.org)
+- [Vite](https://vite.dev)
+- [React Router](https://reactrouter.com)
+- Données statiques en JSON (aucun back-end)
+- Scripts Node.js pour transformer les données extraites du jeu
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Installation
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Prérequis : Node.js 20 ou plus récent.
 
+```bash
+git clone https://github.com/<ton-pseudo>/planet-crafter-guide.git
+cd planet-crafter-guide
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Scripts disponibles :
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+| Commande | Rôle |
+| --- | --- |
+| `npm run dev` | Serveur de développement |
+| `npm run build` | Build de production dans `dist/` |
+| `npm run preview` | Prévisualise le build |
+| `npm run lint` | Analyse du code |
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Structure du projet
 
 ```
+├── docs/                 # documentation (extraction des données, sources)
+├── scripts/              # scripts Node : extraction et transformation des données du jeu
+├── extraction/           # export brut du jeu (non versionné)
+├── public/images/game/   # icônes extraites du jeu (non versionnées)
+└── src/
+    ├── types/            # modèle de données (Planet, Item, Recipe)
+    ├── data/             # données du jeu en JSON + chargement et contrôle d'intégrité
+    ├── lib/              # logique métier pure, sans React (calcul des dépendances)
+    ├── components/       # composants réutilisables
+    └── pages/            # une page par route
+```
+
+`src/lib/` ne dépend pas de React : la logique de calcul peut ainsi être testée indépendamment de l'interface.
+
+## Données du jeu
+
+Les données (objets, recettes, icônes) viennent directement des fichiers du jeu, et pas d'un site tiers.
+
+**Les fichiers du jeu ne sont pas inclus dans ce dépôt.** Pour obtenir les icônes, il faut posséder le jeu et les extraire soi-même :
+
+1. Télécharger [AssetRipper](https://github.com/AssetRipper/AssetRipper) et lancer `AssetRipper.GUI.Free.exe`.
+2. Ouvrir l'interface dans le navigateur (adresse affichée dans la console).
+3. **File → Open Folder** : sélectionner le dossier `Planet Crafter_Data` du jeu (Steam → clic droit sur le jeu → Gérer → Parcourir les fichiers locaux).
+4. **Export → Exporter tous les fichiers → Exporter le projet Unity**, vers le dossier `extraction/` du projet.
+5. Repérer les icônes :
+   ```bash
+   node scripts/find-icons.mjs extraction
+   ```
+   Puis ouvrir `extraction/_icons/index.html` dans le navigateur.
+
+Pour vérifier la cohérence des données, on peut les comparer avec [PinDrop](https://pindrop.gg/planet-crafter), une base construite elle aussi à partir des fichiers du jeu.
+
+## Avertissement
+
+Projet de fan, non officiel et non commercial, **sans lien avec Miju Games**.
+*The Planet Crafter*, ses noms, ses visuels et ses données sont la propriété de [Miju Games](https://mijugames.com).
+Le code source de ce dépôt ne contient aucun fichier du jeu.
+
