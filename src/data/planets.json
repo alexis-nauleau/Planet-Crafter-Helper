@@ -1,0 +1,64 @@
+[
+  {
+    "id": "prime",
+    "name": "Prime",
+    "type": "planet",
+    "dlc": false,
+    "color": "#f9750c",
+    "access": { "kind": "start" },
+    "exclusiveResources": [],
+    "notes": "Planète du jeu de base."
+  },
+  {
+    "id": "humble",
+    "name": "Humble",
+    "type": "planet",
+    "dlc": true,
+    "color": "#7fb8e6",
+    "access": { "kind": "start-or-rocket", "from": ["prime"] },
+    "exclusiveResources": [],
+    "notes": "DLC payant. Environ moitié moins grande que Prime."
+  },
+  {
+    "id": "toxicity",
+    "name": "Toxicity",
+    "type": "planet",
+    "dlc": true,
+    "color": "#7ccf4f",
+    "access": { "kind": "start-or-rocket", "from": ["prime"] },
+    "exclusiveResources": [],
+    "notes": "DLC payant."
+  },
+  {
+    "id": "selenea",
+    "name": "Selenea",
+    "type": "moon",
+    "dlc": false,
+    "color": "#b8b8c8",
+    "access": { "kind": "start-or-rocket", "from": ["prime"] },
+    "exclusiveResources": [],
+    "notes": "Lune gratuite, peut servir de point de départ. Ressource exclusive : sélénium."
+  },
+  {
+    "id": "aqualis",
+    "name": "Aqualis",
+    "type": "moon",
+    "dlc": false,
+    "color": "#f08ac0",
+    "access": { "kind": "rocket", "from": ["prime", "humble", "toxicity", "selenea"] },
+    "noFreshStart": true,
+    "exclusiveResources": [],
+    "notes": "Lune gratuite, accessible après la fin de partie sur une autre planète. Ressource exclusive : phosphore."
+  },
+  {
+    "id": "skeo",
+    "name": "Skeo",
+    "type": "moon",
+    "dlc": false,
+    "color": "#d79b43",
+    "access": { "kind": "rocket", "from": ["prime", "toxicity", "humble", "selenea"] },
+    "noFreshStart": true,
+    "exclusiveResources": [],
+    "notes": "Lune gratuite. Nécessite une planète entièrement terraformée."
+  }
+]

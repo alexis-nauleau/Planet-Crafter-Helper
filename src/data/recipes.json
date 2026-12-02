@@ -1,0 +1,7903 @@
+[
+  {
+    "output": "AirFilter1",
+    "ingredients": [
+      {
+        "item": "FabricBlue",
+        "qty": 1
+      },
+      {
+        "item": "Osmium",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Bioplastic1",
+        "qty": 2
+      },
+      {
+        "item": "MethanCapsule1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "AirPurificationMachine1",
+    "ingredients": [
+      {
+        "item": "PlasticPolymer",
+        "qty": 2
+      },
+      {
+        "item": "PristineMushroom",
+        "qty": 1
+      },
+      {
+        "item": "PurificationCapsule",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "AirPurificationMachine2",
+    "ingredients": [
+      {
+        "item": "PlasticPolymer",
+        "qty": 4
+      },
+      {
+        "item": "PurificationGel",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "AirPurificationMachine3",
+    "ingredients": [
+      {
+        "item": "Rod-plastic",
+        "qty": 2
+      },
+      {
+        "item": "PurificationGel",
+        "qty": 2
+      },
+      {
+        "item": "Minable-Tungsten",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "AirPurificationMachine4",
+    "ingredients": [
+      {
+        "item": "Rod-plastic",
+        "qty": 2
+      },
+      {
+        "item": "PurificationGel",
+        "qty": 2
+      },
+      {
+        "item": "Rod-tungsten",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "AlgaeGenerator1",
+    "ingredients": [
+      {
+        "item": "Bioplastic1",
+        "qty": 1
+      },
+      {
+        "item": "Vegetable0Growable",
+        "qty": 1
+      },
+      {
+        "item": "WaterBottle1",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "AlgaeGenerator2",
+    "ingredients": [
+      {
+        "item": "Bioplastic1",
+        "qty": 2
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      },
+      {
+        "item": "WaterBottle1",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "Alloy",
+    "ingredients": [
+      {
+        "item": "Cobalt",
+        "qty": 1
+      },
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Titanium",
+        "qty": 1
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "AmphibiansFarm1",
+    "ingredients": [
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      },
+      {
+        "item": "LarvaeBase1",
+        "qty": 1
+      },
+      {
+        "item": "WaterBottle1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "AnimalFeeder1",
+    "ingredients": [
+      {
+        "item": "WaterBottle1",
+        "qty": 1
+      },
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      },
+      {
+        "item": "Bioplastic1",
+        "qty": 1
+      },
+      {
+        "item": "honey",
+        "qty": 1
+      },
+      {
+        "item": "Silk",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "AnimalFood1",
+    "ingredients": [
+      {
+        "item": "honey",
+        "qty": 1
+      },
+      {
+        "item": "Vegetable2Growable",
+        "qty": 1
+      },
+      {
+        "item": "LarvaeBase1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "AnimalFood2",
+    "ingredients": [
+      {
+        "item": "AnimalFood1",
+        "qty": 1
+      },
+      {
+        "item": "Algae1Seed",
+        "qty": 1
+      },
+      {
+        "item": "LarvaeBase3",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "AnimalFood3",
+    "ingredients": [
+      {
+        "item": "AnimalFood2",
+        "qty": 1
+      },
+      {
+        "item": "SilkWorm",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "AnimalShelter1",
+    "ingredients": [
+      {
+        "item": "WaterBottle1",
+        "qty": 1
+      },
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      },
+      {
+        "item": "Silk",
+        "qty": 1
+      },
+      {
+        "item": "Seed0",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer2",
+        "qty": 1
+      },
+      {
+        "item": "MethanCapsule1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "AntiToxinsExplosive1",
+    "ingredients": [
+      {
+        "item": "PristineMushroom",
+        "qty": 1
+      },
+      {
+        "item": "ToxicGoo",
+        "qty": 1
+      },
+      {
+        "item": "Sulfur",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "AntiToxinsExplosive2",
+    "ingredients": [
+      {
+        "item": "PristineMushroom",
+        "qty": 1
+      },
+      {
+        "item": "ToxicGoo",
+        "qty": 1
+      },
+      {
+        "item": "RedPowder1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Aquarium1",
+    "ingredients": [
+      {
+        "item": "Fertilizer2",
+        "qty": 1
+      },
+      {
+        "item": "OxygenCapsule1",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Aquarium2",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      },
+      {
+        "item": "Rod-alloy",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer2",
+        "qty": 1
+      },
+      {
+        "item": "Phytoplankton1",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "AquariumTube1",
+    "ingredients": [
+      {
+        "item": "OxygenCapsule1",
+        "qty": 1
+      },
+      {
+        "item": "WaterBottle1",
+        "qty": 1
+      },
+      {
+        "item": "Bacteria1",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ArcadeMachine1",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 2
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Arch1",
+    "ingredients": [
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Selenium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "astrofood2",
+    "ingredients": [
+      {
+        "item": "honey",
+        "qty": 1
+      },
+      {
+        "item": "Vegetable2Growable",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "AutoCrafter1",
+    "ingredients": [
+      {
+        "item": "Osmium",
+        "qty": 2
+      },
+      {
+        "item": "Rod-alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Backpack1",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "Backpack2",
+    "ingredients": [
+      {
+        "item": "Backpack1",
+        "qty": 1
+      },
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Titanium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Backpack3",
+    "ingredients": [
+      {
+        "item": "Backpack2",
+        "qty": 1
+      },
+      {
+        "item": "Aluminium",
+        "qty": 2
+      },
+      {
+        "item": "Titanium",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Backpack4",
+    "ingredients": [
+      {
+        "item": "Backpack3",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 3
+      },
+      {
+        "item": "Titanium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Backpack5",
+    "ingredients": [
+      {
+        "item": "Backpack4",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 3
+      },
+      {
+        "item": "Titanium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Backpack6",
+    "ingredients": [
+      {
+        "item": "BalzarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "Backpack5",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      },
+      {
+        "item": "Obsidian",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Backpack7",
+    "ingredients": [
+      {
+        "item": "Alloy",
+        "qty": 2
+      },
+      {
+        "item": "Backpack6",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "CosmicQuartz",
+        "qty": 1
+      },
+      {
+        "item": "SolarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "CircuitBoard1",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "Bacteria1",
+    "ingredients": [
+      {
+        "item": "Algae1Seed",
+        "qty": 3
+      },
+      {
+        "item": "WaterBottle1",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "BalzarQuartz",
+    "ingredients": [
+      {
+        "item": "Selenium",
+        "qty": 2
+      },
+      {
+        "item": "Cobalt",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Bauxite",
+    "ingredients": [
+      {
+        "item": "Aluminium",
+        "qty": 3
+      },
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Beacon",
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BedDouble",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "FabricBlue",
+        "qty": 6
+      }
+    ]
+  },
+  {
+    "output": "BedDoubleColored",
+    "ingredients": [
+      {
+        "item": "SmartFabric",
+        "qty": 4
+      },
+      {
+        "item": "Alloy",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "BedSimple",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "FabricBlue",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "Bee1Larvae",
+    "ingredients": [
+      {
+        "item": "LarvaeBase2",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Beehive1",
+    "ingredients": [
+      {
+        "item": "Bee1Larvae",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      },
+      {
+        "item": "Bioplastic1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Beehive2",
+    "ingredients": [
+      {
+        "item": "Bee1Larvae",
+        "qty": 1
+      },
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer2",
+        "qty": 1
+      },
+      {
+        "item": "Bioplastic1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "biodome",
+    "ingredients": [
+      {
+        "item": "Seed0",
+        "qty": 1
+      },
+      {
+        "item": "Titanium",
+        "qty": 2
+      },
+      {
+        "item": "Cobalt",
+        "qty": 2
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "Biodome2",
+    "ingredients": [
+      {
+        "item": "Fertilizer1",
+        "qty": 2
+      },
+      {
+        "item": "Bacteria1",
+        "qty": 2
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Sulfur",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Biolab",
+    "ingredients": [
+      {
+        "item": "Osmium",
+        "qty": 2
+      },
+      {
+        "item": "Alloy",
+        "qty": 3
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Bioplastic1",
+    "ingredients": [
+      {
+        "item": "Vegetable3Growable",
+        "qty": 2
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "WaterBottle1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintAutocrafter",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintBedDoubleColored",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintContainer3",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintCookingStation",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintDeparturePlatform",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintDrone2",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintEquipmentIncrease2",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintEquipmentIncrease5",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintFireplace",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintFlare",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintFountainBig",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintHologramGenerator",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintLightBoxMedium",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintPod9xA",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintPod9xB",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintPod9xC",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintShower",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintSmartFabric",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintSofaColored",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintSolarQuartz",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintT1",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintToxicityDiorama1",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintToxicityDiorama2",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintTradePlatform",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintTreePlanter",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintVehicleJetpack1",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintWallWaterLife",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintWardensChip",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BootsSpeed1",
+    "ingredients": [
+      {
+        "item": "Aluminium",
+        "qty": 2
+      },
+      {
+        "item": "FabricBlue",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "BootsSpeed2",
+    "ingredients": [
+      {
+        "item": "BootsSpeed1",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 2
+      },
+      {
+        "item": "FabricBlue",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "BootsSpeed3",
+    "ingredients": [
+      {
+        "item": "BootsSpeed2",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 2
+      },
+      {
+        "item": "RedPowder1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Butterfly10Larvae",
+    "ingredients": [
+      {
+        "item": "LarvaeBase3",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Butterfly11Larvae",
+    "ingredients": [
+      {
+        "item": "LarvaeBase3",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Butterfly12Larvae",
+    "ingredients": [
+      {
+        "item": "LarvaeBase3",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Butterfly13Larvae",
+    "ingredients": [
+      {
+        "item": "LarvaeBase3",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Butterfly14Larvae",
+    "ingredients": [
+      {
+        "item": "LarvaeBase3",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Butterfly15Larvae",
+    "ingredients": [
+      {
+        "item": "LarvaeBase3",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Butterfly16Larvae",
+    "ingredients": [
+      {
+        "item": "LarvaeBase3",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen2",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Butterfly17Larvae",
+    "ingredients": [
+      {
+        "item": "LarvaeBase3",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen2",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Butterfly18Larvae",
+    "ingredients": [
+      {
+        "item": "LarvaeBase3",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen2",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Butterfly1Larvae",
+    "ingredients": [
+      {
+        "item": "LarvaeBase1",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Butterfly21Larvae",
+    "ingredients": [
+      {
+        "item": "LarvaeBase3",
+        "qty": 1
+      },
+      {
+        "item": "Amber",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer2",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Butterfly2Larvae",
+    "ingredients": [
+      {
+        "item": "LarvaeBase1",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Butterfly3Larvae",
+    "ingredients": [
+      {
+        "item": "LarvaeBase1",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Butterfly4Larvae",
+    "ingredients": [
+      {
+        "item": "LarvaeBase1",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Butterfly5Larvae",
+    "ingredients": [
+      {
+        "item": "LarvaeBase1",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Butterfly6Larvae",
+    "ingredients": [
+      {
+        "item": "LarvaeBase1",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Butterfly7Larvae",
+    "ingredients": [
+      {
+        "item": "LarvaeBase3",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Butterfly8Larvae",
+    "ingredients": [
+      {
+        "item": "LarvaeBase3",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Butterfly9Larvae",
+    "ingredients": [
+      {
+        "item": "LarvaeBase3",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ButterflyDisplayer1",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "FabricBlue",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ButterflyDome1",
+    "ingredients": [
+      {
+        "item": "Fertilizer2",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      },
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      },
+      {
+        "item": "Zeolite",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "ButterflyFarm1",
+    "ingredients": [
+      {
+        "item": "Fertilizer2",
+        "qty": 1
+      },
+      {
+        "item": "Zeolite",
+        "qty": 1
+      },
+      {
+        "item": "Bioplastic1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ButterflyFarm2",
+    "ingredients": [
+      {
+        "item": "Fertilizer2",
+        "qty": 1
+      },
+      {
+        "item": "Zeolite",
+        "qty": 1
+      },
+      {
+        "item": "Bioplastic1",
+        "qty": 1
+      },
+      {
+        "item": "FabricBlue",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "ButterflyFarm3",
+    "ingredients": [
+      {
+        "item": "Fertilizer3",
+        "qty": 1
+      },
+      {
+        "item": "Zeolite",
+        "qty": 1
+      },
+      {
+        "item": "Bioplastic1",
+        "qty": 1
+      },
+      {
+        "item": "Seed2",
+        "qty": 1
+      },
+      {
+        "item": "FabricBlue",
+        "qty": 1
+      },
+      {
+        "item": "Silk",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "canister",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Chair1",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "FabricBlue",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "Chair2",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "SmartFabric",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "CircuitBoard1",
+    "ingredients": [
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      },
+      {
+        "item": "NitrogenCapsule1",
+        "qty": 1
+      },
+      {
+        "item": "Bioplastic1",
+        "qty": 1
+      },
+      {
+        "item": "Zeolite",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ComAntenna",
+    "ingredients": [
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Titanium",
+        "qty": 1
+      },
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Container1",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Container2",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "Container3",
+    "ingredients": [
+      {
+        "item": "Alloy",
+        "qty": 2
+      },
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ContainerAqualis",
+    "ingredients": [
+      {
+        "item": "Phosphorus",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ContainerGoldenAqualis",
+    "ingredients": [
+      {
+        "item": "Phosphorus",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ContainerToxic1",
+    "ingredients": [
+      {
+        "item": "PlasticPolymer",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "CookCake1",
+    "ingredients": [
+      {
+        "item": "CookChocolate",
+        "qty": 3
+      },
+      {
+        "item": "CookFlour",
+        "qty": 3
+      },
+      {
+        "item": "honey",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "CookChocolate",
+    "ingredients": [
+      {
+        "item": "CookCocoaGrowable",
+        "qty": 6
+      }
+    ]
+  },
+  {
+    "output": "CookCookie1",
+    "ingredients": [
+      {
+        "item": "CookFlour",
+        "qty": 3
+      },
+      {
+        "item": "CookChocolate",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "CookCroissant",
+    "ingredients": [
+      {
+        "item": "CookFlour",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "CookFlour",
+    "ingredients": [
+      {
+        "item": "CookWheatGrowable",
+        "qty": 6
+      }
+    ]
+  },
+  {
+    "output": "CookingStation1",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "CookStew1",
+    "ingredients": [
+      {
+        "item": "Vegetable2Growable",
+        "qty": 1
+      },
+      {
+        "item": "Vegetable0Growable",
+        "qty": 1
+      },
+      {
+        "item": "Vegetable1Growable",
+        "qty": 1
+      },
+      {
+        "item": "honey",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "CookStewFish1",
+    "ingredients": [
+      {
+        "item": "Fish1Eggs",
+        "qty": 1
+      },
+      {
+        "item": "Fish2Eggs",
+        "qty": 1
+      },
+      {
+        "item": "honey",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "CosmicQuartz",
+    "ingredients": [
+      {
+        "item": "MagnetarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "BalzarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "PulsarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "QuasarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "SolarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "Zeolite",
+        "qty": 1
+      },
+      {
+        "item": "Osmium",
+        "qty": 1
+      },
+      {
+        "item": "Obsidian",
+        "qty": 1
+      },
+      {
+        "item": "NitrogenCapsule1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Counter1",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "Counter2",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "CraftStation1",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "CraftStation2",
+    "ingredients": [
+      {
+        "item": "Aluminium",
+        "qty": 3
+      },
+      {
+        "item": "Titanium",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "DeparturePlatform",
+    "ingredients": [
+      {
+        "item": "FusionEnergyCell",
+        "qty": 1
+      },
+      {
+        "item": "FuseEnergy1",
+        "qty": 1
+      },
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      },
+      {
+        "item": "Rod-uranium",
+        "qty": 1
+      },
+      {
+        "item": "PulsarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "Rod-iridium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Desktop1",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "Desktop2",
+    "ingredients": [
+      {
+        "item": "Alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Destructor1",
+    "ingredients": [
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Uranim",
+        "qty": 1
+      },
+      {
+        "item": "Osmium",
+        "qty": 1
+      },
+      {
+        "item": "RedPowder1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "DetoxificationMachine1",
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "qty": 2
+      },
+      {
+        "item": "PristineMushroom",
+        "qty": 1
+      },
+      {
+        "item": "Iron",
+        "qty": 2
+      },
+      {
+        "item": "ToxicSpores",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "DetoxificationMachine2",
+    "ingredients": [
+      {
+        "item": "PurificationCapsule",
+        "qty": 2
+      },
+      {
+        "item": "PristineMushroom",
+        "qty": 1
+      },
+      {
+        "item": "PlasticPolymer",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "DetoxificationMachine3",
+    "ingredients": [
+      {
+        "item": "PurificationGel",
+        "qty": 2
+      },
+      {
+        "item": "Rod-plastic",
+        "qty": 1
+      },
+      {
+        "item": "Minable-Tungsten",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "DisplayCase",
+    "ingredients": [
+      {
+        "item": "Cobalt",
+        "qty": 1
+      },
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Dolomite",
+    "ingredients": [
+      {
+        "item": "Cobalt",
+        "qty": 3
+      },
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Titanium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "door",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Titanium",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Drill0",
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "qty": 1
+      },
+      {
+        "item": "Iron",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Drill1",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Titanium",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "Drill2",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 2
+      },
+      {
+        "item": "Titanium",
+        "qty": 2
+      },
+      {
+        "item": "Aluminium",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "Drill3",
+    "ingredients": [
+      {
+        "item": "Alloy",
+        "qty": 6
+      },
+      {
+        "item": "Osmium",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "Drill4",
+    "ingredients": [
+      {
+        "item": "Rod-alloy",
+        "qty": 2
+      },
+      {
+        "item": "Rod-osmium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Drone1",
+    "ingredients": [
+      {
+        "item": "RocketReactor",
+        "qty": 1
+      },
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      },
+      {
+        "item": "Iron",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Drone2",
+    "ingredients": [
+      {
+        "item": "Drone1",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "RedPowder1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Drone3",
+    "ingredients": [
+      {
+        "item": "Drone2",
+        "qty": 1
+      },
+      {
+        "item": "RocketReactor2",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarQuartz",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "DroneStation1",
+    "ingredients": [
+      {
+        "item": "Rod-osmium",
+        "qty": 1
+      },
+      {
+        "item": "FusionEnergyCell",
+        "qty": 1
+      },
+      {
+        "item": "Rod-alloy",
+        "qty": 1
+      },
+      {
+        "item": "CircuitBoard1",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "Ecosystem1",
+    "ingredients": [
+      {
+        "item": "Fertilizer2",
+        "qty": 1
+      },
+      {
+        "item": "LarvaeBase1",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen2",
+        "qty": 1
+      },
+      {
+        "item": "Bacteria1",
+        "qty": 1
+      },
+      {
+        "item": "Algae1Seed",
+        "qty": 1
+      },
+      {
+        "item": "WaterBottle1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "EndingExplosives",
+    "ingredients": [
+      {
+        "item": "Rod-iridium",
+        "qty": 3
+      },
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      },
+      {
+        "item": "FusionEnergyCell",
+        "qty": 1
+      },
+      {
+        "item": "Rod-uranium",
+        "qty": 1
+      },
+      {
+        "item": "RedPowder1",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "EnergyGenerator1",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "EnergyGenerator2",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Cobalt",
+        "qty": 2
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "EnergyGenerator3",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Cobalt",
+        "qty": 2
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "EnergyGenerator4",
+    "ingredients": [
+      {
+        "item": "Alloy",
+        "qty": 3
+      },
+      {
+        "item": "WaterBottle1",
+        "qty": 2
+      },
+      {
+        "item": "Rod-uranium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "EnergyGenerator5",
+    "ingredients": [
+      {
+        "item": "WaterBottle1",
+        "qty": 3
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Rod-uranium",
+        "qty": 3
+      },
+      {
+        "item": "RedPowder1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "EnergyGenerator6",
+    "ingredients": [
+      {
+        "item": "PulsarQuartz",
+        "qty": 5
+      },
+      {
+        "item": "Alloy",
+        "qty": 4
+      }
+    ]
+  },
+  {
+    "output": "EquipmentIncrease1",
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "EquipmentIncrease2",
+    "ingredients": [
+      {
+        "item": "EquipmentIncrease1",
+        "qty": 1
+      },
+      {
+        "item": "Titanium",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 2
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "EquipmentIncrease3",
+    "ingredients": [
+      {
+        "item": "Osmium",
+        "qty": 2
+      },
+      {
+        "item": "EquipmentIncrease2",
+        "qty": 1
+      },
+      {
+        "item": "Rod-alloy",
+        "qty": 1
+      },
+      {
+        "item": "Rod-uranium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "EquipmentIncrease4",
+    "ingredients": [
+      {
+        "item": "BalzarQuartz",
+        "qty": 2
+      },
+      {
+        "item": "EquipmentIncrease3",
+        "qty": 1
+      },
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      },
+      {
+        "item": "Rod-uranium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "EquipmentIncrease5",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 2
+      },
+      {
+        "item": "EquipmentIncrease4",
+        "qty": 1
+      },
+      {
+        "item": "CosmicQuartz",
+        "qty": 1
+      },
+      {
+        "item": "Rod-uranium",
+        "qty": 1
+      },
+      {
+        "item": "QuasarQuartz",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ExerciseBike1",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "FabricBlue",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Explosive",
+    "ingredients": [
+      {
+        "item": "RedPowder1",
+        "qty": 2
+      },
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "FabricBlue",
+    "ingredients": [
+      {
+        "item": "Silk",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "Farm1",
+    "ingredients": [
+      {
+        "item": "Bee1Larvae",
+        "qty": 2
+      },
+      {
+        "item": "WaterBottle1",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer2",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Farm2",
+    "ingredients": [
+      {
+        "item": "Bee1Larvae",
+        "qty": 2
+      },
+      {
+        "item": "Bioplastic1",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer3",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Faucet1",
+    "ingredients": [
+      {
+        "item": "WaterBottle1",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Fence",
+    "ingredients": [
+      {
+        "item": "Silicon",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "FenceRounded",
+    "ingredients": [
+      {
+        "item": "Silicon",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Fertilizer1",
+    "ingredients": [
+      {
+        "item": "Algae1Seed",
+        "qty": 3
+      },
+      {
+        "item": "Sulfur",
+        "qty": 1
+      },
+      {
+        "item": "Vegetable0Growable",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "Fertilizer2",
+    "ingredients": [
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      },
+      {
+        "item": "Algae1Seed",
+        "qty": 1
+      },
+      {
+        "item": "Vegetable1Growable",
+        "qty": 1
+      },
+      {
+        "item": "MethanCapsule1",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "Fertilizer3",
+    "ingredients": [
+      {
+        "item": "Phosphorus",
+        "qty": 2
+      },
+      {
+        "item": "Fertilizer2",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Fireplace",
+    "ingredients": [
+      {
+        "item": "RedPowder1",
+        "qty": 1
+      },
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      },
+      {
+        "item": "Iron",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Fish10Eggs",
+    "ingredients": [
+      {
+        "item": "Phytoplankton1",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen2",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Fish11Eggs",
+    "ingredients": [
+      {
+        "item": "Phytoplankton1",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen3",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Fish1Eggs",
+    "ingredients": [
+      {
+        "item": "Phytoplankton1",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Fish2Eggs",
+    "ingredients": [
+      {
+        "item": "Phytoplankton1",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Fish3Eggs",
+    "ingredients": [
+      {
+        "item": "Phytoplankton1",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen2",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Fish4Eggs",
+    "ingredients": [
+      {
+        "item": "Phytoplankton1",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen2",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Fish5Eggs",
+    "ingredients": [
+      {
+        "item": "Phytoplankton1",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen3",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Fish6Eggs",
+    "ingredients": [
+      {
+        "item": "Phytoplankton1",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen2",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Fish7Eggs",
+    "ingredients": [
+      {
+        "item": "Phytoplankton1",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Fish8Eggs",
+    "ingredients": [
+      {
+        "item": "Phytoplankton1",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen3",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Fish9Eggs",
+    "ingredients": [
+      {
+        "item": "Phytoplankton1",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen3",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "FishDisplayer1",
+    "ingredients": [
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "FishFarm1",
+    "ingredients": [
+      {
+        "item": "Bioplastic1",
+        "qty": 2
+      },
+      {
+        "item": "Phytoplankton1",
+        "qty": 1
+      },
+      {
+        "item": "Silk",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "FishFarm2",
+    "ingredients": [
+      {
+        "item": "Bioplastic1",
+        "qty": 2
+      },
+      {
+        "item": "Phytoplankton1",
+        "qty": 1
+      },
+      {
+        "item": "Silk",
+        "qty": 2
+      },
+      {
+        "item": "Fertilizer3",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Flare",
+    "ingredients": [
+      {
+        "item": "RedPowder1",
+        "qty": 1
+      },
+      {
+        "item": "Bioplastic1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "FloorAngleGlass",
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "qty": 1
+      },
+      {
+        "item": "Cobalt",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "FloorGlass",
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "qty": 1
+      },
+      {
+        "item": "Cobalt",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "FlowerPot1",
+    "ingredients": [
+      {
+        "item": "Magnesium",
+        "qty": 1
+      },
+      {
+        "item": "Cobalt",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "FlowerPot2",
+    "ingredients": [
+      {
+        "item": "Magnesium",
+        "qty": 1
+      },
+      {
+        "item": "Bacteria1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "FlowerPot3",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Foundation",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "FoundationAngle",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "FoundationSlope",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "FountainBig",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Zeolite",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Fridge1",
+    "ingredients": [
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "MethanCapsule1",
+        "qty": 1
+      },
+      {
+        "item": "Cobalt",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Frog14Eggs",
+    "ingredients": [
+      {
+        "item": "Frog1Eggs",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen4",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer3",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Frog15Eggs",
+    "ingredients": [
+      {
+        "item": "Frog1Eggs",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen3",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer3",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Frog16Eggs",
+    "ingredients": [
+      {
+        "item": "Frog1Eggs",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen3",
+        "qty": 1
+      },
+      {
+        "item": "PristineMushroom",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Frog1Eggs",
+    "ingredients": [
+      {
+        "item": "Phytoplankton1",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen4",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Frog2Eggs",
+    "ingredients": [
+      {
+        "item": "Frog1Eggs",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen4",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Frog3Eggs",
+    "ingredients": [
+      {
+        "item": "Frog1Eggs",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen4",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Frog4Eggs",
+    "ingredients": [
+      {
+        "item": "Frog1Eggs",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen4",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Frog5Eggs",
+    "ingredients": [
+      {
+        "item": "Frog1Eggs",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen4",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Frog6Eggs",
+    "ingredients": [
+      {
+        "item": "Frog1Eggs",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen4",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Frog7Eggs",
+    "ingredients": [
+      {
+        "item": "Frog1Eggs",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen3",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer2",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Frog8Eggs",
+    "ingredients": [
+      {
+        "item": "Frog1Eggs",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen3",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer2",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Frog9Eggs",
+    "ingredients": [
+      {
+        "item": "Frog1Eggs",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen4",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer2",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "FrogDisplayer1",
+    "ingredients": [
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "FrogGoldEggs",
+    "ingredients": [
+      {
+        "item": "Frog1Eggs",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen3",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer2",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "FuseAnimals1",
+    "ingredients": [
+      {
+        "item": "GeneticTrait",
+        "qty": 2
+      },
+      {
+        "item": "FuseCartridge",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen4",
+        "qty": 1
+      },
+      {
+        "item": "Phosphorus",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen2",
+        "qty": 1
+      },
+      {
+        "item": "AnimalFood1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "FuseCartridge",
+    "ingredients": [
+      {
+        "item": "SolarQuartz",
+        "qty": 2
+      },
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "FuseEnergy1",
+    "ingredients": [
+      {
+        "item": "PulsarQuartz",
+        "qty": 2
+      },
+      {
+        "item": "FuseCartridge",
+        "qty": 1
+      },
+      {
+        "item": "SolarQuartz",
+        "qty": 2
+      },
+      {
+        "item": "CosmicQuartz",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "FuseGrowth1",
+    "ingredients": [
+      {
+        "item": "Fertilizer3",
+        "qty": 2
+      },
+      {
+        "item": "FuseCartridge",
+        "qty": 1
+      },
+      {
+        "item": "SilkWorm",
+        "qty": 2
+      },
+      {
+        "item": "QuasarQuartz",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "FuseInsects1",
+    "ingredients": [
+      {
+        "item": "Bee1Larvae",
+        "qty": 1
+      },
+      {
+        "item": "FuseCartridge",
+        "qty": 1
+      },
+      {
+        "item": "SilkWorm",
+        "qty": 1
+      },
+      {
+        "item": "Seed4",
+        "qty": 1
+      },
+      {
+        "item": "Seed5",
+        "qty": 1
+      },
+      {
+        "item": "Seed6",
+        "qty": 1
+      },
+      {
+        "item": "Bioplastic1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "FusePurification1",
+    "ingredients": [
+      {
+        "item": "PristineMushroom",
+        "qty": 2
+      },
+      {
+        "item": "FuseCartridge",
+        "qty": 1
+      },
+      {
+        "item": "PurificationGel",
+        "qty": 1
+      },
+      {
+        "item": "Rod-plastic",
+        "qty": 1
+      },
+      {
+        "item": "ToxicGoo",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "FuseTradeRocketsSpeed1",
+    "ingredients": [
+      {
+        "item": "Selenium",
+        "qty": 2
+      },
+      {
+        "item": "FuseCartridge",
+        "qty": 1
+      },
+      {
+        "item": "QuasarQuartz",
+        "qty": 2
+      },
+      {
+        "item": "SolarQuartz",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "FusionEnergyCell",
+    "ingredients": [
+      {
+        "item": "PulsarQuartz",
+        "qty": 3
+      },
+      {
+        "item": "Osmium",
+        "qty": 2
+      },
+      {
+        "item": "Obsidian",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "FusionGenerator1",
+    "ingredients": [
+      {
+        "item": "PulsarQuartz",
+        "qty": 3
+      },
+      {
+        "item": "Osmium",
+        "qty": 2
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "GasExtractor1",
+    "ingredients": [
+      {
+        "item": "Alloy",
+        "qty": 3
+      },
+      {
+        "item": "Zeolite",
+        "qty": 2
+      },
+      {
+        "item": "Rod-iridium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "GasExtractor2",
+    "ingredients": [
+      {
+        "item": "Alloy",
+        "qty": 2
+      },
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      },
+      {
+        "item": "Zeolite",
+        "qty": 2
+      },
+      {
+        "item": "Rod-iridium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "GeneticExtractor1",
+    "ingredients": [
+      {
+        "item": "BalzarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "PulsarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "SolarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "Rod-osmium",
+        "qty": 1
+      },
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen3",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "GeneticManipulator1",
+    "ingredients": [
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Bioplastic1",
+        "qty": 1
+      },
+      {
+        "item": "RedPowder1",
+        "qty": 1
+      },
+      {
+        "item": "Zeolite",
+        "qty": 1
+      },
+      {
+        "item": "Osmium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "GeneticSynthetizer1",
+    "ingredients": [
+      {
+        "item": "MagnetarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "BalzarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "QuasarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "Rod-alloy",
+        "qty": 1
+      },
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen4",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "GoldenContainer",
+    "ingredients": [
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "GrassSpreader1",
+    "ingredients": [
+      {
+        "item": "WaterBottle1",
+        "qty": 2
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      },
+      {
+        "item": "Seed0",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "HarvestingRobot1",
+    "ingredients": [
+      {
+        "item": "QuasarQuartz",
+        "qty": 2
+      },
+      {
+        "item": "Rod-alloy",
+        "qty": 1
+      },
+      {
+        "item": "Osmium",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "Heater1",
+    "ingredients": [
+      {
+        "item": "Iridium",
+        "qty": 1
+      },
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Heater2",
+    "ingredients": [
+      {
+        "item": "Iridium",
+        "qty": 2
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Titanium",
+        "qty": 1
+      },
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Heater3",
+    "ingredients": [
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Titanium",
+        "qty": 1
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      },
+      {
+        "item": "Rod-iridium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Heater4",
+    "ingredients": [
+      {
+        "item": "Alloy",
+        "qty": 3
+      },
+      {
+        "item": "Rod-iridium",
+        "qty": 2
+      },
+      {
+        "item": "RedPowder1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Heater5",
+    "ingredients": [
+      {
+        "item": "Rod-iridium",
+        "qty": 3
+      },
+      {
+        "item": "RedPowder1",
+        "qty": 3
+      },
+      {
+        "item": "Rod-alloy",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "HologramGenerator",
+    "ingredients": [
+      {
+        "item": "BalzarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "Rod-alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "HudChipCleanConstruction",
+    "ingredients": [
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "HudCompass",
+    "ingredients": [
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      },
+      {
+        "item": "Aluminium",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "Incubator1",
+    "ingredients": [
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer2",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "OxygenCapsule1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Incubator2",
+    "ingredients": [
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer3",
+        "qty": 1
+      },
+      {
+        "item": "Rod-alloy",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen4",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "InsideLamp1",
+    "ingredients": [
+      {
+        "item": "Magnesium",
+        "qty": 1
+      },
+      {
+        "item": "Cobalt",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "InsideLamp2",
+    "ingredients": [
+      {
+        "item": "Phosphorus",
+        "qty": 1
+      },
+      {
+        "item": "Cobalt",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "InteriorStairs1",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 2
+      },
+      {
+        "item": "Aluminium",
+        "qty": 2
+      },
+      {
+        "item": "Titanium",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "InterplanetaryExchangePlatform1",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 2
+      },
+      {
+        "item": "CosmicQuartz",
+        "qty": 1
+      },
+      {
+        "item": "Rod-alloy",
+        "qty": 1
+      },
+      {
+        "item": "RocketReactor2",
+        "qty": 1
+      },
+      {
+        "item": "Rod-uranium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Ivy1",
+    "ingredients": [
+      {
+        "item": "Seed0",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Jetpack1",
+    "ingredients": [
+      {
+        "item": "RocketReactor",
+        "qty": 2
+      },
+      {
+        "item": "Titanium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Jetpack2",
+    "ingredients": [
+      {
+        "item": "Jetpack1",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Sulfur",
+        "qty": 1
+      },
+      {
+        "item": "Osmium",
+        "qty": 1
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Jetpack3",
+    "ingredients": [
+      {
+        "item": "Jetpack2",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Osmium",
+        "qty": 2
+      },
+      {
+        "item": "RedPowder1",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "Jetpack4",
+    "ingredients": [
+      {
+        "item": "Rod-osmium",
+        "qty": 1
+      },
+      {
+        "item": "Jetpack3",
+        "qty": 1
+      },
+      {
+        "item": "Rod-iridium",
+        "qty": 1
+      },
+      {
+        "item": "BalzarQuartz",
+        "qty": 2
+      },
+      {
+        "item": "RedPowder1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Jetpack5",
+    "ingredients": [
+      {
+        "item": "RocketReactor2",
+        "qty": 2
+      },
+      {
+        "item": "Jetpack4",
+        "qty": 1
+      },
+      {
+        "item": "RedPowder1",
+        "qty": 2
+      },
+      {
+        "item": "CosmicQuartz",
+        "qty": 1
+      },
+      {
+        "item": "CircuitBoard1",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "Keycard1",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "KeyCard2",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "Ladder",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Cobalt",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "LarvaeBase1",
+    "ingredients": [
+      {
+        "item": "Mutagen3",
+        "qty": 1
+      },
+      {
+        "item": "Phytoplankton1",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer2",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "LarvaeBase3",
+    "ingredients": [
+      {
+        "item": "Mutagen4",
+        "qty": 1
+      },
+      {
+        "item": "Phytoplankton1",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer2",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "LaunchPlatform",
+    "ingredients": [
+      {
+        "item": "Alloy",
+        "qty": 3
+      },
+      {
+        "item": "Titanium",
+        "qty": 3
+      },
+      {
+        "item": "Iron",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "LavaLamp1",
+    "ingredients": [
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      },
+      {
+        "item": "Bioplastic1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Library1",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "LightBoxMedium",
+    "ingredients": [
+      {
+        "item": "Silicon",
+        "qty": 2
+      },
+      {
+        "item": "SolarQuartz",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Locker1",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "MagnetarQuartz",
+    "ingredients": [
+      {
+        "item": "Amber",
+        "qty": 2
+      },
+      {
+        "item": "Osmium",
+        "qty": 1
+      },
+      {
+        "item": "OxygenCapsule1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "MapChip",
+    "ingredients": [
+      {
+        "item": "Aluminium",
+        "qty": 2
+      },
+      {
+        "item": "Obsidian",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Megadome1",
+    "ingredients": [
+      {
+        "item": "BalzarQuartz",
+        "qty": 4
+      },
+      {
+        "item": "Selenium",
+        "qty": 3
+      },
+      {
+        "item": "Rod-alloy",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "MultiBuild",
+    "ingredients": [
+      {
+        "item": "Silicon",
+        "qty": 2
+      },
+      {
+        "item": "Magnesium",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "MultiDeconstruct",
+    "ingredients": [
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "MultiToolCleaningGooChip1",
+    "ingredients": [
+      {
+        "item": "Magnesium",
+        "qty": 1
+      },
+      {
+        "item": "ToxicSpores",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "MultiToolCleaningGooChip2",
+    "ingredients": [
+      {
+        "item": "PlasticPolymer",
+        "qty": 2
+      },
+      {
+        "item": "MultiToolCleaningGooChip1",
+        "qty": 1
+      },
+      {
+        "item": "PurificationCapsule",
+        "qty": 2
+      },
+      {
+        "item": "PristineMushroom",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "MultiToolCleaningGooChip3",
+    "ingredients": [
+      {
+        "item": "PlasticPolymer",
+        "qty": 2
+      },
+      {
+        "item": "MultiToolCleaningGooChip2",
+        "qty": 1
+      },
+      {
+        "item": "Minable-Tungsten",
+        "qty": 1
+      },
+      {
+        "item": "PurificationGel",
+        "qty": 1
+      },
+      {
+        "item": "PurificationCapsule",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "MultiToolCleaningGooChip4",
+    "ingredients": [
+      {
+        "item": "Minable-Tungsten",
+        "qty": 2
+      },
+      {
+        "item": "MultiToolCleaningGooChip3",
+        "qty": 1
+      },
+      {
+        "item": "PlasticPolymer",
+        "qty": 1
+      },
+      {
+        "item": "PurificationGel",
+        "qty": 1
+      },
+      {
+        "item": "PurificationCapsule",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "MultiToolDeconstruct2",
+    "ingredients": [
+      {
+        "item": "MethanCapsule1",
+        "qty": 1
+      },
+      {
+        "item": "MultiDeconstruct",
+        "qty": 1
+      },
+      {
+        "item": "Zeolite",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "MultiToolDeconstruct3",
+    "ingredients": [
+      {
+        "item": "BalzarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "MultiToolDeconstruct2",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarQuartz",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "MultiToolLight",
+    "ingredients": [
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "MultiToolLight2",
+    "ingredients": [
+      {
+        "item": "MultiToolLight",
+        "qty": 1
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      },
+      {
+        "item": "Sulfur",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "MultiToolLight3",
+    "ingredients": [
+      {
+        "item": "SolarQuartz",
+        "qty": 2
+      },
+      {
+        "item": "MultiToolLight2",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "MultiToolMineSpeed1",
+    "ingredients": [
+      {
+        "item": "Magnesium",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "MultiToolMineSpeed2",
+    "ingredients": [
+      {
+        "item": "MultiToolMineSpeed1",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "MultiToolMineSpeed3",
+    "ingredients": [
+      {
+        "item": "MultiToolMineSpeed2",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "MultiToolMineSpeed4",
+    "ingredients": [
+      {
+        "item": "MultiToolMineSpeed3",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Osmium",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Mutagen1",
+    "ingredients": [
+      {
+        "item": "Bacteria1",
+        "qty": 1
+      },
+      {
+        "item": "MethanCapsule1",
+        "qty": 1
+      },
+      {
+        "item": "Sulfur",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Mutagen2",
+    "ingredients": [
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "LarvaeBase1",
+        "qty": 1
+      },
+      {
+        "item": "honey",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Mutagen3",
+    "ingredients": [
+      {
+        "item": "Bacteria1",
+        "qty": 1
+      },
+      {
+        "item": "NitrogenCapsule1",
+        "qty": 1
+      },
+      {
+        "item": "Sulfur",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Mutagen4",
+    "ingredients": [
+      {
+        "item": "Mutagen3",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Optimizer1",
+    "ingredients": [
+      {
+        "item": "RedPowder1",
+        "qty": 2
+      },
+      {
+        "item": "Rod-uranium",
+        "qty": 1
+      },
+      {
+        "item": "Iron",
+        "qty": 2
+      },
+      {
+        "item": "Cobalt",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Optimizer2",
+    "ingredients": [
+      {
+        "item": "RedPowder1",
+        "qty": 2
+      },
+      {
+        "item": "Rod-uranium",
+        "qty": 1
+      },
+      {
+        "item": "Obsidian",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "OreBreaker1",
+    "ingredients": [
+      {
+        "item": "Dolomite",
+        "qty": 3
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      },
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Titanium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "OreBreaker2",
+    "ingredients": [
+      {
+        "item": "Bauxite",
+        "qty": 3
+      },
+      {
+        "item": "Cobalt",
+        "qty": 2
+      },
+      {
+        "item": "Dolomite",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "OreBreaker3",
+    "ingredients": [
+      {
+        "item": "Bauxite",
+        "qty": 2
+      },
+      {
+        "item": "Uraninite",
+        "qty": 1
+      },
+      {
+        "item": "Cobalt",
+        "qty": 2
+      },
+      {
+        "item": "Dolomite",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "OreExtractor1",
+    "ingredients": [
+      {
+        "item": "Osmium",
+        "qty": 2
+      },
+      {
+        "item": "Rod-iridium",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      },
+      {
+        "item": "Titanium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "OreExtractor2",
+    "ingredients": [
+      {
+        "item": "Osmium",
+        "qty": 3
+      },
+      {
+        "item": "Rod-alloy",
+        "qty": 1
+      },
+      {
+        "item": "Rod-iridium",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "OreExtractor3",
+    "ingredients": [
+      {
+        "item": "Rod-osmium",
+        "qty": 1
+      },
+      {
+        "item": "Rod-alloy",
+        "qty": 1
+      },
+      {
+        "item": "Rod-iridium",
+        "qty": 1
+      },
+      {
+        "item": "Titanium",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "OutsideLamp1",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "OxygenCapsule1",
+    "ingredients": [
+      {
+        "item": "Cobalt",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "OxygenTank1",
+    "ingredients": [
+      {
+        "item": "Cobalt",
+        "qty": 2
+      },
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "OxygenTank2",
+    "ingredients": [
+      {
+        "item": "OxygenTank1",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Cobalt",
+        "qty": 1
+      },
+      {
+        "item": "Titanium",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "OxygenTank3",
+    "ingredients": [
+      {
+        "item": "OxygenTank2",
+        "qty": 1
+      },
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Titanium",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "OxygenTank4",
+    "ingredients": [
+      {
+        "item": "Alloy",
+        "qty": 3
+      },
+      {
+        "item": "OxygenTank3",
+        "qty": 1
+      },
+      {
+        "item": "Cobalt",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "OxygenTank5",
+    "ingredients": [
+      {
+        "item": "Alloy",
+        "qty": 2
+      },
+      {
+        "item": "OxygenTank4",
+        "qty": 1
+      },
+      {
+        "item": "QuasarQuartz",
+        "qty": 2
+      },
+      {
+        "item": "CosmicQuartz",
+        "qty": 1
+      },
+      {
+        "item": "CircuitBoard1",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "PinChip1",
+    "ingredients": [
+      {
+        "item": "Aluminium",
+        "qty": 1
+      },
+      {
+        "item": "Osmium",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Cobalt",
+        "qty": 2
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "PinChip2",
+    "ingredients": [
+      {
+        "item": "PinChip1",
+        "qty": 1
+      },
+      {
+        "item": "MethanCapsule1",
+        "qty": 1
+      },
+      {
+        "item": "Osmium",
+        "qty": 1
+      },
+      {
+        "item": "Zeolite",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      },
+      {
+        "item": "Cobalt",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "PinChip3",
+    "ingredients": [
+      {
+        "item": "QuasarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "PinChip2",
+        "qty": 1
+      },
+      {
+        "item": "BalzarQuartz",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "PlanetaryDeliveryDepot1",
+    "ingredients": [
+      {
+        "item": "CosmicQuartz",
+        "qty": 1
+      },
+      {
+        "item": "FuseTradeRocketsSpeed1",
+        "qty": 1
+      },
+      {
+        "item": "FusionEnergyCell",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "PlanetViewer1",
+    "ingredients": [
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "SolarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Zeolite",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "PlasticPolymer",
+    "ingredients": [
+      {
+        "item": "Toxins",
+        "qty": 2
+      },
+      {
+        "item": "MicroPlastics",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "pod",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 2
+      },
+      {
+        "item": "Titanium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Pod4x",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 3
+      },
+      {
+        "item": "Titanium",
+        "qty": 3
+      },
+      {
+        "item": "Alloy",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "Pod9xA",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 3
+      },
+      {
+        "item": "Titanium",
+        "qty": 3
+      },
+      {
+        "item": "Alloy",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "Pod9xB",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 3
+      },
+      {
+        "item": "Cobalt",
+        "qty": 3
+      },
+      {
+        "item": "Alloy",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "Pod9xC",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 3
+      },
+      {
+        "item": "Titanium",
+        "qty": 3
+      },
+      {
+        "item": "Alloy",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "podAngle",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Titanium",
+        "qty": 1
+      },
+      {
+        "item": "Cobalt",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "PodUnderground",
+    "ingredients": [
+      {
+        "item": "Rod-osmium",
+        "qty": 2
+      },
+      {
+        "item": "Rod-alloy",
+        "qty": 1
+      },
+      {
+        "item": "Explosive",
+        "qty": 3
+      },
+      {
+        "item": "BalzarQuartz",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "Pooltable1",
+    "ingredients": [
+      {
+        "item": "Aluminium",
+        "qty": 2
+      },
+      {
+        "item": "SmartFabric",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "PortalGenerator1",
+    "ingredients": [
+      {
+        "item": "FusionEnergyCell",
+        "qty": 2
+      },
+      {
+        "item": "FuseEnergy1",
+        "qty": 2
+      },
+      {
+        "item": "CircuitBoard1",
+        "qty": 2
+      },
+      {
+        "item": "HudCompass",
+        "qty": 1
+      },
+      {
+        "item": "Rod-alloy",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "PristineMushroom",
+    "ingredients": [
+      {
+        "item": "Toxins",
+        "qty": 1
+      },
+      {
+        "item": "Vegetable3Growable",
+        "qty": 1
+      },
+      {
+        "item": "MethanCapsule1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ProceduralWreckContainer1",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ProceduralWreckContainer2",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ProceduralWreckSafe",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "PulsarQuartz",
+    "ingredients": [
+      {
+        "item": "Osmium",
+        "qty": 1
+      },
+      {
+        "item": "Zeolite",
+        "qty": 1
+      },
+      {
+        "item": "Iridium",
+        "qty": 1
+      },
+      {
+        "item": "Uranim",
+        "qty": 1
+      },
+      {
+        "item": "MethanCapsule1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "PurificationCapsule",
+    "ingredients": [
+      {
+        "item": "ChlorineCapsule1",
+        "qty": 1
+      },
+      {
+        "item": "PurifiedWater",
+        "qty": 1
+      },
+      {
+        "item": "Toxins",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "PurificationGel",
+    "ingredients": [
+      {
+        "item": "PurificationCapsule",
+        "qty": 1
+      },
+      {
+        "item": "PurifiedWater",
+        "qty": 1
+      },
+      {
+        "item": "PristineMushroom",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "PurifiedWater",
+    "ingredients": [
+      {
+        "item": "PristineMushroom",
+        "qty": 1
+      },
+      {
+        "item": "WaterBottle1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "QuartzCraftStation1",
+    "ingredients": [
+      {
+        "item": "Aluminium",
+        "qty": 2
+      },
+      {
+        "item": "CosmicQuartz",
+        "qty": 1
+      },
+      {
+        "item": "Titanium",
+        "qty": 1
+      },
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "QuasarQuartz",
+    "ingredients": [
+      {
+        "item": "Phosphorus",
+        "qty": 1
+      },
+      {
+        "item": "Bioplastic1",
+        "qty": 1
+      },
+      {
+        "item": "Silk",
+        "qty": 1
+      },
+      {
+        "item": "Algae1Seed",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "RecyclingMachine",
+    "ingredients": [
+      {
+        "item": "MultiDeconstruct",
+        "qty": 2
+      },
+      {
+        "item": "Alloy",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "RecyclingMachine2",
+    "ingredients": [
+      {
+        "item": "Alloy",
+        "qty": 2
+      },
+      {
+        "item": "Explosive",
+        "qty": 1
+      },
+      {
+        "item": "Selenium",
+        "qty": 2
+      },
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "RedPowder1",
+    "ingredients": [
+      {
+        "item": "Sulfur",
+        "qty": 2
+      },
+      {
+        "item": "Iridium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "RocketAnimals1",
+    "ingredients": [
+      {
+        "item": "RocketReactor",
+        "qty": 1
+      },
+      {
+        "item": "Rod-osmium",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen4",
+        "qty": 1
+      },
+      {
+        "item": "GeneticTrait",
+        "qty": 6
+      }
+    ]
+  },
+  {
+    "output": "RocketAnimals2",
+    "ingredients": [
+      {
+        "item": "RocketReactor2",
+        "qty": 1
+      },
+      {
+        "item": "Rod-osmium",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer3",
+        "qty": 1
+      },
+      {
+        "item": "GeneticTrait",
+        "qty": 4
+      },
+      {
+        "item": "Amber",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "RocketBiomass1",
+    "ingredients": [
+      {
+        "item": "RocketReactor",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 2
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      },
+      {
+        "item": "Seed0",
+        "qty": 1
+      },
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "RocketBiomass2",
+    "ingredients": [
+      {
+        "item": "Fertilizer3",
+        "qty": 1
+      },
+      {
+        "item": "RocketReactor2",
+        "qty": 1
+      },
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      },
+      {
+        "item": "Seed2",
+        "qty": 1
+      },
+      {
+        "item": "Seed3",
+        "qty": 1
+      },
+      {
+        "item": "Seed4",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "RocketDeparture1",
+    "ingredients": [
+      {
+        "item": "Rod-alloy",
+        "qty": 1
+      },
+      {
+        "item": "RocketReactor",
+        "qty": 1
+      },
+      {
+        "item": "Rod-osmium",
+        "qty": 1
+      },
+      {
+        "item": "BalzarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "Obsidian",
+        "qty": 1
+      },
+      {
+        "item": "SolarQuartz",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "RocketDrones1",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 2
+      },
+      {
+        "item": "RocketReactor",
+        "qty": 1
+      },
+      {
+        "item": "Rod-alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "RocketHeat1",
+    "ingredients": [
+      {
+        "item": "RocketReactor",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 2
+      },
+      {
+        "item": "Cobalt",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "RocketHeat2",
+    "ingredients": [
+      {
+        "item": "Rod-iridium",
+        "qty": 2
+      },
+      {
+        "item": "RocketReactor2",
+        "qty": 1
+      },
+      {
+        "item": "SolarQuartz",
+        "qty": 2
+      },
+      {
+        "item": "FuseHeat1",
+        "qty": 1
+      },
+      {
+        "item": "Selenium",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "RocketInformations1",
+    "ingredients": [
+      {
+        "item": "RocketReactor",
+        "qty": 1
+      },
+      {
+        "item": "HudCompass",
+        "qty": 1
+      },
+      {
+        "item": "Osmium",
+        "qty": 2
+      },
+      {
+        "item": "Rod-alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "RocketInformations2",
+    "ingredients": [
+      {
+        "item": "RocketReactor",
+        "qty": 1
+      },
+      {
+        "item": "HudCompass",
+        "qty": 1
+      },
+      {
+        "item": "Rod-alloy",
+        "qty": 1
+      },
+      {
+        "item": "Zeolite",
+        "qty": 2
+      },
+      {
+        "item": "BalzarQuartz",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "RocketInsects1",
+    "ingredients": [
+      {
+        "item": "RocketReactor",
+        "qty": 1
+      },
+      {
+        "item": "Rod-osmium",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen2",
+        "qty": 1
+      },
+      {
+        "item": "Bee1Larvae",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "RocketInsects2",
+    "ingredients": [
+      {
+        "item": "Fertilizer3",
+        "qty": 1
+      },
+      {
+        "item": "RocketReactor2",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen4",
+        "qty": 1
+      },
+      {
+        "item": "Bee1Larvae",
+        "qty": 2
+      },
+      {
+        "item": "SilkWorm",
+        "qty": 1
+      },
+      {
+        "item": "Phosphorus",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "RocketMap1",
+    "ingredients": [
+      {
+        "item": "RocketReactor",
+        "qty": 1
+      },
+      {
+        "item": "HudCompass",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "RocketMap2",
+    "ingredients": [
+      {
+        "item": "RocketReactor",
+        "qty": 1
+      },
+      {
+        "item": "HudCompass",
+        "qty": 2
+      },
+      {
+        "item": "Alloy",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "RocketMap3",
+    "ingredients": [
+      {
+        "item": "RocketReactor",
+        "qty": 1
+      },
+      {
+        "item": "HudCompass",
+        "qty": 2
+      },
+      {
+        "item": "Osmium",
+        "qty": 1
+      },
+      {
+        "item": "Rod-alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "RocketMap4",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 2
+      },
+      {
+        "item": "RocketReactor",
+        "qty": 1
+      },
+      {
+        "item": "Rod-alloy",
+        "qty": 2
+      },
+      {
+        "item": "HudCompass",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "RocketOxygen1",
+    "ingredients": [
+      {
+        "item": "RocketReactor",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 2
+      },
+      {
+        "item": "Bacteria1",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "RocketOxygen2",
+    "ingredients": [
+      {
+        "item": "Rod-alloy",
+        "qty": 2
+      },
+      {
+        "item": "RocketReactor2",
+        "qty": 1
+      },
+      {
+        "item": "Amber",
+        "qty": 2
+      },
+      {
+        "item": "Tree8Seed",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "RocketPressure1",
+    "ingredients": [
+      {
+        "item": "RocketReactor",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 2
+      },
+      {
+        "item": "Silicon",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "RocketPressure2",
+    "ingredients": [
+      {
+        "item": "Rod-osmium",
+        "qty": 2
+      },
+      {
+        "item": "RocketReactor2",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarQuartz",
+        "qty": 2
+      },
+      {
+        "item": "FusePressure1",
+        "qty": 1
+      },
+      {
+        "item": "Selenium",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "RocketPurification1",
+    "ingredients": [
+      {
+        "item": "RocketReactor",
+        "qty": 1
+      },
+      {
+        "item": "PurificationGel",
+        "qty": 2
+      },
+      {
+        "item": "PlasticPolymer",
+        "qty": 2
+      },
+      {
+        "item": "Minable-Tungsten",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "RocketReactor",
+    "ingredients": [
+      {
+        "item": "Rod-iridium",
+        "qty": 1
+      },
+      {
+        "item": "Uranim",
+        "qty": 2
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "RocketReactor2",
+    "ingredients": [
+      {
+        "item": "RocketReactor",
+        "qty": 2
+      },
+      {
+        "item": "SolarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "Phosphorus",
+        "qty": 1
+      },
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      },
+      {
+        "item": "Selenium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "RocketToxicInformations1",
+    "ingredients": [
+      {
+        "item": "RocketReactor",
+        "qty": 1
+      },
+      {
+        "item": "HudCompass",
+        "qty": 1
+      },
+      {
+        "item": "PristineMushroom",
+        "qty": 1
+      },
+      {
+        "item": "Rod-tungsten",
+        "qty": 1
+      },
+      {
+        "item": "Rod-plastic",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "RocketTravel1",
+    "ingredients": [
+      {
+        "item": "Rod-alloy",
+        "qty": 1
+      },
+      {
+        "item": "RocketReactor",
+        "qty": 1
+      },
+      {
+        "item": "Rod-osmium",
+        "qty": 1
+      },
+      {
+        "item": "BalzarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "SolarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "QuasarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "FusionEnergyCell",
+        "qty": 2
+      },
+      {
+        "item": "FuseEnergy1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Rod-alloy",
+    "ingredients": [
+      {
+        "item": "Alloy",
+        "qty": 8
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Rod-iridium",
+    "ingredients": [
+      {
+        "item": "Iridium",
+        "qty": 9
+      }
+    ]
+  },
+  {
+    "output": "Rod-osmium",
+    "ingredients": [
+      {
+        "item": "Osmium",
+        "qty": 9
+      }
+    ]
+  },
+  {
+    "output": "Rod-plastic",
+    "ingredients": [
+      {
+        "item": "PlasticPolymer",
+        "qty": 8
+      },
+      {
+        "item": "Toxins",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Rod-tungsten",
+    "ingredients": [
+      {
+        "item": "Minable-Tungsten",
+        "qty": 8
+      },
+      {
+        "item": "Toxins",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Rod-uranium",
+    "ingredients": [
+      {
+        "item": "Uranim",
+        "qty": 9
+      }
+    ]
+  },
+  {
+    "output": "ScreenBiomass",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ScreenEnergy",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ScreenMap1",
+    "ingredients": [
+      {
+        "item": "HudCompass",
+        "qty": 1
+      },
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ScreenMessage",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 2
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ScreenRockets",
+    "ingredients": [
+      {
+        "item": "HudCompass",
+        "qty": 1
+      },
+      {
+        "item": "Osmium",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ScreenSystem1",
+    "ingredients": [
+      {
+        "item": "SolarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarQuartz",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ScreenTerraformation",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Cobalt",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ScreenTerraStage",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 2
+      },
+      {
+        "item": "Cobalt",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ScreenToxic1",
+    "ingredients": [
+      {
+        "item": "PlasticPolymer",
+        "qty": 1
+      },
+      {
+        "item": "PristineMushroom",
+        "qty": 1
+      },
+      {
+        "item": "ChlorineCapsule1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ScreenUnlockables",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Seed0",
+    "ingredients": [
+      {
+        "item": "Mutagen3",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      },
+      {
+        "item": "Phytoplankton1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "SeedSpreader1",
+    "ingredients": [
+      {
+        "item": "WaterBottle1",
+        "qty": 3
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "SeedSpreader2",
+    "ingredients": [
+      {
+        "item": "WaterBottle1",
+        "qty": 2
+      },
+      {
+        "item": "Alloy",
+        "qty": 2
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "Server1",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Shelves1",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Shower1",
+    "ingredients": [
+      {
+        "item": "Aluminium",
+        "qty": 1
+      },
+      {
+        "item": "Bioplastic1",
+        "qty": 1
+      },
+      {
+        "item": "FabricBlue",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Sign",
+    "ingredients": [
+      {
+        "item": "Magnesium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "SilkGenerator",
+    "ingredients": [
+      {
+        "item": "SilkWorm",
+        "qty": 3
+      },
+      {
+        "item": "Zeolite",
+        "qty": 1
+      },
+      {
+        "item": "WaterBottle1",
+        "qty": 1
+      },
+      {
+        "item": "OxygenCapsule1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "SilkWorm",
+    "ingredients": [
+      {
+        "item": "LarvaeBase2",
+        "qty": 1
+      },
+      {
+        "item": "Bacteria1",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "SkinDisplayer",
+    "ingredients": [
+      {
+        "item": "QuasarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "Rod-alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "SmartFabric",
+    "ingredients": [
+      {
+        "item": "FabricBlue",
+        "qty": 2
+      },
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Sofa",
+    "ingredients": [
+      {
+        "item": "FabricBlue",
+        "qty": 2
+      },
+      {
+        "item": "Iron",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "SofaAngle",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "FabricBlue",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "SofaAngleColored",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "SmartFabric",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "SofaColored",
+    "ingredients": [
+      {
+        "item": "SmartFabric",
+        "qty": 2
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "SolarQuartz",
+    "ingredients": [
+      {
+        "item": "NitrogenCapsule1",
+        "qty": 1
+      },
+      {
+        "item": "Sulfur",
+        "qty": 1
+      },
+      {
+        "item": "Obsidian",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Stairs",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "StarformContainer",
+    "ingredients": [
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Table1",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "TableSmall",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Titanium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "TableSmall2",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Titanium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "TableSmall3",
+    "ingredients": [
+      {
+        "item": "Cobalt",
+        "qty": 1
+      },
+      {
+        "item": "Titanium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Teleporter1",
+    "ingredients": [
+      {
+        "item": "Rod-alloy",
+        "qty": 1
+      },
+      {
+        "item": "Osmium",
+        "qty": 1
+      },
+      {
+        "item": "Zeolite",
+        "qty": 1
+      },
+      {
+        "item": "PulsarQuartz",
+        "qty": 2
+      },
+      {
+        "item": "Obsidian",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Toilet1",
+    "ingredients": [
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Bioplastic1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ToxicGoo",
+    "ingredients": [
+      {
+        "item": "MicroPlastics",
+        "qty": 1
+      },
+      {
+        "item": "Toxins",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ToxicityAmmo",
+    "ingredients": [
+      {
+        "item": "ToxicGoo",
+        "qty": 1
+      },
+      {
+        "item": "RedPowder1",
+        "qty": 1
+      },
+      {
+        "item": "Minable-Tungsten",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ToxicityAmmoPack",
+    "ingredients": [
+      {
+        "item": "ToxicityAmmo",
+        "qty": 9
+      }
+    ]
+  },
+  {
+    "output": "ToxicityDiorama1",
+    "ingredients": [
+      {
+        "item": "Aluminium",
+        "qty": 1
+      },
+      {
+        "item": "Minable-Tungsten",
+        "qty": 1
+      },
+      {
+        "item": "PlasticPolymer",
+        "qty": 1
+      },
+      {
+        "item": "WaterBottle1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ToxicityDiorama2",
+    "ingredients": [
+      {
+        "item": "Aluminium",
+        "qty": 1
+      },
+      {
+        "item": "Minable-Tungsten",
+        "qty": 1
+      },
+      {
+        "item": "PlasticPolymer",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ToxicityMedecine",
+    "ingredients": [
+      {
+        "item": "PurificationGel",
+        "qty": 1
+      },
+      {
+        "item": "MicroPlastics",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ToxicityMedecinePack",
+    "ingredients": [
+      {
+        "item": "ToxicityMedecine",
+        "qty": 9
+      }
+    ]
+  },
+  {
+    "output": "ToxicRefinementCraftStation1",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "ToxicSpores",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ToxicSpores",
+    "ingredients": [
+      {
+        "item": "ChlorineCapsule1",
+        "qty": 1
+      },
+      {
+        "item": "Toxins",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ToxicWater",
+    "ingredients": [
+      {
+        "item": "PurifiedWater",
+        "qty": 1
+      },
+      {
+        "item": "Toxins",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ToxicWaterCollector1",
+    "ingredients": [
+      {
+        "item": "MicroPlastics",
+        "qty": 2
+      },
+      {
+        "item": "PristineMushroom",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ToxicWaterCollector2",
+    "ingredients": [
+      {
+        "item": "Minable-Tungsten",
+        "qty": 1
+      },
+      {
+        "item": "PurificationGel",
+        "qty": 1
+      },
+      {
+        "item": "PlasticPolymer",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ToxicWaterCollector3",
+    "ingredients": [
+      {
+        "item": "Rod-tungsten",
+        "qty": 1
+      },
+      {
+        "item": "PurificationGel",
+        "qty": 1
+      },
+      {
+        "item": "Rod-plastic",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ToxicZoneHudDisplayer",
+    "ingredients": [
+      {
+        "item": "MicroPlastics",
+        "qty": 2
+      },
+      {
+        "item": "ChlorineCapsule1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ToxicZoneHudDisplayer2",
+    "ingredients": [
+      {
+        "item": "PurificationGel",
+        "qty": 1
+      },
+      {
+        "item": "ToxicZoneHudDisplayer",
+        "qty": 1
+      },
+      {
+        "item": "PurificationCapsule",
+        "qty": 1
+      },
+      {
+        "item": "PlasticPolymer",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "ToxinsFilter1",
+    "ingredients": [
+      {
+        "item": "PlasticPolymer",
+        "qty": 2
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "PurificationCapsule",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "ToxinsFilter2",
+    "ingredients": [
+      {
+        "item": "PlasticPolymer",
+        "qty": 2
+      },
+      {
+        "item": "ToxinsFilter1",
+        "qty": 1
+      },
+      {
+        "item": "PurificationCapsule",
+        "qty": 2
+      },
+      {
+        "item": "PristineMushroom",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ToxinsFilter3",
+    "ingredients": [
+      {
+        "item": "Minable-Tungsten",
+        "qty": 2
+      },
+      {
+        "item": "ToxinsFilter2",
+        "qty": 1
+      },
+      {
+        "item": "PurificationGel",
+        "qty": 2
+      },
+      {
+        "item": "Rod-plastic",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "TradePlatform1",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 3
+      },
+      {
+        "item": "Rod-alloy",
+        "qty": 1
+      },
+      {
+        "item": "RocketReactor",
+        "qty": 1
+      },
+      {
+        "item": "Rod-uranium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "TrashAluminiumScraps1",
+    "ingredients": [
+      {
+        "item": "Aluminium",
+        "qty": 2
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Trashcan1",
+    "ingredients": [
+      {
+        "item": "Silicon",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "TrashElectronics1",
+    "ingredients": [
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Cobalt",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "TrashMetalsCanisters1",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "TrashMetalsScraps1",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Titanium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "TrashUraniumScraps1",
+    "ingredients": [
+      {
+        "item": "Uranim",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "Treadmill1",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Tree10Seed",
+    "ingredients": [
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen4",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Tree11Seed",
+    "ingredients": [
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen4",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Tree12Seed",
+    "ingredients": [
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen4",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Tree15Seed",
+    "ingredients": [
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen4",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer3",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Tree16Seed",
+    "ingredients": [
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      },
+      {
+        "item": "Vegetable1Growable",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer3",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Tree17Seed",
+    "ingredients": [
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      },
+      {
+        "item": "PurificationGel",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen4",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Tree18Seed",
+    "ingredients": [
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      },
+      {
+        "item": "Amber",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen4",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Tree1Seed",
+    "ingredients": [
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "Seed1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Tree2Seed",
+    "ingredients": [
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "Seed2",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Tree3Seed",
+    "ingredients": [
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "Seed3",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Tree4Seed",
+    "ingredients": [
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "Seed4",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Tree5Seed",
+    "ingredients": [
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "Seed5",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Tree6Seed",
+    "ingredients": [
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "Seed6",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Tree7Seed",
+    "ingredients": [
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "SeedGold",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Tree8Seed",
+    "ingredients": [
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "Seed0",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Tree9Seed",
+    "ingredients": [
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen1",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen2",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "TreePlanter",
+    "ingredients": [
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer2",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "TreePlanter2",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "TreePlanter3",
+    "ingredients": [
+      {
+        "item": "Amber",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer3",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "TreeSpreader0",
+    "ingredients": [
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Bacteria1",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      },
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      },
+      {
+        "item": "Bioplastic1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "TreeSpreader1",
+    "ingredients": [
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Bacteria1",
+        "qty": 1
+      },
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer2",
+        "qty": 1
+      },
+      {
+        "item": "Zeolite",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "TreeSpreader2",
+    "ingredients": [
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Bacteria1",
+        "qty": 1
+      },
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer2",
+        "qty": 2
+      },
+      {
+        "item": "Zeolite",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Uraninite",
+    "ingredients": [
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Iridium",
+        "qty": 1
+      },
+      {
+        "item": "Uranim",
+        "qty": 1
+      },
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Dolomite",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Vault1",
+    "ingredients": [
+      {
+        "item": "Rod-alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "VegetableGrower1",
+    "ingredients": [
+      {
+        "item": "Aluminium",
+        "qty": 1
+      },
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "WaterBottle1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "VegetableGrower2",
+    "ingredients": [
+      {
+        "item": "WaterBottle1",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Vegetube1",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "ice",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Vegetube2",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "ice",
+        "qty": 2
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "VegetubeOutside1",
+    "ingredients": [
+      {
+        "item": "WaterBottle1",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 2
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "VehicleBeacon1",
+    "ingredients": [
+      {
+        "item": "Zeolite",
+        "qty": 1
+      },
+      {
+        "item": "Osmium",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "VehicleCrafter1",
+    "ingredients": [
+      {
+        "item": "Aluminium",
+        "qty": 3
+      },
+      {
+        "item": "Alloy",
+        "qty": 2
+      },
+      {
+        "item": "Rod-iridium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "VehicleEquipmentSize1",
+    "ingredients": [
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Iridium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "VehicleEquipmentSize2",
+    "ingredients": [
+      {
+        "item": "VehicleEquipmentSize1",
+        "qty": 2
+      },
+      {
+        "item": "Obsidian",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "VehicleInventorySize1",
+    "ingredients": [
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "FabricBlue",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "VehicleInventorySize2",
+    "ingredients": [
+      {
+        "item": "VehicleInventorySize1",
+        "qty": 2
+      },
+      {
+        "item": "Osmium",
+        "qty": 1
+      },
+      {
+        "item": "FabricBlue",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "VehicleInventorySize3",
+    "ingredients": [
+      {
+        "item": "VehicleInventorySize2",
+        "qty": 2
+      },
+      {
+        "item": "MagnetarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "FabricBlue",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "VehicleJetpack1",
+    "ingredients": [
+      {
+        "item": "RocketReactor",
+        "qty": 4
+      },
+      {
+        "item": "SolarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "Explosive",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "VehicleLights1",
+    "ingredients": [
+      {
+        "item": "Sulfur",
+        "qty": 1
+      },
+      {
+        "item": "Cobalt",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "VehicleLights2",
+    "ingredients": [
+      {
+        "item": "VehicleLights1",
+        "qty": 2
+      },
+      {
+        "item": "SolarQuartz",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "VehicleLogistic1",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 2
+      },
+      {
+        "item": "Rod-osmium",
+        "qty": 1
+      },
+      {
+        "item": "Bioplastic1",
+        "qty": 2
+      },
+      {
+        "item": "Rod-alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "VehicleOxygen1",
+    "ingredients": [
+      {
+        "item": "Zeolite",
+        "qty": 4
+      },
+      {
+        "item": "OxygenCapsule1",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "VehicleSpeed1",
+    "ingredients": [
+      {
+        "item": "Zeolite",
+        "qty": 2
+      },
+      {
+        "item": "RocketReactor",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "VehicleSpeed2",
+    "ingredients": [
+      {
+        "item": "VehicleSpeed1",
+        "qty": 2
+      },
+      {
+        "item": "RedPowder1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "VehicleSpeed3",
+    "ingredients": [
+      {
+        "item": "VehicleSpeed2",
+        "qty": 2
+      },
+      {
+        "item": "RedPowder1",
+        "qty": 1
+      },
+      {
+        "item": "BalzarQuartz",
+        "qty": 2
+      },
+      {
+        "item": "PulsarQuartz",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "VehicleSpeed4",
+    "ingredients": [
+      {
+        "item": "Explosive",
+        "qty": 2
+      },
+      {
+        "item": "VehicleSpeed3",
+        "qty": 1
+      },
+      {
+        "item": "Selenium",
+        "qty": 2
+      },
+      {
+        "item": "BalzarQuartz",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "VehicleTruck",
+    "ingredients": [
+      {
+        "item": "RocketReactor",
+        "qty": 2
+      },
+      {
+        "item": "Uranim",
+        "qty": 1
+      },
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "FabricBlue",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "VendingMachine1",
+    "ingredients": [
+      {
+        "item": "Rod-alloy",
+        "qty": 1
+      },
+      {
+        "item": "Bioplastic1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "WallInside",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "wallplain",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "WallWaterLife",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Seed0",
+        "qty": 1
+      },
+      {
+        "item": "WaterBottle1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "WardensChip",
+    "ingredients": [
+      {
+        "item": "SolarQuartz",
+        "qty": 2
+      },
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarQuartz",
+        "qty": 1
+      },
+      {
+        "item": "BalzarQuartz",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "WaterBottle1",
+    "ingredients": [
+      {
+        "item": "ice",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "WaterCollector1",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      },
+      {
+        "item": "Cobalt",
+        "qty": 1
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "WaterCollector2",
+    "ingredients": [
+      {
+        "item": "Bioplastic1",
+        "qty": 3
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "WaterFilter",
+    "ingredients": [
+      {
+        "item": "Aluminium",
+        "qty": 1
+      },
+      {
+        "item": "Silicon",
+        "qty": 1
+      },
+      {
+        "item": "FabricBlue",
+        "qty": 1
+      },
+      {
+        "item": "Bioplastic1",
+        "qty": 2
+      },
+      {
+        "item": "WaterBottle1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "WaterLifeCollector1",
+    "ingredients": [
+      {
+        "item": "Bioplastic1",
+        "qty": 2
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Silk",
+        "qty": 3
+      }
+    ]
+  },
+  {
+    "output": "window",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      },
+      {
+        "item": "Cobalt",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "WindTurbine1",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 2
+      },
+      {
+        "item": "Bioplastic1",
+        "qty": 2
+      },
+      {
+        "item": "Silicon",
+        "qty": 2
+      }
+    ]
+  },
+  {
+    "output": "WreckEntryLocked1",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "WreckEntryLocked2",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "WreckFusionGenerator",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "wreckpilar",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "WreckSafe",
+    "ingredients": [
+      {
+        "item": "Iron",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "WreckServer",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  }
+]
