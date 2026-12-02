@@ -1,0 +1,35 @@
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 1rem 1.5rem;
+  background: var(--color-panel);
+  border-bottom: 2px solid var(--color-accent-dark);
+}
+
+.header__logo {
+  font-weight: 700;
+  color: var(--color-text);
+  text-decoration: none;
+}
+.header__logo span {
+  color: var(--color-accent);
+}
+
+.header__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+.header__nav a {
+  color: var(--color-muted);
+  text-decoration: none;
+}
+.header__nav a:hover {
+  color: var(--color-text);
+}
+.header__nav a.active {
+  color: var(--color-accent);
+}
