@@ -2,8 +2,9 @@
 
 Encyclopédie et planificateur de progression pour le jeu **The Planet Crafter** (Miju Games).
 
+Les wikis existants répondent à la question « qu'est-ce que c'est ? ». Ce projet cherche à répondre à une autre question : **« où dois-je aller, et dans quel ordre, pour pouvoir fabriquer ce que je veux ? »**
 
-Certaines ressources n'existent que sur une seule planète ou lune . Le guide remonte l'arbre des recettes jusqu'aux matières premières pour indiquer quelles planètes visiter avant de pouvoir construire un bâtiment.
+Certaines ressources ne se débloquent que sur une seule planète ou lune . Le guide remonte l'arbre des recettes jusqu'aux matières premières pour indiquer par quelles planètes il faut passer avant de pouvoir fabriquer un objet.
 
 > 🚧 Projet en cours de développement.
 
@@ -11,12 +12,19 @@ Certaines ressources n'existent que sur une seule planète ou lune . Le guide re
 
 | Fonctionnalité | Statut |
 | --- | --- |
-| Fiches des planètes et lunes (accès, DLC, ressources exclusives) | ✅ |
-| Encyclopédie avec recherche et filtre par planète | 🚧 |
-| Extraction des icônes depuis les fichiers du jeu | 🚧 |
-| Extraction des recettes depuis les fichiers du jeu | ⏳ |
-| Calcul des planètes nécessaires pour fabriquer un objet | 🚧 |
+| Extraction des objets et recettes depuis les fichiers du jeu | ✅ |
+| Extraction des icônes officielles | ✅ |
+| Noms et descriptions en français issus des traductions officielles | ✅ |
+| Encyclopédie : recherche et filtres par catégorie (minerais, ressources, bâtiments, plantes, animaux, équipement, nourriture) | ✅ |
+| Cartes façon inventaire du jeu, avec recette et quantités | ✅ |
+| Couleur et badge de la planète d'origine de chaque objet | ✅ |
+| Description officielle au survol | ✅ |
+| Fiche détaillée d'un objet (production, déblocage, « utilisé dans ») | ⏳ |
+| Page des planètes et lunes | 🚧 |
+| Planificateur de progression entre les planètes | ⏳ |
 | Checklist de progression sauvegardée dans le navigateur | ⏳ |
+
+✅ terminé · 🚧 en cours · ⏳ prévu
 
 ## Stack technique
 
@@ -24,7 +32,7 @@ Certaines ressources n'existent que sur une seule planète ou lune . Le guide re
 - [Vite](https://vite.dev)
 - [React Router](https://reactrouter.com)
 - Données statiques en JSON (aucun back-end)
-- Scripts Node.js pour transformer les données extraites du jeu
+- Scripts Node.js pour extraire et transformer les données du jeu
 
 ## Installation
 
@@ -37,53 +45,63 @@ npm install
 npm run dev
 ```
 
-Scripts disponibles :
-
 | Commande | Rôle |
 | --- | --- |
 | `npm run dev` | Serveur de développement |
 | `npm run build` | Build de production dans `dist/` |
 | `npm run preview` | Prévisualise le build |
 | `npm run lint` | Analyse du code |
+| `npm run data` | Régénère toutes les données à partir de l'export du jeu (voir plus bas) |
 
 ## Structure du projet
 
 ```
-├── docs/                 # documentation (extraction des données, sources)
-├── scripts/              # scripts Node : extraction et transformation des données du jeu
-├── extraction/           # export brut du jeu (non versionné)
-├── public/images/game/   # icônes extraites du jeu (non versionnées)
+├── docs/
+│   └── EXTRACTION.md          # méthode d'extraction des données du jeu
+├── scripts/
+│   ├── build-recipes.mjs      # objets, recettes et icônes
+│   └── build-names.mjs        # noms et descriptions en français
+├── extraction/                # export brut du jeu (non versionné)
+├── public/images/game/        # icônes extraites du jeu (non versionnées)
 └── src/
-    ├── types/            # modèle de données (Planet, Item, Recipe)
-    ├── data/             # données du jeu en JSON + chargement et contrôle d'intégrité
-    ├── lib/              # logique métier pure, sans React (calcul des dépendances)
-    ├── components/       # composants réutilisables
-    └── pages/            # une page par route
+    ├── types/                 # modèle de données (Planet, GameItem, Recipe)
+    ├── data/                  # données du jeu en JSON + chargement
+    │   ├── game-items.json            # généré
+    │   ├── recipes.json               # généré
+    │   ├── names-fr.generated.json    # généré
+    │   ├── descriptions-fr.generated.json  # généré
+    │   ├── names-fr.json              # corrections manuelles des noms
+    │   └── planets.json               # planètes (saisie manuelle)
+    ├── lib/                   # logique métier pure, sans React
+    │   ├── categories.ts      # classement des objets, noms affichés
+    │   └── origin.ts          # planètes d'origine d'un objet
+    ├── components/            # ItemSlot (case d'inventaire), ItemCard, Header
+    └── pages/                 # une page par route
 ```
 
 `src/lib/` ne dépend pas de React : la logique de calcul peut ainsi être testée indépendamment de l'interface.
 
 ## Données du jeu
 
-Les données (objets, recettes, icônes) viennent directement des fichiers du jeu, et pas d'un site tiers.
+Les objets, recettes, icônes et noms français sont **extraits directement des fichiers du jeu** avec [AssetStudioMod](https://github.com/aelurum/AssetStudio), puis transformés par des scripts Node.js :
 
-**Les fichiers du jeu ne sont pas inclus dans ce dépôt.** Pour obtenir les icônes, il faut posséder le jeu et les extraire soi-même :
+- **732 objets** et **473 recettes**, avec les quantités ;
+- **687 icônes** officielles, retrouvées grâce aux références internes du jeu ;
+- **619 noms** et **336 descriptions** en français, issus des traductions officielles.
 
-1. Télécharger [AssetRipper](https://github.com/AssetRipper/AssetRipper) et lancer `AssetRipper.GUI.Free.exe`.
-2. Ouvrir l'interface dans le navigateur (adresse affichée dans la console).
-3. **File → Open Folder** : sélectionner le dossier `Planet Crafter_Data` du jeu (Steam → clic droit sur le jeu → Gérer → Parcourir les fichiers locaux).
-4. **Export → Exporter tous les fichiers → Exporter le projet Unity**, vers le dossier `extraction/` du projet.
-5. Repérer les icônes :
-   ```bash
-   node scripts/find-icons.mjs extraction
-   ```
-   Puis ouvrir `extraction/_icons/index.html` dans le navigateur.
+Tout se régénère avec une seule commande après une mise à jour du jeu :
 
-Pour vérifier la cohérence des données, on peut les comparer avec [PinDrop](https://pindrop.gg/planet-crafter), une base construite elle aussi à partir des fichiers du jeu.
+```bash
+npm run data
+```
+
+👉 Méthode complète, difficultés rencontrées et limites : [docs/EXTRACTION.md](docs/EXTRACTION.md)
+
+Pour vérifier la cohérence des données, elles ont été comparées à [Pindrop](https://pindrop.gg/planet-crafter), une base construite elle aussi à partir des fichiers du jeu : 546 objets visibles ici, contre 574 chez eux (build 2.008).
 
 ## Avertissement
 
 Projet de fan, non officiel et non commercial, **sans lien avec Miju Games**.
 *The Planet Crafter*, ses noms, ses visuels et ses données sont la propriété de [Miju Games](https://mijugames.com).
-Le code source de ce dépôt ne contient aucun fichier du jeu.
+Ce dépôt ne contient aucun fichier du jeu : les icônes et l'export brut sont exclus via `.gitignore`, et doivent être extraits par chacun à partir de son propre exemplaire du jeu.
 

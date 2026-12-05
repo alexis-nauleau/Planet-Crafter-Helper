@@ -2,18 +2,26 @@ import type { CSSProperties } from "react";
 import type { GameItem } from "../types/game";
 import { itemById, planetById, recipeByOutput } from "../data";
 import { originPlanets } from "../lib/origin";
-import { displayName } from "../lib/categories";
 import ItemSlot from "./ItemSlot";
 import "./ItemCard.css";
+import { descriptionOf, displayName } from "../lib/categories";
+
 
 export default function ItemCard({ item }: { item: GameItem }) {
   const origins = originPlanets(item.id);
   const color = origins.length === 1 ? planetById.get(origins[0])?.color : undefined;
   const recipe = recipeByOutput.get(item.id);
+  const description = descriptionOf(item);
 
   return (
     <article className="item-card">
-      <ItemSlot icon={item.icon} label={displayName(item)} size={80} color={color} />
+      <ItemSlot
+        icon={item.icon}
+        label={displayName(item)}
+        title={description ? `${displayName(item)}\n\n${description}` : displayName(item)}
+        size={80}
+        color={color}
+      />
       <h3>{displayName(item)}</h3>
 
       {origins.length > 0 && (
