@@ -1,0 +1,47 @@
+[
+  {
+    "id": "prime",
+    "planet": "prime",
+    "title": "Prime : terraformer la planète de départ",
+    "description": "Tout commence ici. Faites monter la terraformation jusqu'à débloquer la fusée de voyage, qui ouvre l'accès aux autres planètes.",
+    "milestones": ["LaunchPlatform", "RocketTravel1"]
+  },
+  {
+    "id": "aqualis",
+    "planet": "aqualis",
+    "title": "Aqualis : la première destination",
+    "description": "Aqualis ne dépend d'aucune autre planète, alors que Selenea et Skeo ont besoin de ses matériaux : c'est la destination logique après Prime."
+  },
+  {
+    "id": "selenea",
+    "planet": "selenea",
+    "title": "Selenea : les matériaux de fin de partie",
+    "description": "De nombreux objets avancés demandent des matériaux qu'on ne débloque que sur Selenea."
+  },
+  {
+    "id": "skeo",
+    "planet": "skeo",
+    "title": "Skeo : la dernière lune",
+    "description": "Skeo n'est accessible qu'après avoir entièrement terraformé une planète de départ (Prime, Humble, Toxicity ou Selenea)."
+  },
+  {
+    "id": "endgame",
+    "kind": "endgame",
+    "title": "Fin de partie : réunir les matériaux du système",
+    "description": "Les objets les plus avancés combinent des matériaux de plusieurs planètes. Ils se débloquent avec la terraformation du système."
+  },
+  {
+    "id": "humble",
+    "planet": "humble",
+    "optional": true,
+    "title": "Humble (DLC, facultatif)",
+    "description": "Aucune autre planète ne dépend des matériaux de Humble : visitez-la quand vous le souhaitez."
+  },
+  {
+    "id": "toxicity",
+    "planet": "toxicity",
+    "optional": true,
+    "title": "Toxicity (DLC, facultatif)",
+    "description": "Presque rien ne dépend des matériaux de Toxicity : visitez-la quand vous le souhaitez."
+  }
+]

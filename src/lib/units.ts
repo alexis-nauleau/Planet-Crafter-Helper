@@ -1,0 +1,51 @@
+// Jauges du jeu, indexées par le numéro interne unlockingWorldUnit.
+// Correspondances vérifiées en comparant des seuils de déblocage connus (voir docs/EXTRACTION.md).
+// Les unités affichées sont celles du jeu, avec un préfixe tous les ×1000.
+interface WorldUnit {
+    label: string;
+    units: string[]; // du plus petit au plus grand
+}
+
+const WORLD_UNITS: Record<number, WorldUnit> = {
+    1: { label: "Oxygène", units: ["ppq", "ppt", "ppb", "ppm", "%"] },
+    3: { label: "Chaleur", units: ["pK", "nK", "µK", "mK", "K"] },
+    4: { label: "Pression", units: ["nPa", "µPa", "mPa", "Pa", "kPa"] },
+    5: { label: "Terraformation", units: ["Ti", "kTi", "MTi", "GTi", "TTi", "PTi", "ETi", "ZTi", "YTi"] },
+    6: { label: "Biomasse", units: ["g", "kg", "t", "kt", "Mt", "Gt", "Tt"] },
+    7: { label: "Plantes", units: ["g", "kg", "t", "kt", "Mt", "Gt", "Tt"] },
+    8: { label: "Insectes", units: ["g", "kg", "t", "kt", "Mt", "Gt", "Tt"] },
+    9: { label: "Animaux", units: ["g", "kg", "t", "kt", "Mt", "Gt", "Tt"] },
+    10: { label: "Terraformation du système", units: ["Ti", "kTi", "MTi", "GTi", "TTi", "PTi", "ETi", "ZTi", "YTi"] },
+    11: { label: "Purification", units: ["", "k", "M", "G", "T", "P"] },
+};
+const SUPERSCRIPT = "⁰¹²³⁴⁵⁶⁷⁸⁹";
+
+/** 1.5e31 → "1,5 × 10³¹" */
+function scientific(value: number): string {
+    const exponent = Math.floor(Math.log10(value));
+    const mantissa = (value / 10 ** exponent).toLocaleString("fr-FR", { maximumFractionDigits: 2 });
+    const sup = String(exponent).split("").map((d) => SUPERSCRIPT[Number(d)]).join("");
+    return `${mantissa} × 10${sup}`;
+}
+
+/** 4150000000000 (unité 5) → "4,15 TTi" */
+export function formatUnlock(unit: number, value: number): string {
+    const def = WORLD_UNITS[unit];
+    if (!def) return value.toLocaleString("fr-FR");
+
+    let scaled = value;
+    let i = 0;
+    while (scaled >= 1000 && i < def.units.length - 1) {
+        scaled /= 1000;
+        i++;
+    }
+    // Au-delà du plus grand préfixe : notation scientifique dans l'unité de base (1,5 × 10³¹ Ti)
+    if (scaled >= 1000) return `${scientific(value)} ${def.units[0]}`.trim();
+
+    const number = scaled.toLocaleString("fr-FR", { maximumFractionDigits: 2 });
+    return `${number} ${def.units[i]}`.trim();
+}
+
+export function unitLabel(unit: number): string {
+    return WORLD_UNITS[unit]?.label ?? `Unité ${unit}`;
+}
