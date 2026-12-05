@@ -20,7 +20,7 @@ Certaines ressources ne se débloquent que sur une seule planète ou lune . Le g
 | Couleur et badge de la planète d'origine de chaque objet | ✅ |
 | Description officielle au survol | ✅ |
 | Fiche détaillée d'un objet (production, déblocage, « utilisé dans ») | ⏳ |
-| Page des planètes et lunes | 🚧 |
+| Page des planètes et lunes | ✅ |
 | Planificateur de progression entre les planètes | ⏳ |
 | Checklist de progression sauvegardée dans le navigateur | ⏳ |
 
