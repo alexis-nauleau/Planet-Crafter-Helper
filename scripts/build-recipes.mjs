@@ -127,6 +127,12 @@ const items = await Promise.all(defs.map(async (d) => {
     id: d.id,
     // Seuls les bâtiments ont "rotationFixed" (placement dans le monde). À confirmer sur l'export complet.
     kind: "rotationFixed" in d ? "building" : "item",
+    // Classement officiel du jeu (numéros internes, décodés dans src/lib/categories.ts)
+    category: d.itemCategory,
+    subCategory: d.itemSubCategory || undefined,
+    equipable: d.equipableType || undefined,
+    usable: d.usableType || undefined,
+    craftedIn: d.craftableInList?.length ? d.craftableInList : undefined,
     internal: internal || undefined,
     // L'unité (unlockingWorldUnit) est un numéro interne du jeu, à décoder plus tard.
     unlock: d.unlockingValue ? { unit: d.unlockingWorldUnit, value: d.unlockingValue } : undefined,

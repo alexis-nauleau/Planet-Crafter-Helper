@@ -23,6 +23,6 @@ dist-ssr
 *.sln
 *.sw?
 
-# Fichiers extraits du jeu (propriété de Miju Games)
+# Fichiers extraits du jeu (proriété de Miju Games)
 extraction/
 public/images/game/

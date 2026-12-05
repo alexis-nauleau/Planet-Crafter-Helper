@@ -24,6 +24,15 @@ export interface Planet {
 export interface GameItem {
   id: ItemId;
   kind: "item" | "building";
+    /** Catégorie interne du jeu (itemCategory), décodée dans lib/categories.ts */
+  category?: number;
+  subCategory?: number;
+  /** ≠ 0 : objet équipable */
+  equipable?: number;
+  /** ≠ 0 : objet consommable (boire, manger…) */
+  usable?: number;
+  /** Numéros des stations où l'objet se fabrique (à décoder plus tard) */
+  craftedIn?: number[];
   /** Objet interne au jeu (état, décor, cosmétique) : masqué dans l'encyclopédie */
   internal?: boolean;
   /** Seuil de déblocage. "unit" est un numéro interne du jeu, pas encore décodé. */
