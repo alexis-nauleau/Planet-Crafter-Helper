@@ -2,6 +2,11 @@
   {
     "id": "AirFilter1",
     "kind": "item",
+    "category": 1,
+    "equipable": 11,
+    "craftedIn": [
+      3
+    ],
     "unlock": {
       "unit": 5,
       "value": 3000000000
@@ -85,6 +90,7 @@
   {
     "id": "Algae1Growable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -93,6 +99,7 @@
   {
     "id": "Algae1Seed",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -136,6 +143,10 @@
   {
     "id": "Alloy",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      3
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -144,6 +155,7 @@
   {
     "id": "Aluminium",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -152,6 +164,7 @@
   {
     "id": "Amber",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [
       "skeo"
@@ -181,6 +194,7 @@
   {
     "id": "AnimalBones",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [
       "skeo"
@@ -286,6 +300,11 @@
   {
     "id": "AnimalFood1",
     "kind": "item",
+    "category": 12,
+    "usable": 1,
+    "craftedIn": [
+      5
+    ],
     "unlock": {
       "unit": 6,
       "value": 85000000000
@@ -298,6 +317,11 @@
   {
     "id": "AnimalFood2",
     "kind": "item",
+    "category": 12,
+    "usable": 1,
+    "craftedIn": [
+      5
+    ],
     "unlock": {
       "unit": 5,
       "value": 2250000000000
@@ -310,6 +334,11 @@
   {
     "id": "AnimalFood3",
     "kind": "item",
+    "category": 12,
+    "usable": 1,
+    "craftedIn": [
+      5
+    ],
     "terraformStages": [],
     "unlockInPlanets": [
       "aqualis"
@@ -338,6 +367,11 @@
   {
     "id": "AntiToxinsExplosive1",
     "kind": "item",
+    "category": 0,
+    "usable": 5,
+    "craftedIn": [
+      13
+    ],
     "unlock": {
       "unit": 11,
       "value": 150000
@@ -352,6 +386,11 @@
   {
     "id": "AntiToxinsExplosive2",
     "kind": "item",
+    "category": 0,
+    "usable": 5,
+    "craftedIn": [
+      13
+    ],
     "unlock": {
       "unit": 11,
       "value": 7600000
@@ -437,6 +476,8 @@
   {
     "id": "astrofood",
     "kind": "item",
+    "category": 12,
+    "usable": 1,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -445,6 +486,12 @@
   {
     "id": "astrofood2",
     "kind": "item",
+    "category": 12,
+    "usable": 1,
+    "craftedIn": [
+      5,
+      9
+    ],
     "unlock": {
       "unit": 8,
       "value": 15000
@@ -472,6 +519,12 @@
   {
     "id": "Backpack1",
     "kind": "item",
+    "category": 1,
+    "equipable": 2,
+    "craftedIn": [
+      1,
+      2
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -480,6 +533,11 @@
   {
     "id": "Backpack2",
     "kind": "item",
+    "category": 1,
+    "equipable": 2,
+    "craftedIn": [
+      2
+    ],
     "unlock": {
       "unit": 5,
       "value": 300
@@ -492,6 +550,11 @@
   {
     "id": "Backpack3",
     "kind": "item",
+    "category": 1,
+    "equipable": 2,
+    "craftedIn": [
+      2
+    ],
     "unlock": {
       "unit": 5,
       "value": 2500
@@ -504,6 +567,11 @@
   {
     "id": "Backpack4",
     "kind": "item",
+    "category": 1,
+    "equipable": 2,
+    "craftedIn": [
+      3
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -512,6 +580,11 @@
   {
     "id": "Backpack5",
     "kind": "item",
+    "category": 1,
+    "equipable": 2,
+    "craftedIn": [
+      3
+    ],
     "unlock": {
       "unit": 5,
       "value": 5000000
@@ -524,6 +597,11 @@
   {
     "id": "Backpack6",
     "kind": "item",
+    "category": 1,
+    "equipable": 2,
+    "craftedIn": [
+      3
+    ],
     "unlock": {
       "unit": 5,
       "value": 350000000000
@@ -536,6 +614,11 @@
   {
     "id": "Backpack7",
     "kind": "item",
+    "category": 1,
+    "equipable": 2,
+    "craftedIn": [
+      3
+    ],
     "unlock": {
       "unit": 10,
       "value": 10000000000000000000
@@ -548,6 +631,10 @@
   {
     "id": "Bacteria1",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -556,6 +643,10 @@
   {
     "id": "BalzarQuartz",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      11
+    ],
     "unlock": {
       "unit": 5,
       "value": 400000000000
@@ -570,6 +661,7 @@
   {
     "id": "Bauxite",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [
       "humble"
@@ -624,6 +716,7 @@
   {
     "id": "Bee1Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -633,6 +726,11 @@
   {
     "id": "Bee1Larvae",
     "kind": "item",
+    "category": 6,
+    "subCategory": 2,
+    "craftedIn": [
+      7
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -728,6 +826,10 @@
   {
     "id": "Bioplastic1",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -736,6 +838,7 @@
   {
     "id": "BlueprintAutocrafter",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -744,6 +847,7 @@
   {
     "id": "BlueprintBedDoubleColored",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -752,6 +856,7 @@
   {
     "id": "BlueprintContainer3",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -760,6 +865,7 @@
   {
     "id": "BlueprintCookingStation",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -768,6 +874,7 @@
   {
     "id": "BlueprintDeparturePlatform",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -776,6 +883,7 @@
   {
     "id": "BlueprintDrone2",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -784,6 +892,7 @@
   {
     "id": "BlueprintEquipmentIncrease2",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -792,6 +901,7 @@
   {
     "id": "BlueprintEquipmentIncrease5",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -800,6 +910,7 @@
   {
     "id": "BlueprintFireplace",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -808,6 +919,7 @@
   {
     "id": "BlueprintFlare",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -816,6 +928,7 @@
   {
     "id": "BlueprintFountainBig",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -824,6 +937,7 @@
   {
     "id": "BlueprintHologramGenerator",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -832,6 +946,7 @@
   {
     "id": "BlueprintLightBoxMedium",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -840,6 +955,7 @@
   {
     "id": "BlueprintPod9xA",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -848,6 +964,7 @@
   {
     "id": "BlueprintPod9xB",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -856,6 +973,7 @@
   {
     "id": "BlueprintPod9xC",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -864,6 +982,7 @@
   {
     "id": "BlueprintShower",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -872,6 +991,7 @@
   {
     "id": "BlueprintSmartFabric",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -880,6 +1000,7 @@
   {
     "id": "BlueprintSofaColored",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -888,6 +1009,7 @@
   {
     "id": "BlueprintSolarQuartz",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -896,6 +1018,7 @@
   {
     "id": "BlueprintT1",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -904,6 +1027,7 @@
   {
     "id": "BlueprintToxicityDiorama1",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -912,6 +1036,7 @@
   {
     "id": "BlueprintToxicityDiorama2",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -920,6 +1045,7 @@
   {
     "id": "BlueprintTradePlatform",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -928,6 +1054,7 @@
   {
     "id": "BlueprintTreePlanter",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -936,6 +1063,7 @@
   {
     "id": "BlueprintVehicleJetpack1",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -944,6 +1072,7 @@
   {
     "id": "BlueprintWallWaterLife",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -952,6 +1081,7 @@
   {
     "id": "BlueprintWardensChip",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -960,6 +1090,11 @@
   {
     "id": "BootsSpeed1",
     "kind": "item",
+    "category": 1,
+    "equipable": 8,
+    "craftedIn": [
+      2
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -968,6 +1103,11 @@
   {
     "id": "BootsSpeed2",
     "kind": "item",
+    "category": 1,
+    "equipable": 8,
+    "craftedIn": [
+      2
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -976,6 +1116,11 @@
   {
     "id": "BootsSpeed3",
     "kind": "item",
+    "category": 1,
+    "equipable": 8,
+    "craftedIn": [
+      2
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -984,6 +1129,7 @@
   {
     "id": "Butterfly10Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -993,6 +1139,11 @@
   {
     "id": "Butterfly10Larvae",
     "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
     "unlock": {
       "unit": 7,
       "value": 2000000000
@@ -1005,6 +1156,7 @@
   {
     "id": "Butterfly11Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1014,6 +1166,8 @@
   {
     "id": "Butterfly11Larvae",
     "kind": "item",
+    "category": 6,
+    "subCategory": 1,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1023,6 +1177,7 @@
   {
     "id": "Butterfly12Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1032,6 +1187,8 @@
   {
     "id": "Butterfly12Larvae",
     "kind": "item",
+    "category": 6,
+    "subCategory": 1,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1041,6 +1198,7 @@
   {
     "id": "Butterfly13Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1050,6 +1208,8 @@
   {
     "id": "Butterfly13Larvae",
     "kind": "item",
+    "category": 6,
+    "subCategory": 1,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1059,6 +1219,7 @@
   {
     "id": "Butterfly14Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1068,6 +1229,8 @@
   {
     "id": "Butterfly14Larvae",
     "kind": "item",
+    "category": 6,
+    "subCategory": 1,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1077,6 +1240,7 @@
   {
     "id": "Butterfly15Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1085,6 +1249,8 @@
   {
     "id": "Butterfly15Larvae",
     "kind": "item",
+    "category": 6,
+    "subCategory": 1,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1094,6 +1260,7 @@
   {
     "id": "Butterfly16Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1103,6 +1270,11 @@
   {
     "id": "Butterfly16Larvae",
     "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
     "unlock": {
       "unit": 7,
       "value": 8400000000
@@ -1115,6 +1287,7 @@
   {
     "id": "Butterfly17Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1124,6 +1297,11 @@
   {
     "id": "Butterfly17Larvae",
     "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
     "unlock": {
       "unit": 7,
       "value": 22100000000
@@ -1136,6 +1314,7 @@
   {
     "id": "Butterfly18Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1144,6 +1323,11 @@
   {
     "id": "Butterfly18Larvae",
     "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1153,6 +1337,7 @@
   {
     "id": "Butterfly19Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1162,6 +1347,11 @@
   {
     "id": "Butterfly19Larvae",
     "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1171,6 +1361,7 @@
   {
     "id": "Butterfly1Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1179,6 +1370,11 @@
   {
     "id": "Butterfly1Larvae",
     "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -1187,6 +1383,7 @@
   {
     "id": "Butterfly20Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1196,6 +1393,8 @@
   {
     "id": "Butterfly20Larvae",
     "kind": "item",
+    "category": 6,
+    "subCategory": 1,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1205,6 +1404,7 @@
   {
     "id": "Butterfly21Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1213,6 +1413,11 @@
   {
     "id": "Butterfly21Larvae",
     "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
     "unlock": {
       "unit": 6,
       "value": 10000000000
@@ -1227,6 +1432,7 @@
   {
     "id": "Butterfly2Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1236,6 +1442,11 @@
   {
     "id": "Butterfly2Larvae",
     "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1245,6 +1456,7 @@
   {
     "id": "Butterfly3Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1254,6 +1466,11 @@
   {
     "id": "Butterfly3Larvae",
     "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1263,6 +1480,7 @@
   {
     "id": "Butterfly4Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1272,6 +1490,11 @@
   {
     "id": "Butterfly4Larvae",
     "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1281,6 +1504,7 @@
   {
     "id": "Butterfly5Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1290,6 +1514,11 @@
   {
     "id": "Butterfly5Larvae",
     "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1299,6 +1528,7 @@
   {
     "id": "Butterfly6Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1308,6 +1538,11 @@
   {
     "id": "Butterfly6Larvae",
     "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1317,6 +1552,7 @@
   {
     "id": "Butterfly7Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1326,6 +1562,11 @@
   {
     "id": "Butterfly7Larvae",
     "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -1334,6 +1575,7 @@
   {
     "id": "Butterfly8Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1343,6 +1585,11 @@
   {
     "id": "Butterfly8Larvae",
     "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
     "unlock": {
       "unit": 7,
       "value": 550000000
@@ -1355,6 +1602,7 @@
   {
     "id": "Butterfly9Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1363,6 +1611,11 @@
   {
     "id": "Butterfly9Larvae",
     "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
     "unlock": {
       "unit": 7,
       "value": 870000000
@@ -1483,6 +1736,7 @@
   {
     "id": "ChlorineCapsule1",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -1491,6 +1745,10 @@
   {
     "id": "CircuitBoard1",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      3
+    ],
     "unlock": {
       "unit": 5,
       "value": 160000000000
@@ -1503,6 +1761,7 @@
   {
     "id": "Cobalt",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -1584,6 +1843,11 @@
   {
     "id": "CookCake1",
     "kind": "item",
+    "category": 0,
+    "usable": 6,
+    "craftedIn": [
+      9
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -1592,6 +1856,10 @@
   {
     "id": "CookChocolate",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      9
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -1600,6 +1868,8 @@
   {
     "id": "CookCocoaGrowable",
     "kind": "item",
+    "category": 12,
+    "usable": 1,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1609,6 +1879,7 @@
   {
     "id": "CookCocoaSeed",
     "kind": "item",
+    "category": 3,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -1617,6 +1888,11 @@
   {
     "id": "CookCookie1",
     "kind": "item",
+    "category": 12,
+    "usable": 1,
+    "craftedIn": [
+      9
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -1625,6 +1901,11 @@
   {
     "id": "CookCroissant",
     "kind": "item",
+    "category": 12,
+    "usable": 1,
+    "craftedIn": [
+      9
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -1633,6 +1914,10 @@
   {
     "id": "CookFlour",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      9
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -1649,6 +1934,11 @@
   {
     "id": "CookStew1",
     "kind": "item",
+    "category": 12,
+    "usable": 1,
+    "craftedIn": [
+      9
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -1657,6 +1947,11 @@
   {
     "id": "CookStewFish1",
     "kind": "item",
+    "category": 12,
+    "usable": 1,
+    "craftedIn": [
+      9
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -1665,6 +1960,8 @@
   {
     "id": "CookWheatGrowable",
     "kind": "item",
+    "category": 12,
+    "usable": 1,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1674,6 +1971,7 @@
   {
     "id": "CookWheatSeed",
     "kind": "item",
+    "category": 3,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -1682,6 +1980,10 @@
   {
     "id": "CosmicQuartz",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      11
+    ],
     "unlock": {
       "unit": 10,
       "value": 5e+36
@@ -1736,6 +2038,7 @@
   {
     "id": "DebrisContainer1",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -1842,6 +2145,7 @@
   {
     "id": "DNASequence",
     "kind": "item",
+    "category": 11,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -1850,6 +2154,7 @@
   {
     "id": "Dolomite",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [
       "humble"
@@ -1952,6 +2257,10 @@
   {
     "id": "Drone1",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      8
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -1960,6 +2269,10 @@
   {
     "id": "Drone2",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      8
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -1968,6 +2281,10 @@
   {
     "id": "Drone3",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      8
+    ],
     "unlock": {
       "unit": 10,
       "value": 1e+32
@@ -1988,6 +2305,7 @@
   {
     "id": "DroneLog",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -2136,6 +2454,11 @@
   {
     "id": "EquipmentIncrease1",
     "kind": "item",
+    "category": 1,
+    "equipable": 3,
+    "craftedIn": [
+      2
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -2144,6 +2467,11 @@
   {
     "id": "EquipmentIncrease2",
     "kind": "item",
+    "category": 1,
+    "equipable": 3,
+    "craftedIn": [
+      2
+    ],
     "unlock": {
       "unit": 3,
       "value": 10000
@@ -2156,6 +2484,11 @@
   {
     "id": "EquipmentIncrease3",
     "kind": "item",
+    "category": 1,
+    "equipable": 3,
+    "craftedIn": [
+      2
+    ],
     "unlock": {
       "unit": 5,
       "value": 1000000000
@@ -2168,6 +2501,11 @@
   {
     "id": "EquipmentIncrease4",
     "kind": "item",
+    "category": 1,
+    "equipable": 3,
+    "craftedIn": [
+      2
+    ],
     "unlock": {
       "unit": 5,
       "value": 86500000000
@@ -2180,6 +2518,11 @@
   {
     "id": "EquipmentIncrease5",
     "kind": "item",
+    "category": 1,
+    "equipable": 3,
+    "craftedIn": [
+      2
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -2228,6 +2571,11 @@
   {
     "id": "Explosive",
     "kind": "item",
+    "category": 0,
+    "usable": 5,
+    "craftedIn": [
+      5
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -2236,6 +2584,10 @@
   {
     "id": "FabricBlue",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5
+    ],
     "unlock": {
       "unit": 8,
       "value": 950000
@@ -2316,6 +2668,10 @@
   {
     "id": "Fertilizer1",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -2324,6 +2680,10 @@
   {
     "id": "Fertilizer2",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -2332,6 +2692,10 @@
   {
     "id": "Fertilizer3",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5
+    ],
     "terraformStages": [],
     "unlockInPlanets": [
       "aqualis"
@@ -2353,6 +2717,11 @@
   {
     "id": "Fish10Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2362,6 +2731,7 @@
   {
     "id": "Fish10Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2371,6 +2741,11 @@
   {
     "id": "Fish11Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2380,6 +2755,7 @@
   {
     "id": "Fish11Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2389,6 +2765,11 @@
   {
     "id": "Fish12Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2398,6 +2779,7 @@
   {
     "id": "Fish12Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2407,6 +2789,11 @@
   {
     "id": "Fish13Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2416,6 +2803,7 @@
   {
     "id": "Fish13Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2425,6 +2813,11 @@
   {
     "id": "Fish14Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [
@@ -2436,6 +2829,7 @@
   {
     "id": "Fish14Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2445,6 +2839,11 @@
   {
     "id": "Fish15Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [
@@ -2456,6 +2855,7 @@
   {
     "id": "Fish15Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2465,6 +2865,11 @@
   {
     "id": "Fish1Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
     "unlock": {
       "unit": 6,
       "value": 30000000000
@@ -2477,6 +2882,7 @@
   {
     "id": "Fish1Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2486,6 +2892,11 @@
   {
     "id": "Fish2Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2495,6 +2906,7 @@
   {
     "id": "Fish2Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2504,6 +2916,11 @@
   {
     "id": "Fish3Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
     "unlock": {
       "unit": 6,
       "value": 35000000000
@@ -2516,6 +2933,7 @@
   {
     "id": "Fish3Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2524,6 +2942,11 @@
   {
     "id": "Fish4Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -2532,6 +2955,7 @@
   {
     "id": "Fish4Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2541,6 +2965,11 @@
   {
     "id": "Fish5Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
     "unlock": {
       "unit": 9,
       "value": 50000
@@ -2553,6 +2982,7 @@
   {
     "id": "Fish5Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2562,6 +2992,11 @@
   {
     "id": "Fish6Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
     "unlock": {
       "unit": 9,
       "value": 250000
@@ -2574,6 +3009,7 @@
   {
     "id": "Fish6Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2583,6 +3019,11 @@
   {
     "id": "Fish7Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2592,6 +3033,7 @@
   {
     "id": "Fish7Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2601,6 +3043,11 @@
   {
     "id": "Fish8Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2610,6 +3057,7 @@
   {
     "id": "Fish8Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2619,6 +3067,11 @@
   {
     "id": "Fish9Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2628,6 +3081,7 @@
   {
     "id": "Fish9Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2691,6 +3145,11 @@
   {
     "id": "Flare",
     "kind": "item",
+    "category": 0,
+    "usable": 5,
+    "craftedIn": [
+      5
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -2813,6 +3272,11 @@
   {
     "id": "Frog10Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2822,6 +3286,7 @@
   {
     "id": "Frog10Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2831,6 +3296,11 @@
   {
     "id": "Frog11Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2840,6 +3310,7 @@
   {
     "id": "Frog11Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2849,6 +3320,11 @@
   {
     "id": "Frog12Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2858,6 +3334,7 @@
   {
     "id": "Frog12Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2867,6 +3344,11 @@
   {
     "id": "Frog13Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2876,6 +3358,7 @@
   {
     "id": "Frog13Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2885,6 +3368,11 @@
   {
     "id": "Frog14Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
     "unlock": {
       "unit": 6,
       "value": 10000000000
@@ -2899,6 +3387,7 @@
   {
     "id": "Frog14Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2908,6 +3397,11 @@
   {
     "id": "Frog15Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
     "unlock": {
       "unit": 6,
       "value": 10000000000
@@ -2922,6 +3416,7 @@
   {
     "id": "Frog15Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2931,6 +3426,11 @@
   {
     "id": "Frog16Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
     "unlock": {
       "unit": 6,
       "value": 100000000000
@@ -2945,6 +3445,7 @@
   {
     "id": "Frog16Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2954,6 +3455,11 @@
   {
     "id": "Frog1Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
     "unlock": {
       "unit": 9,
       "value": 165000000
@@ -2966,6 +3472,7 @@
   {
     "id": "Frog1Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2975,6 +3482,11 @@
   {
     "id": "Frog2Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
     "unlock": {
       "unit": 5,
       "value": 450000000000
@@ -2987,6 +3499,7 @@
   {
     "id": "Frog2Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -2996,6 +3509,11 @@
   {
     "id": "Frog3Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -3005,6 +3523,7 @@
   {
     "id": "Frog3Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -3014,6 +3533,11 @@
   {
     "id": "Frog4Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
     "unlock": {
       "unit": 6,
       "value": 80000000000
@@ -3026,6 +3550,7 @@
   {
     "id": "Frog4Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -3035,6 +3560,11 @@
   {
     "id": "Frog5Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
     "unlock": {
       "unit": 8,
       "value": 12000000000
@@ -3047,6 +3577,7 @@
   {
     "id": "Frog5Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -3056,6 +3587,11 @@
   {
     "id": "Frog6Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -3065,6 +3601,7 @@
   {
     "id": "Frog6Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -3074,6 +3611,11 @@
   {
     "id": "Frog7Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
     "unlock": {
       "unit": 9,
       "value": 35000000
@@ -3086,6 +3628,7 @@
   {
     "id": "Frog7Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -3095,6 +3638,11 @@
   {
     "id": "Frog8Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -3104,6 +3652,7 @@
   {
     "id": "Frog8Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -3113,6 +3662,11 @@
   {
     "id": "Frog9Eggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
     "unlock": {
       "unit": 9,
       "value": 600000000
@@ -3125,6 +3679,7 @@
   {
     "id": "Frog9Hatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -3146,6 +3701,11 @@
   {
     "id": "FrogGoldEggs",
     "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -3155,6 +3715,7 @@
   {
     "id": "FrogGoldHatched",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -3164,6 +3725,11 @@
   {
     "id": "FuseAnimals1",
     "kind": "item",
+    "category": 8,
+    "subCategory": 15,
+    "craftedIn": [
+      11
+    ],
     "unlock": {
       "unit": 5,
       "value": 100000000
@@ -3178,6 +3744,10 @@
   {
     "id": "FuseCartridge",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      11
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -3186,6 +3756,11 @@
   {
     "id": "FuseEnergy1",
     "kind": "item",
+    "category": 8,
+    "subCategory": 6,
+    "craftedIn": [
+      11
+    ],
     "unlock": {
       "unit": 10,
       "value": 5e+35
@@ -3198,6 +3773,11 @@
   {
     "id": "FuseGrowth1",
     "kind": "item",
+    "category": 8,
+    "subCategory": 16,
+    "craftedIn": [
+      11
+    ],
     "terraformStages": [],
     "unlockInPlanets": [
       "selenea"
@@ -3208,6 +3788,8 @@
   {
     "id": "FuseHeat1",
     "kind": "item",
+    "category": 8,
+    "subCategory": 8,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -3216,6 +3798,11 @@
   {
     "id": "FuseInsects1",
     "kind": "item",
+    "category": 8,
+    "subCategory": 17,
+    "craftedIn": [
+      11
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -3224,6 +3811,8 @@
   {
     "id": "FuseOxygen1",
     "kind": "item",
+    "category": 8,
+    "subCategory": 9,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -3232,6 +3821,8 @@
   {
     "id": "FusePlants1",
     "kind": "item",
+    "category": 8,
+    "subCategory": 11,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -3240,6 +3831,8 @@
   {
     "id": "FusePressure1",
     "kind": "item",
+    "category": 8,
+    "subCategory": 10,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -3248,6 +3841,8 @@
   {
     "id": "FuseProduction1",
     "kind": "item",
+    "category": 8,
+    "subCategory": 7,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -3256,6 +3851,12 @@
   {
     "id": "FusePurification1",
     "kind": "item",
+    "category": 8,
+    "subCategory": 18,
+    "craftedIn": [
+      11,
+      13
+    ],
     "unlock": {
       "unit": 5,
       "value": 100000000
@@ -3270,6 +3871,11 @@
   {
     "id": "FuseTradeRocketsSpeed1",
     "kind": "item",
+    "category": 8,
+    "subCategory": 12,
+    "craftedIn": [
+      11
+    ],
     "unlock": {
       "unit": 10,
       "value": 2.5e+30
@@ -3282,6 +3888,10 @@
   {
     "id": "FusionEnergyCell",
     "kind": "item",
+    "category": 4,
+    "craftedIn": [
+      3
+    ],
     "unlock": {
       "unit": 5,
       "value": 38000000000
@@ -3389,6 +3999,7 @@
   {
     "id": "GeneticTrait",
     "kind": "item",
+    "category": 10,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -3654,6 +4265,8 @@
   {
     "id": "honey",
     "kind": "item",
+    "category": 12,
+    "usable": 1,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -3662,6 +4275,12 @@
   {
     "id": "HudChipCleanConstruction",
     "kind": "item",
+    "category": 1,
+    "equipable": 12,
+    "craftedIn": [
+      1,
+      2
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -3670,6 +4289,11 @@
   {
     "id": "HudCompass",
     "kind": "item",
+    "category": 1,
+    "equipable": 9,
+    "craftedIn": [
+      2
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -3678,6 +4302,7 @@
   {
     "id": "ice",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -3770,6 +4395,7 @@
   {
     "id": "Iridium",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -3778,6 +4404,7 @@
   {
     "id": "Iron",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -3798,6 +4425,11 @@
   {
     "id": "Jetpack1",
     "kind": "item",
+    "category": 1,
+    "equipable": 10,
+    "craftedIn": [
+      3
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -3806,6 +4438,11 @@
   {
     "id": "Jetpack2",
     "kind": "item",
+    "category": 1,
+    "equipable": 10,
+    "craftedIn": [
+      3
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -3814,6 +4451,11 @@
   {
     "id": "Jetpack3",
     "kind": "item",
+    "category": 1,
+    "equipable": 10,
+    "craftedIn": [
+      3
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -3822,6 +4464,11 @@
   {
     "id": "Jetpack4",
     "kind": "item",
+    "category": 1,
+    "equipable": 10,
+    "craftedIn": [
+      3
+    ],
     "unlock": {
       "unit": 9,
       "value": 1000000000
@@ -3834,6 +4481,11 @@
   {
     "id": "Jetpack5",
     "kind": "item",
+    "category": 1,
+    "equipable": 10,
+    "craftedIn": [
+      3
+    ],
     "unlock": {
       "unit": 10,
       "value": 1.5e+31
@@ -3846,6 +4498,7 @@
   {
     "id": "Keycard1",
     "kind": "item",
+    "category": 9,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -3854,6 +4507,7 @@
   {
     "id": "KeyCard2",
     "kind": "item",
+    "category": 9,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -3874,6 +4528,11 @@
   {
     "id": "LarvaeBase1",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      7,
+      5
+    ],
     "unlock": {
       "unit": 9,
       "value": 22000000
@@ -3886,6 +4545,7 @@
   {
     "id": "LarvaeBase2",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -3894,6 +4554,11 @@
   {
     "id": "LarvaeBase3",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5,
+      7
+    ],
     "unlock": {
       "unit": 9,
       "value": 92000000
@@ -3956,6 +4621,7 @@
   {
     "id": "Magnesium",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -3964,6 +4630,10 @@
   {
     "id": "MagnetarQuartz",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      11
+    ],
     "terraformStages": [],
     "unlockInPlanets": [
       "skeo"
@@ -3974,6 +4644,11 @@
   {
     "id": "MapChip",
     "kind": "item",
+    "category": 1,
+    "equipable": 13,
+    "craftedIn": [
+      2
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -3995,6 +4670,7 @@
   {
     "id": "MethanCapsule1",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4003,6 +4679,7 @@
   {
     "id": "MicroPlastics",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4011,6 +4688,7 @@
   {
     "id": "Minable-Tungsten",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4019,6 +4697,12 @@
   {
     "id": "MultiBuild",
     "kind": "item",
+    "category": 1,
+    "equipable": 6,
+    "craftedIn": [
+      1,
+      2
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4027,6 +4711,12 @@
   {
     "id": "MultiDeconstruct",
     "kind": "item",
+    "category": 1,
+    "equipable": 5,
+    "craftedIn": [
+      1,
+      2
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4035,6 +4725,11 @@
   {
     "id": "MultiToolCleaningGooChip1",
     "kind": "item",
+    "category": 1,
+    "equipable": 17,
+    "craftedIn": [
+      13
+    ],
     "terraformStages": [],
     "unlockInPlanets": [
       "toxicity"
@@ -4045,6 +4740,11 @@
   {
     "id": "MultiToolCleaningGooChip2",
     "kind": "item",
+    "category": 1,
+    "equipable": 17,
+    "craftedIn": [
+      13
+    ],
     "unlock": {
       "unit": 11,
       "value": 5000
@@ -4059,6 +4759,11 @@
   {
     "id": "MultiToolCleaningGooChip3",
     "kind": "item",
+    "category": 1,
+    "equipable": 17,
+    "craftedIn": [
+      13
+    ],
     "unlock": {
       "unit": 11,
       "value": 75000
@@ -4073,6 +4778,11 @@
   {
     "id": "MultiToolCleaningGooChip4",
     "kind": "item",
+    "category": 1,
+    "equipable": 17,
+    "craftedIn": [
+      13
+    ],
     "unlock": {
       "unit": 11,
       "value": 2500000
@@ -4087,6 +4797,12 @@
   {
     "id": "MultiToolDeconstruct2",
     "kind": "item",
+    "category": 1,
+    "equipable": 5,
+    "craftedIn": [
+      1,
+      2
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4095,6 +4811,12 @@
   {
     "id": "MultiToolDeconstruct3",
     "kind": "item",
+    "category": 1,
+    "equipable": 5,
+    "craftedIn": [
+      1,
+      2
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4103,6 +4825,12 @@
   {
     "id": "MultiToolLight",
     "kind": "item",
+    "category": 1,
+    "equipable": 4,
+    "craftedIn": [
+      1,
+      2
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4111,6 +4839,11 @@
   {
     "id": "MultiToolLight2",
     "kind": "item",
+    "category": 1,
+    "equipable": 4,
+    "craftedIn": [
+      2
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4119,6 +4852,11 @@
   {
     "id": "MultiToolLight3",
     "kind": "item",
+    "category": 1,
+    "equipable": 4,
+    "craftedIn": [
+      2
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4127,6 +4865,11 @@
   {
     "id": "MultiToolMineSpeed1",
     "kind": "item",
+    "category": 1,
+    "equipable": 7,
+    "craftedIn": [
+      2
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4135,6 +4878,11 @@
   {
     "id": "MultiToolMineSpeed2",
     "kind": "item",
+    "category": 1,
+    "equipable": 7,
+    "craftedIn": [
+      2
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4143,6 +4891,11 @@
   {
     "id": "MultiToolMineSpeed3",
     "kind": "item",
+    "category": 1,
+    "equipable": 7,
+    "craftedIn": [
+      2
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4151,6 +4904,11 @@
   {
     "id": "MultiToolMineSpeed4",
     "kind": "item",
+    "category": 1,
+    "equipable": 7,
+    "craftedIn": [
+      2
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4159,6 +4917,10 @@
   {
     "id": "Mutagen1",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4167,6 +4929,10 @@
   {
     "id": "Mutagen2",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5
+    ],
     "unlock": {
       "unit": 8,
       "value": 50000000
@@ -4179,6 +4945,10 @@
   {
     "id": "Mutagen3",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5
+    ],
     "unlock": {
       "unit": 5,
       "value": 122000000000
@@ -4191,6 +4961,10 @@
   {
     "id": "Mutagen4",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5
+    ],
     "unlock": {
       "unit": 5,
       "value": 142000000000
@@ -4203,6 +4977,7 @@
   {
     "id": "NitrogenCapsule1",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4211,6 +4986,7 @@
   {
     "id": "Obsidian",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4361,6 +5137,7 @@
   {
     "id": "Osmium",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4380,6 +5157,12 @@
   {
     "id": "OxygenCapsule1",
     "kind": "item",
+    "category": 0,
+    "usable": 2,
+    "craftedIn": [
+      1,
+      2
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4388,6 +5171,12 @@
   {
     "id": "OxygenTank1",
     "kind": "item",
+    "category": 1,
+    "equipable": 1,
+    "craftedIn": [
+      1,
+      2
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4396,6 +5185,11 @@
   {
     "id": "OxygenTank2",
     "kind": "item",
+    "category": 1,
+    "equipable": 1,
+    "craftedIn": [
+      2
+    ],
     "unlock": {
       "unit": 4,
       "value": 70
@@ -4408,6 +5202,11 @@
   {
     "id": "OxygenTank3",
     "kind": "item",
+    "category": 1,
+    "equipable": 1,
+    "craftedIn": [
+      2
+    ],
     "unlock": {
       "unit": 1,
       "value": 5000
@@ -4420,6 +5219,11 @@
   {
     "id": "OxygenTank4",
     "kind": "item",
+    "category": 1,
+    "equipable": 1,
+    "craftedIn": [
+      3
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4428,6 +5232,11 @@
   {
     "id": "OxygenTank5",
     "kind": "item",
+    "category": 1,
+    "equipable": 1,
+    "craftedIn": [
+      3
+    ],
     "unlock": {
       "unit": 10,
       "value": 6e+23
@@ -4440,6 +5249,7 @@
   {
     "id": "Phosphorus",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [
       "aqualis"
@@ -4450,6 +5260,7 @@
   {
     "id": "Phytoplankton1",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4458,6 +5269,7 @@
   {
     "id": "Phytoplankton2",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4466,6 +5278,7 @@
   {
     "id": "Phytoplankton3",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4474,6 +5287,7 @@
   {
     "id": "Phytoplankton4",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4482,6 +5296,11 @@
   {
     "id": "PinChip1",
     "kind": "item",
+    "category": 1,
+    "equipable": 14,
+    "craftedIn": [
+      2
+    ],
     "unlock": {
       "unit": 5,
       "value": 550000
@@ -4494,6 +5313,11 @@
   {
     "id": "PinChip2",
     "kind": "item",
+    "category": 1,
+    "equipable": 14,
+    "craftedIn": [
+      2
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4502,6 +5326,11 @@
   {
     "id": "PinChip3",
     "kind": "item",
+    "category": 1,
+    "equipable": 14,
+    "craftedIn": [
+      2
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4536,6 +5365,10 @@
   {
     "id": "PlasticPolymer",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      13
+    ],
     "terraformStages": [],
     "unlockInPlanets": [
       "toxicity"
@@ -4735,6 +5568,11 @@
   {
     "id": "PristineMushroom",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5,
+      13
+    ],
     "terraformStages": [],
     "unlockInPlanets": [
       "toxicity"
@@ -4753,6 +5591,7 @@
   {
     "id": "ProceduralWreckContainer1",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -4761,6 +5600,7 @@
   {
     "id": "ProceduralWreckContainer2",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -4777,6 +5617,11 @@
   {
     "id": "PulsarQuartz",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5,
+      11
+    ],
     "unlock": {
       "unit": 5,
       "value": 175000000000
@@ -4789,6 +5634,11 @@
   {
     "id": "PurificationCapsule",
     "kind": "item",
+    "category": 0,
+    "usable": 7,
+    "craftedIn": [
+      13
+    ],
     "terraformStages": [],
     "unlockInPlanets": [
       "toxicity"
@@ -4799,6 +5649,10 @@
   {
     "id": "PurificationGel",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      13
+    ],
     "unlock": {
       "unit": 11,
       "value": 750000
@@ -4813,6 +5667,11 @@
   {
     "id": "PurifiedWater",
     "kind": "item",
+    "category": 0,
+    "usable": 3,
+    "craftedIn": [
+      13
+    ],
     "unlock": {
       "unit": 9,
       "value": 120000000
@@ -4842,6 +5701,10 @@
   {
     "id": "QuasarQuartz",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      11
+    ],
     "terraformStages": [],
     "unlockInPlanets": [
       "aqualis"
@@ -4879,6 +5742,10 @@
   {
     "id": "RedPowder1",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4887,6 +5754,10 @@
   {
     "id": "RocketAnimals1",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
     "unlock": {
       "unit": 6,
       "value": 70000000000
@@ -4899,6 +5770,10 @@
   {
     "id": "RocketAnimals2",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
     "unlock": {
       "unit": 6,
       "value": 70000000000
@@ -4913,6 +5788,10 @@
   {
     "id": "RocketBiomass1",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
     "unlock": {
       "unit": 6,
       "value": 175000
@@ -4925,6 +5804,10 @@
   {
     "id": "RocketBiomass2",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
     "unlock": {
       "unit": 10,
       "value": 5e+27
@@ -4937,6 +5820,10 @@
   {
     "id": "RocketDeparture1",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      12
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4945,6 +5832,10 @@
   {
     "id": "RocketDrones1",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4953,6 +5844,10 @@
   {
     "id": "RocketHeat1",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4961,6 +5856,10 @@
   {
     "id": "RocketHeat2",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
     "terraformStages": [],
     "unlockInPlanets": [
       "selenea"
@@ -4971,6 +5870,10 @@
   {
     "id": "RocketInformations1",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4979,6 +5882,10 @@
   {
     "id": "RocketInformations2",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4987,6 +5894,10 @@
   {
     "id": "RocketInsects1",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
     "unlock": {
       "unit": 6,
       "value": 17700500000
@@ -4999,6 +5910,10 @@
   {
     "id": "RocketInsects2",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
     "unlock": {
       "unit": 10,
       "value": 5e+31
@@ -5011,6 +5926,10 @@
   {
     "id": "RocketMap1",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -5019,6 +5938,10 @@
   {
     "id": "RocketMap2",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -5027,6 +5950,10 @@
   {
     "id": "RocketMap3",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -5035,6 +5962,10 @@
   {
     "id": "RocketMap4",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -5043,6 +5974,10 @@
   {
     "id": "RocketOxygen1",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
     "unlock": {
       "unit": 5,
       "value": 650000000
@@ -5055,6 +5990,10 @@
   {
     "id": "RocketOxygen2",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
     "unlock": {
       "unit": 10,
       "value": 5e+37
@@ -5067,6 +6006,10 @@
   {
     "id": "RocketPressure1",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -5075,6 +6018,10 @@
   {
     "id": "RocketPressure2",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
     "unlock": {
       "unit": 10,
       "value": 5e+32
@@ -5087,6 +6034,10 @@
   {
     "id": "RocketPurification1",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
     "unlock": {
       "unit": 11,
       "value": 4000000
@@ -5101,6 +6052,10 @@
   {
     "id": "RocketReactor",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      3
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -5109,6 +6064,10 @@
   {
     "id": "RocketReactor2",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      3
+    ],
     "unlock": {
       "unit": 10,
       "value": 1e+33
@@ -5121,6 +6080,10 @@
   {
     "id": "RocketToxicInformations1",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
     "unlock": {
       "unit": 11,
       "value": 125000000
@@ -5135,6 +6098,10 @@
   {
     "id": "RocketTravel1",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      12
+    ],
     "unlock": {
       "unit": 5,
       "value": 4150000000000
@@ -5155,6 +6122,10 @@
   {
     "id": "Rod-alloy",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      3
+    ],
     "unlock": {
       "unit": 5,
       "value": 750000000
@@ -5167,6 +6138,10 @@
   {
     "id": "Rod-iridium",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      3
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -5175,6 +6150,10 @@
   {
     "id": "Rod-osmium",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      3
+    ],
     "unlock": {
       "unit": 5,
       "value": 35000000000
@@ -5187,6 +6166,10 @@
   {
     "id": "Rod-plastic",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      13
+    ],
     "unlock": {
       "unit": 11,
       "value": 30000000
@@ -5201,6 +6184,11 @@
   {
     "id": "Rod-tungsten",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      13,
+      3
+    ],
     "unlock": {
       "unit": 11,
       "value": 85000000
@@ -5215,6 +6203,10 @@
   {
     "id": "Rod-uranium",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      3
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -5351,6 +6343,10 @@
   {
     "id": "Seed0",
     "kind": "item",
+    "category": 2,
+    "craftedIn": [
+      6
+    ],
     "unlock": {
       "unit": 9,
       "value": 7800000
@@ -5363,6 +6359,7 @@
   {
     "id": "Seed0Growable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5372,6 +6369,7 @@
   {
     "id": "Seed1",
     "kind": "item",
+    "category": 2,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -5380,6 +6378,7 @@
   {
     "id": "Seed10Humble",
     "kind": "item",
+    "category": 2,
     "terraformStages": [],
     "unlockInPlanets": [
       "humble"
@@ -5390,6 +6389,7 @@
   {
     "id": "Seed10HumbleGrowable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5399,6 +6399,7 @@
   {
     "id": "Seed11Humble",
     "kind": "item",
+    "category": 2,
     "terraformStages": [],
     "unlockInPlanets": [
       "humble"
@@ -5409,6 +6410,7 @@
   {
     "id": "Seed11HumbleGrowable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5418,6 +6420,7 @@
   {
     "id": "Seed1Growable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5427,6 +6430,7 @@
   {
     "id": "Seed2",
     "kind": "item",
+    "category": 2,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -5435,6 +6439,7 @@
   {
     "id": "Seed2Growable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5444,6 +6449,7 @@
   {
     "id": "Seed3",
     "kind": "item",
+    "category": 2,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -5452,6 +6458,7 @@
   {
     "id": "Seed3Growable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5461,6 +6468,7 @@
   {
     "id": "Seed4",
     "kind": "item",
+    "category": 2,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -5469,6 +6477,7 @@
   {
     "id": "Seed4Growable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5478,6 +6487,7 @@
   {
     "id": "Seed5",
     "kind": "item",
+    "category": 2,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -5486,6 +6496,7 @@
   {
     "id": "Seed5Growable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5495,6 +6506,7 @@
   {
     "id": "Seed6",
     "kind": "item",
+    "category": 2,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -5503,6 +6515,7 @@
   {
     "id": "Seed6Growable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5512,6 +6525,7 @@
   {
     "id": "Seed7Humble",
     "kind": "item",
+    "category": 2,
     "terraformStages": [],
     "unlockInPlanets": [
       "humble"
@@ -5522,6 +6536,7 @@
   {
     "id": "Seed7HumbleGrowable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5531,6 +6546,7 @@
   {
     "id": "Seed8Humble",
     "kind": "item",
+    "category": 2,
     "terraformStages": [],
     "unlockInPlanets": [
       "humble"
@@ -5541,6 +6557,7 @@
   {
     "id": "Seed8HumbleGrowable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5550,6 +6567,7 @@
   {
     "id": "Seed9Humble",
     "kind": "item",
+    "category": 2,
     "terraformStages": [],
     "unlockInPlanets": [
       "humble"
@@ -5560,6 +6578,7 @@
   {
     "id": "Seed9HumbleGrowable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5569,6 +6588,7 @@
   {
     "id": "SeedGold",
     "kind": "item",
+    "category": 2,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -5577,6 +6597,7 @@
   {
     "id": "SeedGoldGrowable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5621,6 +6642,7 @@
   {
     "id": "Selenium",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [
       "selenea"
@@ -5667,6 +6689,7 @@
   {
     "id": "Silicon",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -5675,6 +6698,7 @@
   {
     "id": "Silk",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -5699,6 +6723,10 @@
   {
     "id": "SilkWorm",
     "kind": "item",
+    "category": 6,
+    "craftedIn": [
+      7
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -5707,6 +6735,9 @@
   {
     "id": "Skin-01",
     "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5716,6 +6747,9 @@
   {
     "id": "Skin-02",
     "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5725,6 +6759,9 @@
   {
     "id": "Skin-03",
     "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5734,6 +6771,9 @@
   {
     "id": "Skin-04",
     "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5743,6 +6783,9 @@
   {
     "id": "Skin-05",
     "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5752,6 +6795,9 @@
   {
     "id": "Skin-06",
     "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5761,6 +6807,9 @@
   {
     "id": "Skin-07",
     "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5770,6 +6819,9 @@
   {
     "id": "Skin-08",
     "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5779,6 +6831,9 @@
   {
     "id": "Skin-09",
     "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5788,6 +6843,9 @@
   {
     "id": "Skin-10",
     "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5797,6 +6855,9 @@
   {
     "id": "Skin-11",
     "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5806,6 +6867,9 @@
   {
     "id": "Skin-12",
     "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5815,6 +6879,9 @@
   {
     "id": "Skin-13",
     "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5824,6 +6891,9 @@
   {
     "id": "Skin-14",
     "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5833,6 +6903,9 @@
   {
     "id": "Skin-15",
     "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5842,6 +6915,9 @@
   {
     "id": "Skin-16",
     "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5851,6 +6927,9 @@
   {
     "id": "Skin-17",
     "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -5860,6 +6939,9 @@
   {
     "id": "Skin-18",
     "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [
@@ -5871,6 +6953,9 @@
   {
     "id": "Skin-19",
     "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [
@@ -5882,6 +6967,9 @@
   {
     "id": "Skin-20",
     "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [
@@ -5893,6 +6981,9 @@
   {
     "id": "Skin-21",
     "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [
@@ -5904,6 +6995,9 @@
   {
     "id": "Skin-22",
     "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [
@@ -5915,6 +7009,9 @@
   {
     "id": "Skin-23",
     "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [
@@ -5926,6 +7023,9 @@
   {
     "id": "Skin-24",
     "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [
@@ -5945,6 +7045,10 @@
   {
     "id": "SmartFabric",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -5987,6 +7091,11 @@
   {
     "id": "SolarQuartz",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5,
+      11
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -6123,6 +7232,7 @@
   {
     "id": "Sulfur",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -6178,6 +7288,8 @@
   {
     "id": "TerraTokens100",
     "kind": "item",
+    "category": 0,
+    "usable": 4,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -6186,6 +7298,8 @@
   {
     "id": "TerraTokens1000",
     "kind": "item",
+    "category": 0,
+    "usable": 4,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -6194,6 +7308,8 @@
   {
     "id": "TerraTokens500",
     "kind": "item",
+    "category": 0,
+    "usable": 4,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -6202,6 +7318,8 @@
   {
     "id": "TerraTokens5000",
     "kind": "item",
+    "category": 0,
+    "usable": 4,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -6210,6 +7328,7 @@
   {
     "id": "Titanium",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -6226,6 +7345,7 @@
   {
     "id": "ToxicGoo",
     "kind": "item",
+    "category": 13,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -6234,6 +7354,10 @@
   {
     "id": "ToxicityAmmo",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      13
+    ],
     "terraformStages": [],
     "unlockInPlanets": [
       "toxicity"
@@ -6244,6 +7368,10 @@
   {
     "id": "ToxicityAmmoPack",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      13
+    ],
     "terraformStages": [],
     "unlockInPlanets": [
       "toxicity"
@@ -6270,6 +7398,10 @@
   {
     "id": "ToxicityMedecine",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      13
+    ],
     "terraformStages": [],
     "unlockInPlanets": [
       "toxicity"
@@ -6280,6 +7412,10 @@
   {
     "id": "ToxicityMedecinePack",
     "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      13
+    ],
     "terraformStages": [],
     "unlockInPlanets": [
       "toxicity"
@@ -6303,6 +7439,7 @@
   {
     "id": "ToxicSpores",
     "kind": "item",
+    "category": 13,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -6311,6 +7448,7 @@
   {
     "id": "ToxicWater",
     "kind": "item",
+    "category": 13,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -6371,6 +7509,11 @@
   {
     "id": "ToxicZoneHudDisplayer",
     "kind": "item",
+    "category": 1,
+    "equipable": 19,
+    "craftedIn": [
+      13
+    ],
     "terraformStages": [],
     "unlockInPlanets": [
       "toxicity"
@@ -6381,6 +7524,11 @@
   {
     "id": "ToxicZoneHudDisplayer2",
     "kind": "item",
+    "category": 1,
+    "equipable": 19,
+    "craftedIn": [
+      13
+    ],
     "unlock": {
       "unit": 11,
       "value": 950000
@@ -6395,6 +7543,7 @@
   {
     "id": "Toxins",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -6403,6 +7552,11 @@
   {
     "id": "ToxinsFilter1",
     "kind": "item",
+    "category": 1,
+    "equipable": 18,
+    "craftedIn": [
+      13
+    ],
     "terraformStages": [],
     "unlockInPlanets": [
       "toxicity"
@@ -6413,6 +7567,11 @@
   {
     "id": "ToxinsFilter2",
     "kind": "item",
+    "category": 1,
+    "equipable": 18,
+    "craftedIn": [
+      13
+    ],
     "unlock": {
       "unit": 11,
       "value": 135000
@@ -6427,6 +7586,11 @@
   {
     "id": "ToxinsFilter3",
     "kind": "item",
+    "category": 1,
+    "equipable": 18,
+    "craftedIn": [
+      13
+    ],
     "unlock": {
       "unit": 11,
       "value": 5000000
@@ -6508,6 +7672,7 @@
   {
     "id": "Tree0Growable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -6517,6 +7682,7 @@
   {
     "id": "Tree0Seed",
     "kind": "item",
+    "category": 5,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -6525,6 +7691,7 @@
   {
     "id": "Tree10Growable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -6534,6 +7701,7 @@
   {
     "id": "Tree10Seed",
     "kind": "item",
+    "category": 5,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -6542,6 +7710,7 @@
   {
     "id": "Tree11Growable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -6551,6 +7720,7 @@
   {
     "id": "Tree11Seed",
     "kind": "item",
+    "category": 5,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -6559,6 +7729,7 @@
   {
     "id": "Tree12Growable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -6568,6 +7739,7 @@
   {
     "id": "Tree12Seed",
     "kind": "item",
+    "category": 5,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -6576,6 +7748,7 @@
   {
     "id": "Tree13Growable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -6585,6 +7758,7 @@
   {
     "id": "Tree13Seed",
     "kind": "item",
+    "category": 5,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -6593,6 +7767,7 @@
   {
     "id": "Tree14Growable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -6602,6 +7777,7 @@
   {
     "id": "Tree14Seed",
     "kind": "item",
+    "category": 5,
     "terraformStages": [],
     "unlockInPlanets": [
       "humble"
@@ -6612,6 +7788,7 @@
   {
     "id": "Tree15Growable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -6621,6 +7798,10 @@
   {
     "id": "Tree15Seed",
     "kind": "item",
+    "category": 5,
+    "craftedIn": [
+      6
+    ],
     "unlock": {
       "unit": 6,
       "value": 1000000000000
@@ -6635,6 +7816,7 @@
   {
     "id": "Tree16Growable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -6644,6 +7826,10 @@
   {
     "id": "Tree16Seed",
     "kind": "item",
+    "category": 5,
+    "craftedIn": [
+      6
+    ],
     "unlock": {
       "unit": 6,
       "value": 1000000000000
@@ -6658,6 +7844,7 @@
   {
     "id": "Tree17Growable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -6667,6 +7854,10 @@
   {
     "id": "Tree17Seed",
     "kind": "item",
+    "category": 5,
+    "craftedIn": [
+      6
+    ],
     "unlock": {
       "unit": 11,
       "value": 1000000000000
@@ -6681,6 +7872,7 @@
   {
     "id": "Tree18Growable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -6690,6 +7882,10 @@
   {
     "id": "Tree18Seed",
     "kind": "item",
+    "category": 5,
+    "craftedIn": [
+      6
+    ],
     "unlock": {
       "unit": 6,
       "value": 1000000000000
@@ -6704,6 +7900,7 @@
   {
     "id": "Tree1Growable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -6713,6 +7910,10 @@
   {
     "id": "Tree1Seed",
     "kind": "item",
+    "category": 5,
+    "craftedIn": [
+      6
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -6721,6 +7922,7 @@
   {
     "id": "Tree2Growable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -6730,6 +7932,10 @@
   {
     "id": "Tree2Seed",
     "kind": "item",
+    "category": 5,
+    "craftedIn": [
+      6
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -6738,6 +7944,7 @@
   {
     "id": "Tree3Growable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -6747,6 +7954,10 @@
   {
     "id": "Tree3Seed",
     "kind": "item",
+    "category": 5,
+    "craftedIn": [
+      6
+    ],
     "unlock": {
       "unit": 8,
       "value": 500
@@ -6759,6 +7970,7 @@
   {
     "id": "Tree4Growable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -6768,6 +7980,10 @@
   {
     "id": "Tree4Seed",
     "kind": "item",
+    "category": 5,
+    "craftedIn": [
+      6
+    ],
     "unlock": {
       "unit": 8,
       "value": 100000
@@ -6780,6 +7996,7 @@
   {
     "id": "Tree5Growable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -6789,6 +8006,10 @@
   {
     "id": "Tree5Seed",
     "kind": "item",
+    "category": 5,
+    "craftedIn": [
+      6
+    ],
     "unlock": {
       "unit": 8,
       "value": 500000
@@ -6801,6 +8022,7 @@
   {
     "id": "Tree6Growable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -6810,6 +8032,10 @@
   {
     "id": "Tree6Seed",
     "kind": "item",
+    "category": 5,
+    "craftedIn": [
+      6
+    ],
     "unlock": {
       "unit": 8,
       "value": 1100000
@@ -6822,6 +8048,7 @@
   {
     "id": "Tree7Growable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -6831,6 +8058,10 @@
   {
     "id": "Tree7Seed",
     "kind": "item",
+    "category": 5,
+    "craftedIn": [
+      6
+    ],
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -6840,6 +8071,7 @@
   {
     "id": "Tree8Growable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -6849,6 +8081,10 @@
   {
     "id": "Tree8Seed",
     "kind": "item",
+    "category": 5,
+    "craftedIn": [
+      6
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -6857,6 +8093,7 @@
   {
     "id": "Tree9Growable",
     "kind": "item",
+    "category": 0,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -6866,6 +8103,10 @@
   {
     "id": "Tree9Seed",
     "kind": "item",
+    "category": 5,
+    "craftedIn": [
+      6
+    ],
     "unlock": {
       "unit": 7,
       "value": 5700000000
@@ -6919,6 +8160,7 @@
   {
     "id": "TreeRoot",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -6980,6 +8222,7 @@
   {
     "id": "Uranim",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -6988,6 +8231,7 @@
   {
     "id": "Uraninite",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [
       "humble"
@@ -7006,6 +8250,8 @@
   {
     "id": "Vegetable0Growable",
     "kind": "item",
+    "category": 12,
+    "usable": 1,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -7015,6 +8261,7 @@
   {
     "id": "Vegetable0Seed",
     "kind": "item",
+    "category": 3,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -7023,6 +8270,8 @@
   {
     "id": "Vegetable1Growable",
     "kind": "item",
+    "category": 12,
+    "usable": 1,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -7032,6 +8281,7 @@
   {
     "id": "Vegetable1Seed",
     "kind": "item",
+    "category": 3,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -7040,6 +8290,8 @@
   {
     "id": "Vegetable2Growable",
     "kind": "item",
+    "category": 12,
+    "usable": 1,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -7049,6 +8301,7 @@
   {
     "id": "Vegetable2Seed",
     "kind": "item",
+    "category": 3,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -7057,6 +8310,8 @@
   {
     "id": "Vegetable3Growable",
     "kind": "item",
+    "category": 12,
+    "usable": 1,
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
@@ -7066,6 +8321,7 @@
   {
     "id": "Vegetable3Seed",
     "kind": "item",
+    "category": 3,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -7151,6 +8407,12 @@
   {
     "id": "VehicleBeacon1",
     "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 13,
+    "craftedIn": [
+      10
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -7174,6 +8436,12 @@
   {
     "id": "VehicleEquipmentSize1",
     "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 3,
+    "craftedIn": [
+      10
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -7182,6 +8450,12 @@
   {
     "id": "VehicleEquipmentSize2",
     "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 3,
+    "craftedIn": [
+      10
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -7190,6 +8464,12 @@
   {
     "id": "VehicleInventorySize1",
     "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 2,
+    "craftedIn": [
+      10
+    ],
     "unlock": {
       "unit": 5,
       "value": 17500000
@@ -7202,6 +8482,12 @@
   {
     "id": "VehicleInventorySize2",
     "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 2,
+    "craftedIn": [
+      10
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -7210,6 +8496,12 @@
   {
     "id": "VehicleInventorySize3",
     "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 2,
+    "craftedIn": [
+      10
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -7218,6 +8510,12 @@
   {
     "id": "VehicleJetpack1",
     "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 10,
+    "craftedIn": [
+      10
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -7226,6 +8524,12 @@
   {
     "id": "VehicleLights1",
     "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 4,
+    "craftedIn": [
+      10
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -7234,6 +8538,12 @@
   {
     "id": "VehicleLights2",
     "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 4,
+    "craftedIn": [
+      10
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -7242,6 +8552,12 @@
   {
     "id": "VehicleLogistic1",
     "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 16,
+    "craftedIn": [
+      10
+    ],
     "unlock": {
       "unit": 9,
       "value": 6700000
@@ -7254,6 +8570,12 @@
   {
     "id": "VehicleOxygen1",
     "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 1,
+    "craftedIn": [
+      10
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -7262,6 +8584,12 @@
   {
     "id": "VehicleSpeed1",
     "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 8,
+    "craftedIn": [
+      10
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -7270,6 +8598,12 @@
   {
     "id": "VehicleSpeed2",
     "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 8,
+    "craftedIn": [
+      10
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -7278,6 +8612,12 @@
   {
     "id": "VehicleSpeed3",
     "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 8,
+    "craftedIn": [
+      10
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -7286,6 +8626,12 @@
   {
     "id": "VehicleSpeed4",
     "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 8,
+    "craftedIn": [
+      10
+    ],
     "terraformStages": [],
     "unlockInPlanets": [
       "selenea"
@@ -7296,6 +8642,11 @@
   {
     "id": "VehicleTruck",
     "kind": "item",
+    "category": 0,
+    "usable": 6,
+    "craftedIn": [
+      10
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -7344,6 +8695,7 @@
   {
     "id": "WardenKey",
     "kind": "item",
+    "category": 7,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -7352,6 +8704,10 @@
   {
     "id": "WardensChip",
     "kind": "item",
+    "category": 1,
+    "craftedIn": [
+      3
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -7360,6 +8716,12 @@
   {
     "id": "WaterBottle1",
     "kind": "item",
+    "category": 0,
+    "usable": 3,
+    "craftedIn": [
+      1,
+      2
+    ],
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -7400,6 +8762,10 @@
   {
     "id": "WaterFilter",
     "kind": "item",
+    "category": 1,
+    "craftedIn": [
+      3
+    ],
     "unlock": {
       "unit": 5,
       "value": 7000000000
@@ -7519,6 +8885,7 @@
   {
     "id": "Zeolite",
     "kind": "item",
+    "category": 0,
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
