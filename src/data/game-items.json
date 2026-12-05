@@ -1,0 +1,8894 @@
+[
+  {
+    "id": "AirFilter1",
+    "kind": "item",
+    "category": 1,
+    "equipable": 11,
+    "craftedIn": [
+      3
+    ],
+    "unlock": {
+      "unit": 5,
+      "value": 3000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/AirFilter1.png"
+  },
+  {
+    "id": "AirPurificationMachine1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -1.1,
+      "purification": 7
+    },
+    "nextTier": "AirPurificationMachine2",
+    "icon": "/images/game/items/AirPurificationMachine1.png"
+  },
+  {
+    "id": "AirPurificationMachine2",
+    "kind": "building",
+    "unlock": {
+      "unit": 11,
+      "value": 250000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -12,
+      "purification": 89
+    },
+    "nextTier": "AirPurificationMachine3",
+    "icon": "/images/game/items/AirPurificationMachine2.png"
+  },
+  {
+    "id": "AirPurificationMachine3",
+    "kind": "building",
+    "unlock": {
+      "unit": 11,
+      "value": 500000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -35,
+      "purification": 1950
+    },
+    "nextTier": "AirPurificationMachine4",
+    "icon": "/images/game/items/AirPurificationMachine3.png"
+  },
+  {
+    "id": "AirPurificationMachine4",
+    "kind": "building",
+    "unlock": {
+      "unit": 11,
+      "value": 50000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -75,
+      "purification": 11680
+    },
+    "icon": "/images/game/items/AirPurificationMachine4.png"
+  },
+  {
+    "id": "Algae1Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "Algae1Seed",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Algae1Seed.png"
+  },
+  {
+    "id": "AlgaeGenerator1",
+    "kind": "building",
+    "unlock": {
+      "unit": 3,
+      "value": 2000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "oxygen": 127,
+      "energy": -13,
+      "plants": 0.8
+    },
+    "nextTier": "AlgaeGenerator2",
+    "icon": "/images/game/items/AlgaeGenerator1.png"
+  },
+  {
+    "id": "AlgaeGenerator2",
+    "kind": "building",
+    "unlock": {
+      "unit": 6,
+      "value": 25000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "oxygen": 350,
+      "energy": -27,
+      "plants": 23
+    },
+    "icon": "/images/game/items/AlgaeGenerator2.png"
+  },
+  {
+    "id": "Alloy",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      3
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Alloy.png"
+  },
+  {
+    "id": "Aluminium",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Aluminium.png"
+  },
+  {
+    "id": "Amber",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "skeo"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Amber.png"
+  },
+  {
+    "id": "AmphibiansFarm1",
+    "kind": "building",
+    "unlock": {
+      "unit": 7,
+      "value": 80000000
+    },
+    "terraformStages": [
+      "RequirementOxygenForLivables"
+    ],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -155,
+      "plants": 75,
+      "animals": 10750
+    },
+    "icon": "/images/game/items/AmphibiansFarm1.png"
+  },
+  {
+    "id": "AnimalBones",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "skeo"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/AnimalBones.png"
+  },
+  {
+    "id": "AnimalEffigie1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/AnimalEffigie1.png"
+  },
+  {
+    "id": "AnimalEffigie10",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/AnimalEffigie10.png"
+  },
+  {
+    "id": "AnimalEffigie2",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/AnimalEffigie2.png"
+  },
+  {
+    "id": "AnimalEffigie3",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/AnimalEffigie3.png"
+  },
+  {
+    "id": "AnimalEffigie4",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/AnimalEffigie4.png"
+  },
+  {
+    "id": "AnimalEffigie5",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/AnimalEffigie5.png"
+  },
+  {
+    "id": "AnimalEffigie6",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/AnimalEffigie6.png"
+  },
+  {
+    "id": "AnimalEffigie7",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/AnimalEffigie7.png"
+  },
+  {
+    "id": "AnimalEffigie8",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/AnimalEffigie8.png"
+  },
+  {
+    "id": "AnimalEffigie9",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/AnimalEffigie9.png"
+  },
+  {
+    "id": "AnimalFeeder1",
+    "kind": "building",
+    "unlock": {
+      "unit": 6,
+      "value": 500000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -95
+    },
+    "icon": "/images/game/items/AnimalFeeder1.png"
+  },
+  {
+    "id": "AnimalFood1",
+    "kind": "item",
+    "category": 12,
+    "usable": 1,
+    "craftedIn": [
+      5
+    ],
+    "unlock": {
+      "unit": 6,
+      "value": 85000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/AnimalFood1.png"
+  },
+  {
+    "id": "AnimalFood2",
+    "kind": "item",
+    "category": 12,
+    "usable": 1,
+    "craftedIn": [
+      5
+    ],
+    "unlock": {
+      "unit": 5,
+      "value": 2250000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/AnimalFood2.png"
+  },
+  {
+    "id": "AnimalFood3",
+    "kind": "item",
+    "category": 12,
+    "usable": 1,
+    "craftedIn": [
+      5
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "aqualis"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/AnimalFood3.png"
+  },
+  {
+    "id": "AnimalShelter1",
+    "kind": "building",
+    "unlock": {
+      "unit": 6,
+      "value": 500000
+    },
+    "terraformStages": [
+      "RequirementOxygenForLivables"
+    ],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -270,
+      "animals": 13750
+    },
+    "icon": "/images/game/items/AnimalShelter1.png"
+  },
+  {
+    "id": "AntiToxinsExplosive1",
+    "kind": "item",
+    "category": 0,
+    "usable": 5,
+    "craftedIn": [
+      13
+    ],
+    "unlock": {
+      "unit": 11,
+      "value": 150000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/AntiToxinsExplosive1.png"
+  },
+  {
+    "id": "AntiToxinsExplosive2",
+    "kind": "item",
+    "category": 0,
+    "usable": 5,
+    "craftedIn": [
+      13
+    ],
+    "unlock": {
+      "unit": 11,
+      "value": 7600000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/AntiToxinsExplosive2.png"
+  },
+  {
+    "id": "Aquarium1",
+    "kind": "building",
+    "unlock": {
+      "unit": 9,
+      "value": 150000
+    },
+    "terraformStages": [
+      "RequirementOxygenForLivables"
+    ],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -75,
+      "animals": 400
+    },
+    "nextTier": "Aquarium2",
+    "icon": "/images/game/items/Aquarium1.png"
+  },
+  {
+    "id": "Aquarium2",
+    "kind": "building",
+    "unlock": {
+      "unit": 6,
+      "value": 42000000000
+    },
+    "terraformStages": [
+      "RequirementOxygenForLivables"
+    ],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -225,
+      "insects": 25,
+      "animals": 850
+    },
+    "icon": "/images/game/items/Aquarium2.png"
+  },
+  {
+    "id": "AquariumTube1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "oxygen": 50
+    },
+    "icon": "/images/game/items/AquariumTube1.png"
+  },
+  {
+    "id": "ArcadeMachine1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/ArcadeMachine1.png"
+  },
+  {
+    "id": "Arch1",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 500000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "selenea"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Arch1.png"
+  },
+  {
+    "id": "astrofood",
+    "kind": "item",
+    "category": 12,
+    "usable": 1,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/astrofood.png"
+  },
+  {
+    "id": "astrofood2",
+    "kind": "item",
+    "category": 12,
+    "usable": 1,
+    "craftedIn": [
+      5,
+      9
+    ],
+    "unlock": {
+      "unit": 8,
+      "value": 15000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/astrofood2.png"
+  },
+  {
+    "id": "AutoCrafter1",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 2500000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -155
+    },
+    "icon": "/images/game/items/AutoCrafter1.png"
+  },
+  {
+    "id": "Backpack1",
+    "kind": "item",
+    "category": 1,
+    "equipable": 2,
+    "craftedIn": [
+      1,
+      2
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Backpack1.png"
+  },
+  {
+    "id": "Backpack2",
+    "kind": "item",
+    "category": 1,
+    "equipable": 2,
+    "craftedIn": [
+      2
+    ],
+    "unlock": {
+      "unit": 5,
+      "value": 300
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Backpack2.png"
+  },
+  {
+    "id": "Backpack3",
+    "kind": "item",
+    "category": 1,
+    "equipable": 2,
+    "craftedIn": [
+      2
+    ],
+    "unlock": {
+      "unit": 5,
+      "value": 2500
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Backpack3.png"
+  },
+  {
+    "id": "Backpack4",
+    "kind": "item",
+    "category": 1,
+    "equipable": 2,
+    "craftedIn": [
+      3
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Backpack4.png"
+  },
+  {
+    "id": "Backpack5",
+    "kind": "item",
+    "category": 1,
+    "equipable": 2,
+    "craftedIn": [
+      3
+    ],
+    "unlock": {
+      "unit": 5,
+      "value": 5000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Backpack5.png"
+  },
+  {
+    "id": "Backpack6",
+    "kind": "item",
+    "category": 1,
+    "equipable": 2,
+    "craftedIn": [
+      3
+    ],
+    "unlock": {
+      "unit": 5,
+      "value": 350000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Backpack6.png"
+  },
+  {
+    "id": "Backpack7",
+    "kind": "item",
+    "category": 1,
+    "equipable": 2,
+    "craftedIn": [
+      3
+    ],
+    "unlock": {
+      "unit": 10,
+      "value": 10000000000000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Backpack7.png"
+  },
+  {
+    "id": "Bacteria1",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Bacteria1.png"
+  },
+  {
+    "id": "BalzarQuartz",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      11
+    ],
+    "unlock": {
+      "unit": 5,
+      "value": 400000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "selenea"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BalzarQuartz.png"
+  },
+  {
+    "id": "Bauxite",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "humble"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Bauxite.png"
+  },
+  {
+    "id": "Beacon",
+    "kind": "building",
+    "unlock": {
+      "unit": 3,
+      "value": 5000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -0.25
+    },
+    "icon": "/images/game/items/Beacon.png"
+  },
+  {
+    "id": "BedDouble",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 25000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "nextTier": "BedDoubleColored",
+    "icon": "/images/game/items/BedDouble.png"
+  },
+  {
+    "id": "BedDoubleColored",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BedDoubleColored.png"
+  },
+  {
+    "id": "BedSimple",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BedSimple.png"
+  },
+  {
+    "id": "Bee1Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Bee1Hatched.png"
+  },
+  {
+    "id": "Bee1Larvae",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 2,
+    "craftedIn": [
+      7
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Bee1Larvae.png"
+  },
+  {
+    "id": "Beehive1",
+    "kind": "building",
+    "unlock": {
+      "unit": 7,
+      "value": 80000000
+    },
+    "terraformStages": [
+      "RequirementOxygenForLivables"
+    ],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -25,
+      "plants": 350,
+      "insects": 15
+    },
+    "nextTier": "Beehive2",
+    "icon": "/images/game/items/Beehive1.png"
+  },
+  {
+    "id": "Beehive2",
+    "kind": "building",
+    "unlock": {
+      "unit": 8,
+      "value": 145000000
+    },
+    "terraformStages": [
+      "RequirementOxygenForLivables"
+    ],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -95,
+      "plants": 758,
+      "insects": 890
+    },
+    "icon": "/images/game/items/Beehive2.png"
+  },
+  {
+    "id": "biodome",
+    "kind": "building",
+    "unlock": {
+      "unit": 3,
+      "value": 100000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "oxygen": 135,
+      "energy": -37
+    },
+    "icon": "/images/game/items/biodome.png"
+  },
+  {
+    "id": "Biodome2",
+    "kind": "building",
+    "unlock": {
+      "unit": 3,
+      "value": 12000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "oxygen": 1450,
+      "energy": -75,
+      "plants": 11
+    },
+    "icon": "/images/game/items/Biodome2.png"
+  },
+  {
+    "id": "Biolab",
+    "kind": "building",
+    "unlock": {
+      "unit": 6,
+      "value": 865
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -40
+    },
+    "icon": "/images/game/items/Biolab.png"
+  },
+  {
+    "id": "Bioplastic1",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Bioplastic1.png"
+  },
+  {
+    "id": "BlueprintAutocrafter",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintAutocrafter.png"
+  },
+  {
+    "id": "BlueprintBedDoubleColored",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintBedDoubleColored.png"
+  },
+  {
+    "id": "BlueprintContainer3",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintContainer3.png"
+  },
+  {
+    "id": "BlueprintCookingStation",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintCookingStation.png"
+  },
+  {
+    "id": "BlueprintDeparturePlatform",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintDeparturePlatform.png"
+  },
+  {
+    "id": "BlueprintDrone2",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintDrone2.png"
+  },
+  {
+    "id": "BlueprintEquipmentIncrease2",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintEquipmentIncrease2.png"
+  },
+  {
+    "id": "BlueprintEquipmentIncrease5",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintEquipmentIncrease5.png"
+  },
+  {
+    "id": "BlueprintFireplace",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintFireplace.png"
+  },
+  {
+    "id": "BlueprintFlare",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintFlare.png"
+  },
+  {
+    "id": "BlueprintFountainBig",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintFountainBig.png"
+  },
+  {
+    "id": "BlueprintHologramGenerator",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintHologramGenerator.png"
+  },
+  {
+    "id": "BlueprintLightBoxMedium",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintLightBoxMedium.png"
+  },
+  {
+    "id": "BlueprintPod9xA",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintPod9xA.png"
+  },
+  {
+    "id": "BlueprintPod9xB",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintPod9xB.png"
+  },
+  {
+    "id": "BlueprintPod9xC",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintPod9xC.png"
+  },
+  {
+    "id": "BlueprintShower",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintShower.png"
+  },
+  {
+    "id": "BlueprintSmartFabric",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintSmartFabric.png"
+  },
+  {
+    "id": "BlueprintSofaColored",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintSofaColored.png"
+  },
+  {
+    "id": "BlueprintSolarQuartz",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintSolarQuartz.png"
+  },
+  {
+    "id": "BlueprintT1",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintT1.png"
+  },
+  {
+    "id": "BlueprintToxicityDiorama1",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintToxicityDiorama1.png"
+  },
+  {
+    "id": "BlueprintToxicityDiorama2",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintToxicityDiorama2.png"
+  },
+  {
+    "id": "BlueprintTradePlatform",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintTradePlatform.png"
+  },
+  {
+    "id": "BlueprintTreePlanter",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintTreePlanter.png"
+  },
+  {
+    "id": "BlueprintVehicleJetpack1",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintVehicleJetpack1.png"
+  },
+  {
+    "id": "BlueprintWallWaterLife",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintWallWaterLife.png"
+  },
+  {
+    "id": "BlueprintWardensChip",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BlueprintWardensChip.png"
+  },
+  {
+    "id": "BootsSpeed1",
+    "kind": "item",
+    "category": 1,
+    "equipable": 8,
+    "craftedIn": [
+      2
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BootsSpeed1.png"
+  },
+  {
+    "id": "BootsSpeed2",
+    "kind": "item",
+    "category": 1,
+    "equipable": 8,
+    "craftedIn": [
+      2
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BootsSpeed2.png"
+  },
+  {
+    "id": "BootsSpeed3",
+    "kind": "item",
+    "category": 1,
+    "equipable": 8,
+    "craftedIn": [
+      2
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/BootsSpeed3.png"
+  },
+  {
+    "id": "Butterfly10Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly10Hatched.png"
+  },
+  {
+    "id": "Butterfly10Larvae",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
+    "unlock": {
+      "unit": 7,
+      "value": 2000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly10Larvae.png"
+  },
+  {
+    "id": "Butterfly11Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly11Hatched.png"
+  },
+  {
+    "id": "Butterfly11Larvae",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly11Larvae.png"
+  },
+  {
+    "id": "Butterfly12Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly12Hatched.png"
+  },
+  {
+    "id": "Butterfly12Larvae",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly12Larvae.png"
+  },
+  {
+    "id": "Butterfly13Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly13Hatched.png"
+  },
+  {
+    "id": "Butterfly13Larvae",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly13Larvae.png"
+  },
+  {
+    "id": "Butterfly14Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly14Hatched.png"
+  },
+  {
+    "id": "Butterfly14Larvae",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly14Larvae.png"
+  },
+  {
+    "id": "Butterfly15Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "Butterfly15Larvae",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly15Larvae.png"
+  },
+  {
+    "id": "Butterfly16Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly16Hatched.png"
+  },
+  {
+    "id": "Butterfly16Larvae",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
+    "unlock": {
+      "unit": 7,
+      "value": 8400000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly16Larvae.png"
+  },
+  {
+    "id": "Butterfly17Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly17Hatched.png"
+  },
+  {
+    "id": "Butterfly17Larvae",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
+    "unlock": {
+      "unit": 7,
+      "value": 22100000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly17Larvae.png"
+  },
+  {
+    "id": "Butterfly18Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "Butterfly18Larvae",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly18Larvae.png"
+  },
+  {
+    "id": "Butterfly19Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly19Hatched.png"
+  },
+  {
+    "id": "Butterfly19Larvae",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly19Larvae.png"
+  },
+  {
+    "id": "Butterfly1Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "Butterfly1Larvae",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly1Larvae.png"
+  },
+  {
+    "id": "Butterfly20Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly20Hatched.png"
+  },
+  {
+    "id": "Butterfly20Larvae",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly20Larvae.png"
+  },
+  {
+    "id": "Butterfly21Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "Butterfly21Larvae",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
+    "unlock": {
+      "unit": 6,
+      "value": 10000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "skeo"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly21Larvae.png"
+  },
+  {
+    "id": "Butterfly2Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly2Hatched.png"
+  },
+  {
+    "id": "Butterfly2Larvae",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly2Larvae.png"
+  },
+  {
+    "id": "Butterfly3Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly3Hatched.png"
+  },
+  {
+    "id": "Butterfly3Larvae",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly3Larvae.png"
+  },
+  {
+    "id": "Butterfly4Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly4Hatched.png"
+  },
+  {
+    "id": "Butterfly4Larvae",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly4Larvae.png"
+  },
+  {
+    "id": "Butterfly5Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly5Hatched.png"
+  },
+  {
+    "id": "Butterfly5Larvae",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly5Larvae.png"
+  },
+  {
+    "id": "Butterfly6Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly6Hatched.png"
+  },
+  {
+    "id": "Butterfly6Larvae",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly6Larvae.png"
+  },
+  {
+    "id": "Butterfly7Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly7Hatched.png"
+  },
+  {
+    "id": "Butterfly7Larvae",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly7Larvae.png"
+  },
+  {
+    "id": "Butterfly8Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly8Hatched.png"
+  },
+  {
+    "id": "Butterfly8Larvae",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
+    "unlock": {
+      "unit": 7,
+      "value": 550000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly8Larvae.png"
+  },
+  {
+    "id": "Butterfly9Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "Butterfly9Larvae",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 1,
+    "craftedIn": [
+      7
+    ],
+    "unlock": {
+      "unit": 7,
+      "value": 870000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Butterfly9Larvae.png"
+  },
+  {
+    "id": "ButterflyDisplayer1",
+    "kind": "building",
+    "unlock": {
+      "unit": 8,
+      "value": 2500000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/ButterflyDisplayer1.png"
+  },
+  {
+    "id": "ButterflyDome1",
+    "kind": "building",
+    "unlock": {
+      "unit": 7,
+      "value": 140000000
+    },
+    "terraformStages": [
+      "RequirementOxygenForLivables"
+    ],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -139,
+      "insects": 200
+    },
+    "icon": "/images/game/items/ButterflyDome1.png"
+  },
+  {
+    "id": "ButterflyFarm1",
+    "kind": "building",
+    "unlock": {
+      "unit": 7,
+      "value": 2700000000
+    },
+    "terraformStages": [
+      "RequirementOxygenForLivables"
+    ],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -30,
+      "insects": 850
+    },
+    "nextTier": "ButterflyFarm2",
+    "icon": "/images/game/items/ButterflyFarm1.png"
+  },
+  {
+    "id": "ButterflyFarm2",
+    "kind": "building",
+    "unlock": {
+      "unit": 8,
+      "value": 925000000
+    },
+    "terraformStages": [
+      "RequirementOxygenForLivables"
+    ],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -45,
+      "insects": 8750
+    },
+    "nextTier": "ButterflyFarm3",
+    "icon": "/images/game/items/ButterflyFarm2.png"
+  },
+  {
+    "id": "ButterflyFarm3",
+    "kind": "building",
+    "terraformStages": [
+      "RequirementOxygenForLivables"
+    ],
+    "unlockInPlanets": [
+      "aqualis"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -196,
+      "insects": 9160
+    },
+    "icon": "/images/game/items/ButterflyFarm3.png"
+  },
+  {
+    "id": "canister",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "Chair1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Chair1.png"
+  },
+  {
+    "id": "Chair2",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Chair2.png"
+  },
+  {
+    "id": "ChlorineCapsule1",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/ChlorineCapsule1.png"
+  },
+  {
+    "id": "CircuitBoard1",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      3
+    ],
+    "unlock": {
+      "unit": 5,
+      "value": 160000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/CircuitBoard1.png"
+  },
+  {
+    "id": "Cobalt",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Cobalt.png"
+  },
+  {
+    "id": "ComAntenna",
+    "kind": "building",
+    "unlock": {
+      "unit": 4,
+      "value": 4000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -15
+    },
+    "icon": "/images/game/items/ComAntenna.png"
+  },
+  {
+    "id": "Container1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Container1.png"
+  },
+  {
+    "id": "Container2",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 50000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Container2.png"
+  },
+  {
+    "id": "Container3",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Container3.png"
+  },
+  {
+    "id": "ContainerAqualis",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "ContainerGoldenAqualis",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "ContainerToxic1",
+    "kind": "building",
+    "unlock": {
+      "unit": 11,
+      "value": 280000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/ContainerToxic1.png"
+  },
+  {
+    "id": "CookCake1",
+    "kind": "item",
+    "category": 0,
+    "usable": 6,
+    "craftedIn": [
+      9
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/CookCake1.png"
+  },
+  {
+    "id": "CookChocolate",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      9
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/CookChocolate.png"
+  },
+  {
+    "id": "CookCocoaGrowable",
+    "kind": "item",
+    "category": 12,
+    "usable": 1,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/CookCocoaGrowable.png"
+  },
+  {
+    "id": "CookCocoaSeed",
+    "kind": "item",
+    "category": 3,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/CookCocoaSeed.png"
+  },
+  {
+    "id": "CookCookie1",
+    "kind": "item",
+    "category": 12,
+    "usable": 1,
+    "craftedIn": [
+      9
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/CookCookie1.png"
+  },
+  {
+    "id": "CookCroissant",
+    "kind": "item",
+    "category": 12,
+    "usable": 1,
+    "craftedIn": [
+      9
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/CookCroissant.png"
+  },
+  {
+    "id": "CookFlour",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      9
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/CookFlour.png"
+  },
+  {
+    "id": "CookingStation1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/CookingStation1.png"
+  },
+  {
+    "id": "CookStew1",
+    "kind": "item",
+    "category": 12,
+    "usable": 1,
+    "craftedIn": [
+      9
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/CookStew1.png"
+  },
+  {
+    "id": "CookStewFish1",
+    "kind": "item",
+    "category": 12,
+    "usable": 1,
+    "craftedIn": [
+      9
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/CookStewFish1.png"
+  },
+  {
+    "id": "CookWheatGrowable",
+    "kind": "item",
+    "category": 12,
+    "usable": 1,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/CookWheatGrowable.png"
+  },
+  {
+    "id": "CookWheatSeed",
+    "kind": "item",
+    "category": 3,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/CookWheatSeed.png"
+  },
+  {
+    "id": "CosmicQuartz",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      11
+    ],
+    "unlock": {
+      "unit": 10,
+      "value": 5e+36
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/CosmicQuartz.png"
+  },
+  {
+    "id": "Counter1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Counter1.png"
+  },
+  {
+    "id": "Counter2",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Counter2.png"
+  },
+  {
+    "id": "CraftStation1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -0.5
+    },
+    "icon": "/images/game/items/CraftStation1.png"
+  },
+  {
+    "id": "CraftStation2",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 175000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -12.5
+    },
+    "icon": "/images/game/items/CraftStation2.png"
+  },
+  {
+    "id": "DebrisContainer1",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "DeparturePlatform",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -265
+    },
+    "icon": "/images/game/items/DeparturePlatform.png"
+  },
+  {
+    "id": "Desktop1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Desktop1.png"
+  },
+  {
+    "id": "Desktop2",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Desktop2.png"
+  },
+  {
+    "id": "Destructor1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -18
+    },
+    "icon": "/images/game/items/Destructor1.png"
+  },
+  {
+    "id": "DetoxificationMachine1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -0.9,
+      "purification": 0.8
+    },
+    "nextTier": "DetoxificationMachine2",
+    "icon": "/images/game/items/DetoxificationMachine1.png"
+  },
+  {
+    "id": "DetoxificationMachine2",
+    "kind": "building",
+    "unlock": {
+      "unit": 11,
+      "value": 175000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -42,
+      "purification": 38
+    },
+    "nextTier": "DetoxificationMachine3",
+    "icon": "/images/game/items/DetoxificationMachine2.png"
+  },
+  {
+    "id": "DetoxificationMachine3",
+    "kind": "building",
+    "unlock": {
+      "unit": 11,
+      "value": 50000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -253,
+      "purification": 197
+    },
+    "icon": "/images/game/items/DetoxificationMachine3.png"
+  },
+  {
+    "id": "DisplayCase",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/DisplayCase.png"
+  },
+  {
+    "id": "DNASequence",
+    "kind": "item",
+    "category": 11,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/DNASequence.png"
+  },
+  {
+    "id": "Dolomite",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "humble"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Dolomite.png"
+  },
+  {
+    "id": "door",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/door.png"
+  },
+  {
+    "id": "Drill0",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "pressure": 0.2,
+      "energy": -0.5
+    },
+    "nextTier": "Drill1",
+    "icon": "/images/game/items/Drill0.png"
+  },
+  {
+    "id": "Drill1",
+    "kind": "building",
+    "unlock": {
+      "unit": 4,
+      "value": 1200
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "pressure": 1.5,
+      "heat": 0.1,
+      "energy": -5
+    },
+    "nextTier": "Drill2",
+    "icon": "/images/game/items/Drill1.png"
+  },
+  {
+    "id": "Drill2",
+    "kind": "building",
+    "unlock": {
+      "unit": 3,
+      "value": 21000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "pressure": 17,
+      "heat": 0.25,
+      "energy": -8.5
+    },
+    "nextTier": "Drill3",
+    "icon": "/images/game/items/Drill2.png"
+  },
+  {
+    "id": "Drill3",
+    "kind": "building",
+    "unlock": {
+      "unit": 3,
+      "value": 41000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "pressure": 459,
+      "heat": 25,
+      "energy": -45.5
+    },
+    "nextTier": "Drill4",
+    "icon": "/images/game/items/Drill3.png"
+  },
+  {
+    "id": "Drill4",
+    "kind": "building",
+    "unlock": {
+      "unit": 6,
+      "value": 23000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "pressure": 3650,
+      "heat": 295,
+      "energy": -375.5
+    },
+    "icon": "/images/game/items/Drill4.png"
+  },
+  {
+    "id": "Drone1",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      8
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Drone1.png"
+  },
+  {
+    "id": "Drone2",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      8
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Drone2.png"
+  },
+  {
+    "id": "Drone3",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      8
+    ],
+    "unlock": {
+      "unit": 10,
+      "value": 1e+32
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Drone3.png"
+  },
+  {
+    "id": "DroneExplodable",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "DroneLog",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/DroneLog.png"
+  },
+  {
+    "id": "DroneStation1",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 40000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -850
+    },
+    "icon": "/images/game/items/DroneStation1.png"
+  },
+  {
+    "id": "Ecosystem1",
+    "kind": "building",
+    "unlock": {
+      "unit": 8,
+      "value": 64250000
+    },
+    "terraformStages": [
+      "RequirementOxygenForLivables"
+    ],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -325,
+      "plants": 2980,
+      "insects": 187
+    },
+    "icon": "/images/game/items/Ecosystem1.png"
+  },
+  {
+    "id": "Elevator",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "EndingExplosives",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/EndingExplosives.png"
+  },
+  {
+    "id": "EnergyGenerator1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": 1.2
+    },
+    "nextTier": "EnergyGenerator2",
+    "icon": "/images/game/items/EnergyGenerator1.png"
+  },
+  {
+    "id": "EnergyGenerator2",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 1000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": 6.5
+    },
+    "nextTier": "EnergyGenerator3",
+    "icon": "/images/game/items/EnergyGenerator2.png"
+  },
+  {
+    "id": "EnergyGenerator3",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 17500
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": 19.5
+    },
+    "nextTier": "EnergyGenerator4",
+    "icon": "/images/game/items/EnergyGenerator3.png"
+  },
+  {
+    "id": "EnergyGenerator4",
+    "kind": "building",
+    "unlock": {
+      "unit": 4,
+      "value": 60000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": 86.5
+    },
+    "nextTier": "EnergyGenerator5",
+    "icon": "/images/game/items/EnergyGenerator4.png"
+  },
+  {
+    "id": "EnergyGenerator5",
+    "kind": "building",
+    "unlock": {
+      "unit": 4,
+      "value": 1500000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": 331.5
+    },
+    "icon": "/images/game/items/EnergyGenerator5.png"
+  },
+  {
+    "id": "EnergyGenerator6",
+    "kind": "building",
+    "unlock": {
+      "unit": 3,
+      "value": 750000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": 1485
+    },
+    "icon": "/images/game/items/EnergyGenerator6.png"
+  },
+  {
+    "id": "EquipmentIncrease1",
+    "kind": "item",
+    "category": 1,
+    "equipable": 3,
+    "craftedIn": [
+      2
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/EquipmentIncrease1.png"
+  },
+  {
+    "id": "EquipmentIncrease2",
+    "kind": "item",
+    "category": 1,
+    "equipable": 3,
+    "craftedIn": [
+      2
+    ],
+    "unlock": {
+      "unit": 3,
+      "value": 10000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/EquipmentIncrease2.png"
+  },
+  {
+    "id": "EquipmentIncrease3",
+    "kind": "item",
+    "category": 1,
+    "equipable": 3,
+    "craftedIn": [
+      2
+    ],
+    "unlock": {
+      "unit": 5,
+      "value": 1000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/EquipmentIncrease3.png"
+  },
+  {
+    "id": "EquipmentIncrease4",
+    "kind": "item",
+    "category": 1,
+    "equipable": 3,
+    "craftedIn": [
+      2
+    ],
+    "unlock": {
+      "unit": 5,
+      "value": 86500000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/EquipmentIncrease4.png"
+  },
+  {
+    "id": "EquipmentIncrease5",
+    "kind": "item",
+    "category": 1,
+    "equipable": 3,
+    "craftedIn": [
+      2
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/EquipmentIncrease5.png"
+  },
+  {
+    "id": "EscapePod",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "EscapePodHumble",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "EscapePodInterplanetary",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "EscapePodToxicity",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "ExerciseBike1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/ExerciseBike1.png"
+  },
+  {
+    "id": "Explosive",
+    "kind": "item",
+    "category": 0,
+    "usable": 5,
+    "craftedIn": [
+      5
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Explosive.png"
+  },
+  {
+    "id": "FabricBlue",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5
+    ],
+    "unlock": {
+      "unit": 8,
+      "value": 950000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/FabricBlue.png"
+  },
+  {
+    "id": "Farm1",
+    "kind": "building",
+    "unlock": {
+      "unit": 8,
+      "value": 1500000
+    },
+    "terraformStages": [
+      "RequirementOxygenForLivables"
+    ],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -45.5,
+      "plants": 95,
+      "insects": 8
+    },
+    "nextTier": "Farm2",
+    "icon": "/images/game/items/Farm1.png"
+  },
+  {
+    "id": "Farm2",
+    "kind": "building",
+    "terraformStages": [
+      "RequirementOxygenForLivables"
+    ],
+    "unlockInPlanets": [
+      "aqualis"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "oxygen": 135,
+      "energy": -165,
+      "plants": 275,
+      "insects": 135
+    },
+    "icon": "/images/game/items/Farm2.png"
+  },
+  {
+    "id": "Faucet1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Faucet1.png"
+  },
+  {
+    "id": "Fence",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fence.png"
+  },
+  {
+    "id": "FenceRounded",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 50000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "aqualis"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/FenceRounded.png"
+  },
+  {
+    "id": "Fertilizer1",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fertilizer1.png"
+  },
+  {
+    "id": "Fertilizer2",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fertilizer2.png"
+  },
+  {
+    "id": "Fertilizer3",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "aqualis"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fertilizer3.png"
+  },
+  {
+    "id": "Fireplace",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "heat": 15
+    },
+    "icon": "/images/game/items/Fireplace.png"
+  },
+  {
+    "id": "Fish10Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish10Eggs.png"
+  },
+  {
+    "id": "Fish10Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish10Hatched.png"
+  },
+  {
+    "id": "Fish11Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish11Eggs.png"
+  },
+  {
+    "id": "Fish11Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish11Hatched.png"
+  },
+  {
+    "id": "Fish12Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish12Eggs.png"
+  },
+  {
+    "id": "Fish12Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish12Hatched.png"
+  },
+  {
+    "id": "Fish13Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish13Eggs.png"
+  },
+  {
+    "id": "Fish13Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish13Hatched.png"
+  },
+  {
+    "id": "Fish14Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "selenea"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish14Eggs.png"
+  },
+  {
+    "id": "Fish14Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish14Hatched.png"
+  },
+  {
+    "id": "Fish15Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "aqualis"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish15Eggs.png"
+  },
+  {
+    "id": "Fish15Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish15Hatched.png"
+  },
+  {
+    "id": "Fish1Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
+    "unlock": {
+      "unit": 6,
+      "value": 30000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish1Eggs.png"
+  },
+  {
+    "id": "Fish1Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish1Hatched.png"
+  },
+  {
+    "id": "Fish2Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish2Eggs.png"
+  },
+  {
+    "id": "Fish2Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish2Hatched.png"
+  },
+  {
+    "id": "Fish3Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
+    "unlock": {
+      "unit": 6,
+      "value": 35000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish3Eggs.png"
+  },
+  {
+    "id": "Fish3Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "Fish4Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish4Eggs.png"
+  },
+  {
+    "id": "Fish4Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish4Hatched.png"
+  },
+  {
+    "id": "Fish5Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
+    "unlock": {
+      "unit": 9,
+      "value": 50000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish5Eggs.png"
+  },
+  {
+    "id": "Fish5Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish5Hatched.png"
+  },
+  {
+    "id": "Fish6Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
+    "unlock": {
+      "unit": 9,
+      "value": 250000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish6Eggs.png"
+  },
+  {
+    "id": "Fish6Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish6Hatched.png"
+  },
+  {
+    "id": "Fish7Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish7Eggs.png"
+  },
+  {
+    "id": "Fish7Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish7Hatched.png"
+  },
+  {
+    "id": "Fish8Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish8Eggs.png"
+  },
+  {
+    "id": "Fish8Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish8Hatched.png"
+  },
+  {
+    "id": "Fish9Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 4,
+    "craftedIn": [
+      7
+    ],
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fish9Eggs.png"
+  },
+  {
+    "id": "Fish9Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "FishDisplayer1",
+    "kind": "building",
+    "unlock": {
+      "unit": 9,
+      "value": 2500000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/FishDisplayer1.png"
+  },
+  {
+    "id": "FishFarm1",
+    "kind": "building",
+    "unlock": {
+      "unit": 9,
+      "value": 6500000
+    },
+    "terraformStages": [
+      "RequirementOxygenForLivables"
+    ],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -155.5,
+      "plants": 50,
+      "animals": 9750
+    },
+    "nextTier": "FishFarm2",
+    "icon": "/images/game/items/FishFarm1.png"
+  },
+  {
+    "id": "FishFarm2",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 72500000000
+    },
+    "terraformStages": [
+      "RequirementOxygenForLivables"
+    ],
+    "unlockInPlanets": [
+      "aqualis"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "oxygen": 180,
+      "energy": -185,
+      "plants": 70,
+      "insects": 120,
+      "animals": 11350
+    },
+    "icon": "/images/game/items/FishFarm2.png"
+  },
+  {
+    "id": "Flare",
+    "kind": "item",
+    "category": 0,
+    "usable": 5,
+    "craftedIn": [
+      5
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Flare.png"
+  },
+  {
+    "id": "FloorAngleGlass",
+    "kind": "building",
+    "unlock": {
+      "unit": 4,
+      "value": 17000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/FloorAngleGlass.png"
+  },
+  {
+    "id": "FloorGlass",
+    "kind": "building",
+    "unlock": {
+      "unit": 4,
+      "value": 4000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/FloorGlass.png"
+  },
+  {
+    "id": "FlowerPot1",
+    "kind": "building",
+    "unlock": {
+      "unit": 1,
+      "value": 420000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "oxygen": 5
+    },
+    "icon": "/images/game/items/FlowerPot1.png"
+  },
+  {
+    "id": "FlowerPot2",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "oxygen": 15,
+      "plants": 15
+    },
+    "icon": "/images/game/items/FlowerPot2.png"
+  },
+  {
+    "id": "FlowerPot3",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "oxygen": 50,
+      "plants": 50
+    },
+    "icon": "/images/game/items/FlowerPot3.png"
+  },
+  {
+    "id": "Foundation",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Foundation.png"
+  },
+  {
+    "id": "FoundationAngle",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 680000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/FoundationAngle.png"
+  },
+  {
+    "id": "FoundationSlope",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 60000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/FoundationSlope.png"
+  },
+  {
+    "id": "FountainBig",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -25
+    },
+    "icon": "/images/game/items/FountainBig.png"
+  },
+  {
+    "id": "Fridge1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Fridge1.png"
+  },
+  {
+    "id": "Frog10Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog10Eggs.png"
+  },
+  {
+    "id": "Frog10Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog10Hatched.png"
+  },
+  {
+    "id": "Frog11Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog11Eggs.png"
+  },
+  {
+    "id": "Frog11Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog11Hatched.png"
+  },
+  {
+    "id": "Frog12Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog12Eggs.png"
+  },
+  {
+    "id": "Frog12Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog12Hatched.png"
+  },
+  {
+    "id": "Frog13Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog13Eggs.png"
+  },
+  {
+    "id": "Frog13Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog13Hatched.png"
+  },
+  {
+    "id": "Frog14Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
+    "unlock": {
+      "unit": 6,
+      "value": 10000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "selenea"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog14Eggs.png"
+  },
+  {
+    "id": "Frog14Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog14Hatched.png"
+  },
+  {
+    "id": "Frog15Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
+    "unlock": {
+      "unit": 6,
+      "value": 10000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "aqualis"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog15Eggs.png"
+  },
+  {
+    "id": "Frog15Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog15Hatched.png"
+  },
+  {
+    "id": "Frog16Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
+    "unlock": {
+      "unit": 6,
+      "value": 100000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog16Eggs.png"
+  },
+  {
+    "id": "Frog16Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog16Hatched.png"
+  },
+  {
+    "id": "Frog1Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
+    "unlock": {
+      "unit": 9,
+      "value": 165000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog1Eggs.png"
+  },
+  {
+    "id": "Frog1Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog1Hatched.png"
+  },
+  {
+    "id": "Frog2Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
+    "unlock": {
+      "unit": 5,
+      "value": 450000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog2Eggs.png"
+  },
+  {
+    "id": "Frog2Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog2Hatched.png"
+  },
+  {
+    "id": "Frog3Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog3Eggs.png"
+  },
+  {
+    "id": "Frog3Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog3Hatched.png"
+  },
+  {
+    "id": "Frog4Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
+    "unlock": {
+      "unit": 6,
+      "value": 80000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog4Eggs.png"
+  },
+  {
+    "id": "Frog4Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog4Hatched.png"
+  },
+  {
+    "id": "Frog5Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
+    "unlock": {
+      "unit": 8,
+      "value": 12000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog5Eggs.png"
+  },
+  {
+    "id": "Frog5Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog5Hatched.png"
+  },
+  {
+    "id": "Frog6Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog6Eggs.png"
+  },
+  {
+    "id": "Frog6Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog6Hatched.png"
+  },
+  {
+    "id": "Frog7Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
+    "unlock": {
+      "unit": 9,
+      "value": 35000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog7Eggs.png"
+  },
+  {
+    "id": "Frog7Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog7Hatched.png"
+  },
+  {
+    "id": "Frog8Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog8Eggs.png"
+  },
+  {
+    "id": "Frog8Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog8Hatched.png"
+  },
+  {
+    "id": "Frog9Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
+    "unlock": {
+      "unit": 9,
+      "value": 600000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog9Eggs.png"
+  },
+  {
+    "id": "Frog9Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog9Hatched.png"
+  },
+  {
+    "id": "FrogDisplayer1",
+    "kind": "building",
+    "unlock": {
+      "unit": 9,
+      "value": 67000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/FrogDisplayer1.png"
+  },
+  {
+    "id": "FrogGoldEggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/FrogGoldEggs.png"
+  },
+  {
+    "id": "FrogGoldHatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/FrogGoldHatched.png"
+  },
+  {
+    "id": "FuseAnimals1",
+    "kind": "item",
+    "category": 8,
+    "subCategory": 15,
+    "craftedIn": [
+      11
+    ],
+    "unlock": {
+      "unit": 5,
+      "value": 100000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "aqualis"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/FuseAnimals1.png"
+  },
+  {
+    "id": "FuseCartridge",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      11
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/FuseCartridge.png"
+  },
+  {
+    "id": "FuseEnergy1",
+    "kind": "item",
+    "category": 8,
+    "subCategory": 6,
+    "craftedIn": [
+      11
+    ],
+    "unlock": {
+      "unit": 10,
+      "value": 5e+35
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/FuseEnergy1.png"
+  },
+  {
+    "id": "FuseGrowth1",
+    "kind": "item",
+    "category": 8,
+    "subCategory": 16,
+    "craftedIn": [
+      11
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "selenea"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/FuseGrowth1.png"
+  },
+  {
+    "id": "FuseHeat1",
+    "kind": "item",
+    "category": 8,
+    "subCategory": 8,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/FuseHeat1.png"
+  },
+  {
+    "id": "FuseInsects1",
+    "kind": "item",
+    "category": 8,
+    "subCategory": 17,
+    "craftedIn": [
+      11
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/FuseInsects1.png"
+  },
+  {
+    "id": "FuseOxygen1",
+    "kind": "item",
+    "category": 8,
+    "subCategory": 9,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/FuseOxygen1.png"
+  },
+  {
+    "id": "FusePlants1",
+    "kind": "item",
+    "category": 8,
+    "subCategory": 11,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/FusePlants1.png"
+  },
+  {
+    "id": "FusePressure1",
+    "kind": "item",
+    "category": 8,
+    "subCategory": 10,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/FusePressure1.png"
+  },
+  {
+    "id": "FuseProduction1",
+    "kind": "item",
+    "category": 8,
+    "subCategory": 7,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/FuseProduction1.png"
+  },
+  {
+    "id": "FusePurification1",
+    "kind": "item",
+    "category": 8,
+    "subCategory": 18,
+    "craftedIn": [
+      11,
+      13
+    ],
+    "unlock": {
+      "unit": 5,
+      "value": 100000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/FusePurification1.png"
+  },
+  {
+    "id": "FuseTradeRocketsSpeed1",
+    "kind": "item",
+    "category": 8,
+    "subCategory": 12,
+    "craftedIn": [
+      11
+    ],
+    "unlock": {
+      "unit": 10,
+      "value": 2.5e+30
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/FuseTradeRocketsSpeed1.png"
+  },
+  {
+    "id": "FusionEnergyCell",
+    "kind": "item",
+    "category": 4,
+    "craftedIn": [
+      3
+    ],
+    "unlock": {
+      "unit": 5,
+      "value": 38000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/FusionEnergyCell.png"
+  },
+  {
+    "id": "FusionGenerator1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/FusionGenerator1.png"
+  },
+  {
+    "id": "GasExtractor1",
+    "kind": "building",
+    "unlock": {
+      "unit": 4,
+      "value": 100000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "heat": 13,
+      "energy": -58
+    },
+    "nextTier": "GasExtractor2",
+    "icon": "/images/game/items/GasExtractor1.png"
+  },
+  {
+    "id": "GasExtractor2",
+    "kind": "building",
+    "unlock": {
+      "unit": 7,
+      "value": 15500000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "pressure": 32,
+      "heat": 45,
+      "energy": -218
+    },
+    "icon": "/images/game/items/GasExtractor2.png"
+  },
+  {
+    "id": "GenerationGroupVein",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "GeneticExtractor1",
+    "kind": "building",
+    "unlock": {
+      "unit": 8,
+      "value": 400000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -317.5
+    },
+    "icon": "/images/game/items/GeneticExtractor1.png"
+  },
+  {
+    "id": "GeneticManipulator1",
+    "kind": "building",
+    "unlock": {
+      "unit": 6,
+      "value": 80000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -117.5
+    },
+    "icon": "/images/game/items/GeneticManipulator1.png"
+  },
+  {
+    "id": "GeneticSynthetizer1",
+    "kind": "building",
+    "unlock": {
+      "unit": 6,
+      "value": 60000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -292
+    },
+    "icon": "/images/game/items/GeneticSynthetizer1.png"
+  },
+  {
+    "id": "GeneticTrait",
+    "kind": "item",
+    "category": 10,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/GeneticTrait.png"
+  },
+  {
+    "id": "GoldenContainer",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/GoldenContainer.png"
+  },
+  {
+    "id": "GoldenEffigie1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/GoldenEffigie1.png"
+  },
+  {
+    "id": "GoldenEffigie2",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/GoldenEffigie2.png"
+  },
+  {
+    "id": "GoldenEffigie3",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/GoldenEffigie3.png"
+  },
+  {
+    "id": "GoldenEffigie4",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/GoldenEffigie4.png"
+  },
+  {
+    "id": "GoldenEffigie5",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/GoldenEffigie5.png"
+  },
+  {
+    "id": "GoldenEffigie6",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/GoldenEffigie6.png"
+  },
+  {
+    "id": "GoldenEffigie7",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/GoldenEffigie7.png"
+  },
+  {
+    "id": "GoldenEffigie8",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/GoldenEffigie8.png"
+  },
+  {
+    "id": "GoldenEffigie9",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/GoldenEffigie9.png"
+  },
+  {
+    "id": "GoldenToxicityEffigie1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/GoldenToxicityEffigie1.png"
+  },
+  {
+    "id": "GoldenToxicityEffigie2",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/GoldenToxicityEffigie2.png"
+  },
+  {
+    "id": "GoldenToxicityEffigie3",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/GoldenToxicityEffigie3.png"
+  },
+  {
+    "id": "GoldenToxicityEffigie4",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/GoldenToxicityEffigie4.png"
+  },
+  {
+    "id": "GoldenToxicityEffigie5",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/GoldenToxicityEffigie5.png"
+  },
+  {
+    "id": "GoldenToxicityEffigie6",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/GoldenToxicityEffigie6.png"
+  },
+  {
+    "id": "GrassSpreader1",
+    "kind": "building",
+    "unlock": {
+      "unit": 1,
+      "value": 150000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "oxygen": 108,
+      "energy": -13.8,
+      "plants": 0.19
+    },
+    "nextTier": "SeedSpreader1",
+    "icon": "/images/game/items/GrassSpreader1.png"
+  },
+  {
+    "id": "HarvestingRobot1",
+    "kind": "building",
+    "unlock": {
+      "unit": 6,
+      "value": 75000000000
+    },
+    "terraformStages": [
+      "Insects"
+    ],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -120
+    },
+    "icon": "/images/game/items/HarvestingRobot1.png"
+  },
+  {
+    "id": "Heater1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "heat": 0.3,
+      "energy": -1
+    },
+    "nextTier": "Heater2",
+    "icon": "/images/game/items/Heater1.png"
+  },
+  {
+    "id": "Heater2",
+    "kind": "building",
+    "unlock": {
+      "unit": 1,
+      "value": 1850
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "heat": 4.5,
+      "energy": -3.5
+    },
+    "nextTier": "Heater3",
+    "icon": "/images/game/items/Heater2.png"
+  },
+  {
+    "id": "Heater3",
+    "kind": "building",
+    "unlock": {
+      "unit": 1,
+      "value": 80000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "pressure": 0.6,
+      "heat": 28.5,
+      "energy": -17.5
+    },
+    "nextTier": "Heater4",
+    "icon": "/images/game/items/Heater3.png"
+  },
+  {
+    "id": "Heater4",
+    "kind": "building",
+    "unlock": {
+      "unit": 1,
+      "value": 63000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "pressure": 35.5,
+      "heat": 538,
+      "energy": -51.5
+    },
+    "nextTier": "Heater5",
+    "icon": "/images/game/items/Heater4.png"
+  },
+  {
+    "id": "Heater5",
+    "kind": "building",
+    "unlock": {
+      "unit": 6,
+      "value": 8300000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "pressure": 280,
+      "heat": 4530,
+      "energy": -360.5
+    },
+    "icon": "/images/game/items/Heater5.png"
+  },
+  {
+    "id": "HologramGenerator",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -75
+    },
+    "icon": "/images/game/items/HologramGenerator.png"
+  },
+  {
+    "id": "honey",
+    "kind": "item",
+    "category": 12,
+    "usable": 1,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/honey.png"
+  },
+  {
+    "id": "HudChipCleanConstruction",
+    "kind": "item",
+    "category": 1,
+    "equipable": 12,
+    "craftedIn": [
+      1,
+      2
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/HudChipCleanConstruction.png"
+  },
+  {
+    "id": "HudCompass",
+    "kind": "item",
+    "category": 1,
+    "equipable": 9,
+    "craftedIn": [
+      2
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/HudCompass.png"
+  },
+  {
+    "id": "ice",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/ice.png"
+  },
+  {
+    "id": "Incubator1",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 5000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -215
+    },
+    "nextTier": "Incubator2",
+    "icon": "/images/game/items/Incubator1.png"
+  },
+  {
+    "id": "Incubator2",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "skeo"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -715
+    },
+    "icon": "/images/game/items/Incubator2.png"
+  },
+  {
+    "id": "InsideLamp1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -1.2
+    },
+    "icon": "/images/game/items/InsideLamp1.png"
+  },
+  {
+    "id": "InsideLamp2",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 35000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "skeo"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -25
+    },
+    "icon": "/images/game/items/InsideLamp2.png"
+  },
+  {
+    "id": "InteriorStairs1",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 80000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/InteriorStairs1.png"
+  },
+  {
+    "id": "InterplanetaryExchangePlatform1",
+    "kind": "building",
+    "unlock": {
+      "unit": 10,
+      "value": 1000000000000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -375
+    },
+    "icon": "/images/game/items/InterplanetaryExchangePlatform1.png"
+  },
+  {
+    "id": "Iridium",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Iridium.png"
+  },
+  {
+    "id": "Iron",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Iron.png"
+  },
+  {
+    "id": "Ivy1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "oxygen": 200,
+      "plants": 200
+    },
+    "icon": "/images/game/items/Ivy1.png"
+  },
+  {
+    "id": "Jetpack1",
+    "kind": "item",
+    "category": 1,
+    "equipable": 10,
+    "craftedIn": [
+      3
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Jetpack1.png"
+  },
+  {
+    "id": "Jetpack2",
+    "kind": "item",
+    "category": 1,
+    "equipable": 10,
+    "craftedIn": [
+      3
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Jetpack2.png"
+  },
+  {
+    "id": "Jetpack3",
+    "kind": "item",
+    "category": 1,
+    "equipable": 10,
+    "craftedIn": [
+      3
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Jetpack3.png"
+  },
+  {
+    "id": "Jetpack4",
+    "kind": "item",
+    "category": 1,
+    "equipable": 10,
+    "craftedIn": [
+      3
+    ],
+    "unlock": {
+      "unit": 9,
+      "value": 1000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Jetpack4.png"
+  },
+  {
+    "id": "Jetpack5",
+    "kind": "item",
+    "category": 1,
+    "equipable": 10,
+    "craftedIn": [
+      3
+    ],
+    "unlock": {
+      "unit": 10,
+      "value": 1.5e+31
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Jetpack5.png"
+  },
+  {
+    "id": "Keycard1",
+    "kind": "item",
+    "category": 9,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Keycard1.png"
+  },
+  {
+    "id": "KeyCard2",
+    "kind": "item",
+    "category": 9,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/KeyCard2.png"
+  },
+  {
+    "id": "Ladder",
+    "kind": "building",
+    "unlock": {
+      "unit": 1,
+      "value": 1000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Ladder.png"
+  },
+  {
+    "id": "LarvaeBase1",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      7,
+      5
+    ],
+    "unlock": {
+      "unit": 9,
+      "value": 22000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/LarvaeBase1.png"
+  },
+  {
+    "id": "LarvaeBase2",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/LarvaeBase2.png"
+  },
+  {
+    "id": "LarvaeBase3",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5,
+      7
+    ],
+    "unlock": {
+      "unit": 9,
+      "value": 92000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/LarvaeBase3.png"
+  },
+  {
+    "id": "LaunchPlatform",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 345000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -55
+    },
+    "icon": "/images/game/items/LaunchPlatform.png"
+  },
+  {
+    "id": "LavaLamp1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/LavaLamp1.png"
+  },
+  {
+    "id": "Library1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Library1.png"
+  },
+  {
+    "id": "LightBoxMedium",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -30
+    },
+    "icon": "/images/game/items/LightBoxMedium.png"
+  },
+  {
+    "id": "Locker1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Locker1.png"
+  },
+  {
+    "id": "Magnesium",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Magnesium.png"
+  },
+  {
+    "id": "MagnetarQuartz",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      11
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "skeo"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MagnetarQuartz.png"
+  },
+  {
+    "id": "MapChip",
+    "kind": "item",
+    "category": 1,
+    "equipable": 13,
+    "craftedIn": [
+      2
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MapChip.png"
+  },
+  {
+    "id": "Megadome1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "selenea"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -250
+    },
+    "icon": "/images/game/items/Megadome1.png"
+  },
+  {
+    "id": "MethanCapsule1",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MethanCapsule1.png"
+  },
+  {
+    "id": "MicroPlastics",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MicroPlastics.png"
+  },
+  {
+    "id": "Minable-Tungsten",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Minable-Tungsten.png"
+  },
+  {
+    "id": "MultiBuild",
+    "kind": "item",
+    "category": 1,
+    "equipable": 6,
+    "craftedIn": [
+      1,
+      2
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MultiBuild.png"
+  },
+  {
+    "id": "MultiDeconstruct",
+    "kind": "item",
+    "category": 1,
+    "equipable": 5,
+    "craftedIn": [
+      1,
+      2
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MultiDeconstruct.png"
+  },
+  {
+    "id": "MultiToolCleaningGooChip1",
+    "kind": "item",
+    "category": 1,
+    "equipable": 17,
+    "craftedIn": [
+      13
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MultiToolCleaningGooChip1.png"
+  },
+  {
+    "id": "MultiToolCleaningGooChip2",
+    "kind": "item",
+    "category": 1,
+    "equipable": 17,
+    "craftedIn": [
+      13
+    ],
+    "unlock": {
+      "unit": 11,
+      "value": 5000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MultiToolCleaningGooChip2.png"
+  },
+  {
+    "id": "MultiToolCleaningGooChip3",
+    "kind": "item",
+    "category": 1,
+    "equipable": 17,
+    "craftedIn": [
+      13
+    ],
+    "unlock": {
+      "unit": 11,
+      "value": 75000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MultiToolCleaningGooChip3.png"
+  },
+  {
+    "id": "MultiToolCleaningGooChip4",
+    "kind": "item",
+    "category": 1,
+    "equipable": 17,
+    "craftedIn": [
+      13
+    ],
+    "unlock": {
+      "unit": 11,
+      "value": 2500000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MultiToolCleaningGooChip4.png"
+  },
+  {
+    "id": "MultiToolDeconstruct2",
+    "kind": "item",
+    "category": 1,
+    "equipable": 5,
+    "craftedIn": [
+      1,
+      2
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MultiToolDeconstruct2.png"
+  },
+  {
+    "id": "MultiToolDeconstruct3",
+    "kind": "item",
+    "category": 1,
+    "equipable": 5,
+    "craftedIn": [
+      1,
+      2
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MultiToolDeconstruct3.png"
+  },
+  {
+    "id": "MultiToolLight",
+    "kind": "item",
+    "category": 1,
+    "equipable": 4,
+    "craftedIn": [
+      1,
+      2
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MultiToolLight.png"
+  },
+  {
+    "id": "MultiToolLight2",
+    "kind": "item",
+    "category": 1,
+    "equipable": 4,
+    "craftedIn": [
+      2
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MultiToolLight2.png"
+  },
+  {
+    "id": "MultiToolLight3",
+    "kind": "item",
+    "category": 1,
+    "equipable": 4,
+    "craftedIn": [
+      2
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MultiToolLight3.png"
+  },
+  {
+    "id": "MultiToolMineSpeed1",
+    "kind": "item",
+    "category": 1,
+    "equipable": 7,
+    "craftedIn": [
+      2
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MultiToolMineSpeed1.png"
+  },
+  {
+    "id": "MultiToolMineSpeed2",
+    "kind": "item",
+    "category": 1,
+    "equipable": 7,
+    "craftedIn": [
+      2
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MultiToolMineSpeed2.png"
+  },
+  {
+    "id": "MultiToolMineSpeed3",
+    "kind": "item",
+    "category": 1,
+    "equipable": 7,
+    "craftedIn": [
+      2
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MultiToolMineSpeed3.png"
+  },
+  {
+    "id": "MultiToolMineSpeed4",
+    "kind": "item",
+    "category": 1,
+    "equipable": 7,
+    "craftedIn": [
+      2
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MultiToolMineSpeed4.png"
+  },
+  {
+    "id": "Mutagen1",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Mutagen1.png"
+  },
+  {
+    "id": "Mutagen2",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5
+    ],
+    "unlock": {
+      "unit": 8,
+      "value": 50000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Mutagen2.png"
+  },
+  {
+    "id": "Mutagen3",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5
+    ],
+    "unlock": {
+      "unit": 5,
+      "value": 122000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Mutagen3.png"
+  },
+  {
+    "id": "Mutagen4",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5
+    ],
+    "unlock": {
+      "unit": 5,
+      "value": 142000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Mutagen4.png"
+  },
+  {
+    "id": "NitrogenCapsule1",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/NitrogenCapsule1.png"
+  },
+  {
+    "id": "Obsidian",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Obsidian.png"
+  },
+  {
+    "id": "Optimizer1",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 70000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -50
+    },
+    "nextTier": "Optimizer2",
+    "icon": "/images/game/items/Optimizer1.png"
+  },
+  {
+    "id": "Optimizer2",
+    "kind": "building",
+    "unlock": {
+      "unit": 3,
+      "value": 1850000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -150
+    },
+    "icon": "/images/game/items/Optimizer2.png"
+  },
+  {
+    "id": "OreBreaker1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "humble"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "pressure": 0.1,
+      "energy": -0.6
+    },
+    "nextTier": "OreBreaker2",
+    "icon": "/images/game/items/OreBreaker1.png"
+  },
+  {
+    "id": "OreBreaker2",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 25000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "humble"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "pressure": 1.2,
+      "energy": -21
+    },
+    "nextTier": "OreBreaker3",
+    "icon": "/images/game/items/OreBreaker2.png"
+  },
+  {
+    "id": "OreBreaker3",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 1000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "humble"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "pressure": 13,
+      "energy": -125
+    },
+    "icon": "/images/game/items/OreBreaker3.png"
+  },
+  {
+    "id": "OreExtractor1",
+    "kind": "building",
+    "unlock": {
+      "unit": 4,
+      "value": 155000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [
+      "aqualis"
+    ],
+    "production": {
+      "pressure": 15,
+      "heat": 17.5,
+      "energy": -34
+    },
+    "nextTier": "OreExtractor2",
+    "icon": "/images/game/items/OreExtractor1.png"
+  },
+  {
+    "id": "OreExtractor2",
+    "kind": "building",
+    "unlock": {
+      "unit": 4,
+      "value": 364500000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [
+      "aqualis"
+    ],
+    "production": {
+      "pressure": 85,
+      "heat": 79.5,
+      "energy": -164
+    },
+    "nextTier": "OreExtractor3",
+    "icon": "/images/game/items/OreExtractor2.png"
+  },
+  {
+    "id": "OreExtractor3",
+    "kind": "building",
+    "unlock": {
+      "unit": 4,
+      "value": 11110000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [
+      "aqualis"
+    ],
+    "production": {
+      "pressure": 135,
+      "heat": 202,
+      "energy": -289
+    },
+    "icon": "/images/game/items/OreExtractor3.png"
+  },
+  {
+    "id": "Osmium",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Osmium.png"
+  },
+  {
+    "id": "OutsideLamp1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -0.3
+    },
+    "icon": "/images/game/items/OutsideLamp1.png"
+  },
+  {
+    "id": "OxygenCapsule1",
+    "kind": "item",
+    "category": 0,
+    "usable": 2,
+    "craftedIn": [
+      1,
+      2
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/OxygenCapsule1.png"
+  },
+  {
+    "id": "OxygenTank1",
+    "kind": "item",
+    "category": 1,
+    "equipable": 1,
+    "craftedIn": [
+      1,
+      2
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/OxygenTank1.png"
+  },
+  {
+    "id": "OxygenTank2",
+    "kind": "item",
+    "category": 1,
+    "equipable": 1,
+    "craftedIn": [
+      2
+    ],
+    "unlock": {
+      "unit": 4,
+      "value": 70
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/OxygenTank2.png"
+  },
+  {
+    "id": "OxygenTank3",
+    "kind": "item",
+    "category": 1,
+    "equipable": 1,
+    "craftedIn": [
+      2
+    ],
+    "unlock": {
+      "unit": 1,
+      "value": 5000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/OxygenTank3.png"
+  },
+  {
+    "id": "OxygenTank4",
+    "kind": "item",
+    "category": 1,
+    "equipable": 1,
+    "craftedIn": [
+      3
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/OxygenTank4.png"
+  },
+  {
+    "id": "OxygenTank5",
+    "kind": "item",
+    "category": 1,
+    "equipable": 1,
+    "craftedIn": [
+      3
+    ],
+    "unlock": {
+      "unit": 10,
+      "value": 6e+23
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/OxygenTank5.png"
+  },
+  {
+    "id": "Phosphorus",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "aqualis"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Phosphorus.png"
+  },
+  {
+    "id": "Phytoplankton1",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Phytoplankton1.png"
+  },
+  {
+    "id": "Phytoplankton2",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Phytoplankton2.png"
+  },
+  {
+    "id": "Phytoplankton3",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Phytoplankton3.png"
+  },
+  {
+    "id": "Phytoplankton4",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Phytoplankton4.png"
+  },
+  {
+    "id": "PinChip1",
+    "kind": "item",
+    "category": 1,
+    "equipable": 14,
+    "craftedIn": [
+      2
+    ],
+    "unlock": {
+      "unit": 5,
+      "value": 550000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/PinChip1.png"
+  },
+  {
+    "id": "PinChip2",
+    "kind": "item",
+    "category": 1,
+    "equipable": 14,
+    "craftedIn": [
+      2
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/PinChip2.png"
+  },
+  {
+    "id": "PinChip3",
+    "kind": "item",
+    "category": 1,
+    "equipable": 14,
+    "craftedIn": [
+      2
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/PinChip3.png"
+  },
+  {
+    "id": "PlanetaryDeliveryDepot1",
+    "kind": "building",
+    "unlock": {
+      "unit": 10,
+      "value": 1e+25
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -450
+    },
+    "icon": "/images/game/items/PlanetaryDeliveryDepot1.png"
+  },
+  {
+    "id": "PlanetViewer1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -75
+    },
+    "icon": "/images/game/items/PlanetViewer1.png"
+  },
+  {
+    "id": "PlasticPolymer",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      13
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/PlasticPolymer.png"
+  },
+  {
+    "id": "pod",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/pod.png"
+  },
+  {
+    "id": "Pod4x",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Pod4x.png"
+  },
+  {
+    "id": "Pod9xA",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Pod9xA.png"
+  },
+  {
+    "id": "Pod9xB",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Pod9xB.png"
+  },
+  {
+    "id": "Pod9xC",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Pod9xC.png"
+  },
+  {
+    "id": "podAngle",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/podAngle.png"
+  },
+  {
+    "id": "PodUnderground",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "skeo"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/PodUnderground.png"
+  },
+  {
+    "id": "Pooltable1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Pooltable1.png"
+  },
+  {
+    "id": "PortalGenerator1",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 250000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [
+      "selenea",
+      "aqualis",
+      "skeo"
+    ],
+    "production": {
+      "energy": -1890
+    },
+    "icon": "/images/game/items/PortalGenerator1.png"
+  },
+  {
+    "id": "Poster1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Poster1.png"
+  },
+  {
+    "id": "Poster10",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Poster10.png"
+  },
+  {
+    "id": "Poster11",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Poster11.png"
+  },
+  {
+    "id": "Poster12",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Poster12.png"
+  },
+  {
+    "id": "Poster13",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Poster13.png"
+  },
+  {
+    "id": "Poster2",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Poster2.png"
+  },
+  {
+    "id": "Poster3",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Poster3.png"
+  },
+  {
+    "id": "Poster4",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Poster4.png"
+  },
+  {
+    "id": "Poster5",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Poster5.png"
+  },
+  {
+    "id": "Poster6",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Poster6.png"
+  },
+  {
+    "id": "Poster7",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Poster7.png"
+  },
+  {
+    "id": "Poster8",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Poster8.png"
+  },
+  {
+    "id": "Poster9",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Poster9.png"
+  },
+  {
+    "id": "PristineMushroom",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5,
+      13
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/PristineMushroom.png"
+  },
+  {
+    "id": "ProceduralInstanceGenerator",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "ProceduralWreckContainer1",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "ProceduralWreckContainer2",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "ProceduralWreckSafe",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "PulsarQuartz",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5,
+      11
+    ],
+    "unlock": {
+      "unit": 5,
+      "value": 175000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/PulsarQuartz.png"
+  },
+  {
+    "id": "PurificationCapsule",
+    "kind": "item",
+    "category": 0,
+    "usable": 7,
+    "craftedIn": [
+      13
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/PurificationCapsule.png"
+  },
+  {
+    "id": "PurificationGel",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      13
+    ],
+    "unlock": {
+      "unit": 11,
+      "value": 750000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/PurificationGel.png"
+  },
+  {
+    "id": "PurifiedWater",
+    "kind": "item",
+    "category": 0,
+    "usable": 3,
+    "craftedIn": [
+      13
+    ],
+    "unlock": {
+      "unit": 9,
+      "value": 120000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/PurifiedWater.png"
+  },
+  {
+    "id": "QuartzCraftStation1",
+    "kind": "building",
+    "unlock": {
+      "unit": 10,
+      "value": 100000000000000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -12.5
+    },
+    "icon": "/images/game/items/QuartzCraftStation1.png"
+  },
+  {
+    "id": "QuasarQuartz",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      11
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "aqualis"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/QuasarQuartz.png"
+  },
+  {
+    "id": "RecyclingMachine",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -12.5
+    },
+    "nextTier": "RecyclingMachine2",
+    "icon": "/images/game/items/RecyclingMachine.png"
+  },
+  {
+    "id": "RecyclingMachine2",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "selenea"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "pressure": 47,
+      "heat": 125,
+      "energy": -283
+    },
+    "icon": "/images/game/items/RecyclingMachine2.png"
+  },
+  {
+    "id": "RedPowder1",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RedPowder1.png"
+  },
+  {
+    "id": "RocketAnimals1",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
+    "unlock": {
+      "unit": 6,
+      "value": 70000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RocketAnimals1.png"
+  },
+  {
+    "id": "RocketAnimals2",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
+    "unlock": {
+      "unit": 6,
+      "value": 70000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "skeo"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RocketAnimals2.png"
+  },
+  {
+    "id": "RocketBiomass1",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
+    "unlock": {
+      "unit": 6,
+      "value": 175000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RocketBiomass1.png"
+  },
+  {
+    "id": "RocketBiomass2",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
+    "unlock": {
+      "unit": 10,
+      "value": 5e+27
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RocketBiomass2.png"
+  },
+  {
+    "id": "RocketDeparture1",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      12
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RocketDeparture1.png"
+  },
+  {
+    "id": "RocketDrones1",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RocketDrones1.png"
+  },
+  {
+    "id": "RocketHeat1",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RocketHeat1.png"
+  },
+  {
+    "id": "RocketHeat2",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "selenea"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RocketHeat2.png"
+  },
+  {
+    "id": "RocketInformations1",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RocketInformations1.png"
+  },
+  {
+    "id": "RocketInformations2",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RocketInformations2.png"
+  },
+  {
+    "id": "RocketInsects1",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
+    "unlock": {
+      "unit": 6,
+      "value": 17700500000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RocketInsects1.png"
+  },
+  {
+    "id": "RocketInsects2",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
+    "unlock": {
+      "unit": 10,
+      "value": 5e+31
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RocketInsects2.png"
+  },
+  {
+    "id": "RocketMap1",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RocketMap1.png"
+  },
+  {
+    "id": "RocketMap2",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RocketMap2.png"
+  },
+  {
+    "id": "RocketMap3",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RocketMap3.png"
+  },
+  {
+    "id": "RocketMap4",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RocketMap4.png"
+  },
+  {
+    "id": "RocketOxygen1",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
+    "unlock": {
+      "unit": 5,
+      "value": 650000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RocketOxygen1.png"
+  },
+  {
+    "id": "RocketOxygen2",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
+    "unlock": {
+      "unit": 10,
+      "value": 5e+37
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RocketOxygen2.png"
+  },
+  {
+    "id": "RocketPressure1",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RocketPressure1.png"
+  },
+  {
+    "id": "RocketPressure2",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
+    "unlock": {
+      "unit": 10,
+      "value": 5e+32
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RocketPressure2.png"
+  },
+  {
+    "id": "RocketPurification1",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
+    "unlock": {
+      "unit": 11,
+      "value": 4000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RocketPurification1.png"
+  },
+  {
+    "id": "RocketReactor",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      3
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RocketReactor.png"
+  },
+  {
+    "id": "RocketReactor2",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      3
+    ],
+    "unlock": {
+      "unit": 10,
+      "value": 1e+33
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RocketReactor2.png"
+  },
+  {
+    "id": "RocketToxicInformations1",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
+    "unlock": {
+      "unit": 11,
+      "value": 125000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RocketToxicInformations1.png"
+  },
+  {
+    "id": "RocketTravel1",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      12
+    ],
+    "unlock": {
+      "unit": 5,
+      "value": 4150000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RocketTravel1.png"
+  },
+  {
+    "id": "RockExplodable",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "Rod-alloy",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      3
+    ],
+    "unlock": {
+      "unit": 5,
+      "value": 750000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Rod-alloy.png"
+  },
+  {
+    "id": "Rod-iridium",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      3
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Rod-iridium.png"
+  },
+  {
+    "id": "Rod-osmium",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      3
+    ],
+    "unlock": {
+      "unit": 5,
+      "value": 35000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Rod-osmium.png"
+  },
+  {
+    "id": "Rod-plastic",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      13
+    ],
+    "unlock": {
+      "unit": 11,
+      "value": 30000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Rod-plastic.png"
+  },
+  {
+    "id": "Rod-tungsten",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      13,
+      3
+    ],
+    "unlock": {
+      "unit": 11,
+      "value": 85000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Rod-tungsten.png"
+  },
+  {
+    "id": "Rod-uranium",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      3
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Rod-uranium.png"
+  },
+  {
+    "id": "ScreenBiomass",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -3.4
+    },
+    "icon": "/images/game/items/ScreenBiomass.png"
+  },
+  {
+    "id": "ScreenEnergy",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -0.4
+    },
+    "icon": "/images/game/items/ScreenEnergy.png"
+  },
+  {
+    "id": "ScreenMap1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -14.7
+    },
+    "icon": "/images/game/items/ScreenMap1.png"
+  },
+  {
+    "id": "ScreenMessage",
+    "kind": "building",
+    "unlock": {
+      "unit": 4,
+      "value": 4000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -0.4
+    },
+    "icon": "/images/game/items/ScreenMessage.png"
+  },
+  {
+    "id": "ScreenRockets",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 550000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -35.2
+    },
+    "icon": "/images/game/items/ScreenRockets.png"
+  },
+  {
+    "id": "ScreenSystem1",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 4150000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -34.7
+    },
+    "icon": "/images/game/items/ScreenSystem1.png"
+  },
+  {
+    "id": "ScreenTerraformation",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -0.4
+    },
+    "icon": "/images/game/items/ScreenTerraformation.png"
+  },
+  {
+    "id": "ScreenTerraStage",
+    "kind": "building",
+    "unlock": {
+      "unit": 3,
+      "value": 2000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -1.3
+    },
+    "icon": "/images/game/items/ScreenTerraStage.png"
+  },
+  {
+    "id": "ScreenToxic1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -2
+    },
+    "icon": "/images/game/items/ScreenToxic1.png"
+  },
+  {
+    "id": "ScreenUnlockables",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -0.2
+    },
+    "icon": "/images/game/items/ScreenUnlockables.png"
+  },
+  {
+    "id": "Seed0",
+    "kind": "item",
+    "category": 2,
+    "craftedIn": [
+      6
+    ],
+    "unlock": {
+      "unit": 9,
+      "value": 7800000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Seed0.png"
+  },
+  {
+    "id": "Seed0Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Seed0Growable.png"
+  },
+  {
+    "id": "Seed1",
+    "kind": "item",
+    "category": 2,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Seed1.png"
+  },
+  {
+    "id": "Seed10Humble",
+    "kind": "item",
+    "category": 2,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "humble"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Seed10Humble.png"
+  },
+  {
+    "id": "Seed10HumbleGrowable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Seed10HumbleGrowable.png"
+  },
+  {
+    "id": "Seed11Humble",
+    "kind": "item",
+    "category": 2,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "humble"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Seed11Humble.png"
+  },
+  {
+    "id": "Seed11HumbleGrowable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Seed11HumbleGrowable.png"
+  },
+  {
+    "id": "Seed1Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Seed1Growable.png"
+  },
+  {
+    "id": "Seed2",
+    "kind": "item",
+    "category": 2,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Seed2.png"
+  },
+  {
+    "id": "Seed2Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Seed2Growable.png"
+  },
+  {
+    "id": "Seed3",
+    "kind": "item",
+    "category": 2,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Seed3.png"
+  },
+  {
+    "id": "Seed3Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Seed3Growable.png"
+  },
+  {
+    "id": "Seed4",
+    "kind": "item",
+    "category": 2,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Seed4.png"
+  },
+  {
+    "id": "Seed4Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Seed4Growable.png"
+  },
+  {
+    "id": "Seed5",
+    "kind": "item",
+    "category": 2,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Seed5.png"
+  },
+  {
+    "id": "Seed5Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Seed5Growable.png"
+  },
+  {
+    "id": "Seed6",
+    "kind": "item",
+    "category": 2,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Seed6.png"
+  },
+  {
+    "id": "Seed6Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Seed6Growable.png"
+  },
+  {
+    "id": "Seed7Humble",
+    "kind": "item",
+    "category": 2,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "humble"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Seed7Humble.png"
+  },
+  {
+    "id": "Seed7HumbleGrowable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Seed7HumbleGrowable.png"
+  },
+  {
+    "id": "Seed8Humble",
+    "kind": "item",
+    "category": 2,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "humble"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Seed8Humble.png"
+  },
+  {
+    "id": "Seed8HumbleGrowable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Seed8HumbleGrowable.png"
+  },
+  {
+    "id": "Seed9Humble",
+    "kind": "item",
+    "category": 2,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "humble"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Seed9Humble.png"
+  },
+  {
+    "id": "Seed9HumbleGrowable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Seed9HumbleGrowable.png"
+  },
+  {
+    "id": "SeedGold",
+    "kind": "item",
+    "category": 2,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/SeedGold.png"
+  },
+  {
+    "id": "SeedGoldGrowable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/SeedGoldGrowable.png"
+  },
+  {
+    "id": "SeedSpreader1",
+    "kind": "building",
+    "unlock": {
+      "unit": 4,
+      "value": 2500000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "oxygen": 161,
+      "energy": -28.8,
+      "plants": 9.2
+    },
+    "nextTier": "SeedSpreader2",
+    "icon": "/images/game/items/SeedSpreader1.png"
+  },
+  {
+    "id": "SeedSpreader2",
+    "kind": "building",
+    "unlock": {
+      "unit": 6,
+      "value": 500000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "oxygen": 325,
+      "energy": -38.8,
+      "plants": 43.5
+    },
+    "icon": "/images/game/items/SeedSpreader2.png"
+  },
+  {
+    "id": "Selenium",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "selenea"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Selenium.png"
+  },
+  {
+    "id": "Server1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Server1.png"
+  },
+  {
+    "id": "Shelves1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Shelves1.png"
+  },
+  {
+    "id": "Shower1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Shower1.png"
+  },
+  {
+    "id": "Sign",
+    "kind": "building",
+    "unlock": {
+      "unit": 3,
+      "value": 500000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Sign.png"
+  },
+  {
+    "id": "Silicon",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Silicon.png"
+  },
+  {
+    "id": "Silk",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Silk.png"
+  },
+  {
+    "id": "SilkGenerator",
+    "kind": "building",
+    "unlock": {
+      "unit": 8,
+      "value": 800000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -38,
+      "insects": 50
+    },
+    "icon": "/images/game/items/SilkGenerator.png"
+  },
+  {
+    "id": "SilkWorm",
+    "kind": "item",
+    "category": 6,
+    "craftedIn": [
+      7
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/SilkWorm.png"
+  },
+  {
+    "id": "Skin-01",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Skin-01.png"
+  },
+  {
+    "id": "Skin-02",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Skin-02.png"
+  },
+  {
+    "id": "Skin-03",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Skin-03.png"
+  },
+  {
+    "id": "Skin-04",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Skin-04.png"
+  },
+  {
+    "id": "Skin-05",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Skin-05.png"
+  },
+  {
+    "id": "Skin-06",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Skin-06.png"
+  },
+  {
+    "id": "Skin-07",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Skin-07.png"
+  },
+  {
+    "id": "Skin-08",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Skin-08.png"
+  },
+  {
+    "id": "Skin-09",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Skin-09.png"
+  },
+  {
+    "id": "Skin-10",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Skin-10.png"
+  },
+  {
+    "id": "Skin-11",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Skin-11.png"
+  },
+  {
+    "id": "Skin-12",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Skin-12.png"
+  },
+  {
+    "id": "Skin-13",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Skin-13.png"
+  },
+  {
+    "id": "Skin-14",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Skin-14.png"
+  },
+  {
+    "id": "Skin-15",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Skin-15.png"
+  },
+  {
+    "id": "Skin-16",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Skin-16.png"
+  },
+  {
+    "id": "Skin-17",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Skin-17.png"
+  },
+  {
+    "id": "Skin-18",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "humble"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Skin-18.png"
+  },
+  {
+    "id": "Skin-19",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "humble"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Skin-19.png"
+  },
+  {
+    "id": "Skin-20",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "selenea"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Skin-20.png"
+  },
+  {
+    "id": "Skin-21",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "aqualis"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Skin-21.png"
+  },
+  {
+    "id": "Skin-22",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Skin-22.png"
+  },
+  {
+    "id": "Skin-23",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Skin-23.png"
+  },
+  {
+    "id": "Skin-24",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "skeo"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Skin-24.png"
+  },
+  {
+    "id": "SkinDisplayer",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/SkinDisplayer.png"
+  },
+  {
+    "id": "SmartFabric",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/SmartFabric.png"
+  },
+  {
+    "id": "Sofa",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "nextTier": "SofaColored",
+    "icon": "/images/game/items/Sofa.png"
+  },
+  {
+    "id": "SofaAngle",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "nextTier": "SofaAngleColored",
+    "icon": "/images/game/items/SofaAngle.png"
+  },
+  {
+    "id": "SofaAngleColored",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/SofaAngleColored.png"
+  },
+  {
+    "id": "SofaColored",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/SofaColored.png"
+  },
+  {
+    "id": "SolarQuartz",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      5,
+      11
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/SolarQuartz.png"
+  },
+  {
+    "id": "SpaceMultiplierAnimals",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "SpaceMultiplierBiomass",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "SpaceMultiplierHeat",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "SpaceMultiplierInsects",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "SpaceMultiplierOxygen",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "SpaceMultiplierPlants",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "SpaceMultiplierPressure",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "SpaceMultiplierPurification",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "Stairs",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Stairs.png"
+  },
+  {
+    "id": "StarformContainer",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/StarformContainer.png"
+  },
+  {
+    "id": "StarformEffigie1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/StarformEffigie1.png"
+  },
+  {
+    "id": "StarformEffigie2",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/StarformEffigie2.png"
+  },
+  {
+    "id": "StarformEffigie3",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/StarformEffigie3.png"
+  },
+  {
+    "id": "StarformEffigie4",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/StarformEffigie4.png"
+  },
+  {
+    "id": "StarformEffigie5",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/StarformEffigie5.png"
+  },
+  {
+    "id": "StarformEffigie6",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/StarformEffigie6.png"
+  },
+  {
+    "id": "Sulfur",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Sulfur.png"
+  },
+  {
+    "id": "Table1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Table1.png"
+  },
+  {
+    "id": "TableSmall",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/TableSmall.png"
+  },
+  {
+    "id": "TableSmall2",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/TableSmall2.png"
+  },
+  {
+    "id": "TableSmall3",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/TableSmall3.png"
+  },
+  {
+    "id": "Teleporter1",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 25000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -276
+    },
+    "icon": "/images/game/items/Teleporter1.png"
+  },
+  {
+    "id": "TerraTokens100",
+    "kind": "item",
+    "category": 0,
+    "usable": 4,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/TerraTokens100.png"
+  },
+  {
+    "id": "TerraTokens1000",
+    "kind": "item",
+    "category": 0,
+    "usable": 4,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/TerraTokens1000.png"
+  },
+  {
+    "id": "TerraTokens500",
+    "kind": "item",
+    "category": 0,
+    "usable": 4,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/TerraTokens500.png"
+  },
+  {
+    "id": "TerraTokens5000",
+    "kind": "item",
+    "category": 0,
+    "usable": 4,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/TerraTokens5000.png"
+  },
+  {
+    "id": "Titanium",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Titanium.png"
+  },
+  {
+    "id": "Toilet1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Toilet1.png"
+  },
+  {
+    "id": "ToxicGoo",
+    "kind": "item",
+    "category": 13,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/ToxicGoo.png"
+  },
+  {
+    "id": "ToxicityAmmo",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      13
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/ToxicityAmmo.png"
+  },
+  {
+    "id": "ToxicityAmmoPack",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      13
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/ToxicityAmmoPack.png"
+  },
+  {
+    "id": "ToxicityDiorama1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/ToxicityDiorama1.png"
+  },
+  {
+    "id": "ToxicityDiorama2",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/ToxicityDiorama2.png"
+  },
+  {
+    "id": "ToxicityMedecine",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      13
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/ToxicityMedecine.png"
+  },
+  {
+    "id": "ToxicityMedecinePack",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      13
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/ToxicityMedecinePack.png"
+  },
+  {
+    "id": "ToxicRefinementCraftStation1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -0.6
+    },
+    "icon": "/images/game/items/ToxicRefinementCraftStation1.png"
+  },
+  {
+    "id": "ToxicSpores",
+    "kind": "item",
+    "category": 13,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/ToxicSpores.png"
+  },
+  {
+    "id": "ToxicWater",
+    "kind": "item",
+    "category": 13,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/ToxicWater.png"
+  },
+  {
+    "id": "ToxicWaterCollector1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -0.8,
+      "purification": 1
+    },
+    "nextTier": "ToxicWaterCollector2",
+    "icon": "/images/game/items/ToxicWaterCollector1.png"
+  },
+  {
+    "id": "ToxicWaterCollector2",
+    "kind": "building",
+    "unlock": {
+      "unit": 11,
+      "value": 480000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -60,
+      "purification": 15
+    },
+    "nextTier": "ToxicWaterCollector3",
+    "icon": "/images/game/items/ToxicWaterCollector2.png"
+  },
+  {
+    "id": "ToxicWaterCollector3",
+    "kind": "building",
+    "unlock": {
+      "unit": 11,
+      "value": 58000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -120,
+      "purification": 100
+    },
+    "icon": "/images/game/items/ToxicWaterCollector3.png"
+  },
+  {
+    "id": "ToxicZoneHudDisplayer",
+    "kind": "item",
+    "category": 1,
+    "equipable": 19,
+    "craftedIn": [
+      13
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/ToxicZoneHudDisplayer.png"
+  },
+  {
+    "id": "ToxicZoneHudDisplayer2",
+    "kind": "item",
+    "category": 1,
+    "equipable": 19,
+    "craftedIn": [
+      13
+    ],
+    "unlock": {
+      "unit": 11,
+      "value": 950000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/ToxicZoneHudDisplayer2.png"
+  },
+  {
+    "id": "Toxins",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Toxins.png"
+  },
+  {
+    "id": "ToxinsFilter1",
+    "kind": "item",
+    "category": 1,
+    "equipable": 18,
+    "craftedIn": [
+      13
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/ToxinsFilter1.png"
+  },
+  {
+    "id": "ToxinsFilter2",
+    "kind": "item",
+    "category": 1,
+    "equipable": 18,
+    "craftedIn": [
+      13
+    ],
+    "unlock": {
+      "unit": 11,
+      "value": 135000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/ToxinsFilter2.png"
+  },
+  {
+    "id": "ToxinsFilter3",
+    "kind": "item",
+    "category": 1,
+    "equipable": 18,
+    "craftedIn": [
+      13
+    ],
+    "unlock": {
+      "unit": 11,
+      "value": 5000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/ToxinsFilter3.png"
+  },
+  {
+    "id": "TradePlatform1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -425
+    },
+    "icon": "/images/game/items/TradePlatform1.png"
+  },
+  {
+    "id": "TrashAluminiumScraps1",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "Trashcan1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Trashcan1.png"
+  },
+  {
+    "id": "TrashElectronics1",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "TrashMetalsCanisters1",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "TrashMetalsScraps1",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "TrashUraniumScraps1",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "Treadmill1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Treadmill1.png"
+  },
+  {
+    "id": "Tree0Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree0Growable.png"
+  },
+  {
+    "id": "Tree0Seed",
+    "kind": "item",
+    "category": 5,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree0Seed.png"
+  },
+  {
+    "id": "Tree10Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree10Growable.png"
+  },
+  {
+    "id": "Tree10Seed",
+    "kind": "item",
+    "category": 5,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree10Seed.png"
+  },
+  {
+    "id": "Tree11Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree11Growable.png"
+  },
+  {
+    "id": "Tree11Seed",
+    "kind": "item",
+    "category": 5,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree11Seed.png"
+  },
+  {
+    "id": "Tree12Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree12Growable.png"
+  },
+  {
+    "id": "Tree12Seed",
+    "kind": "item",
+    "category": 5,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree12Seed.png"
+  },
+  {
+    "id": "Tree13Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree13Growable.png"
+  },
+  {
+    "id": "Tree13Seed",
+    "kind": "item",
+    "category": 5,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree13Seed.png"
+  },
+  {
+    "id": "Tree14Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree14Growable.png"
+  },
+  {
+    "id": "Tree14Seed",
+    "kind": "item",
+    "category": 5,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "humble"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree14Seed.png"
+  },
+  {
+    "id": "Tree15Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree15Growable.png"
+  },
+  {
+    "id": "Tree15Seed",
+    "kind": "item",
+    "category": 5,
+    "craftedIn": [
+      6
+    ],
+    "unlock": {
+      "unit": 6,
+      "value": 1000000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "selenea"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree15Seed.png"
+  },
+  {
+    "id": "Tree16Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree16Growable.png"
+  },
+  {
+    "id": "Tree16Seed",
+    "kind": "item",
+    "category": 5,
+    "craftedIn": [
+      6
+    ],
+    "unlock": {
+      "unit": 6,
+      "value": 1000000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "aqualis"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree16Seed.png"
+  },
+  {
+    "id": "Tree17Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree17Growable.png"
+  },
+  {
+    "id": "Tree17Seed",
+    "kind": "item",
+    "category": 5,
+    "craftedIn": [
+      6
+    ],
+    "unlock": {
+      "unit": 11,
+      "value": 1000000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "toxicity"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree17Seed.png"
+  },
+  {
+    "id": "Tree18Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree18Growable.png"
+  },
+  {
+    "id": "Tree18Seed",
+    "kind": "item",
+    "category": 5,
+    "craftedIn": [
+      6
+    ],
+    "unlock": {
+      "unit": 6,
+      "value": 1000000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "skeo"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree18Seed.png"
+  },
+  {
+    "id": "Tree1Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree1Growable.png"
+  },
+  {
+    "id": "Tree1Seed",
+    "kind": "item",
+    "category": 5,
+    "craftedIn": [
+      6
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree1Seed.png"
+  },
+  {
+    "id": "Tree2Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree2Growable.png"
+  },
+  {
+    "id": "Tree2Seed",
+    "kind": "item",
+    "category": 5,
+    "craftedIn": [
+      6
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree2Seed.png"
+  },
+  {
+    "id": "Tree3Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree3Growable.png"
+  },
+  {
+    "id": "Tree3Seed",
+    "kind": "item",
+    "category": 5,
+    "craftedIn": [
+      6
+    ],
+    "unlock": {
+      "unit": 8,
+      "value": 500
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree3Seed.png"
+  },
+  {
+    "id": "Tree4Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree4Growable.png"
+  },
+  {
+    "id": "Tree4Seed",
+    "kind": "item",
+    "category": 5,
+    "craftedIn": [
+      6
+    ],
+    "unlock": {
+      "unit": 8,
+      "value": 100000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree4Seed.png"
+  },
+  {
+    "id": "Tree5Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree5Growable.png"
+  },
+  {
+    "id": "Tree5Seed",
+    "kind": "item",
+    "category": 5,
+    "craftedIn": [
+      6
+    ],
+    "unlock": {
+      "unit": 8,
+      "value": 500000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree5Seed.png"
+  },
+  {
+    "id": "Tree6Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree6Growable.png"
+  },
+  {
+    "id": "Tree6Seed",
+    "kind": "item",
+    "category": 5,
+    "craftedIn": [
+      6
+    ],
+    "unlock": {
+      "unit": 8,
+      "value": 1100000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree6Seed.png"
+  },
+  {
+    "id": "Tree7Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree7Growable.png"
+  },
+  {
+    "id": "Tree7Seed",
+    "kind": "item",
+    "category": 5,
+    "craftedIn": [
+      6
+    ],
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree7Seed.png"
+  },
+  {
+    "id": "Tree8Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree8Growable.png"
+  },
+  {
+    "id": "Tree8Seed",
+    "kind": "item",
+    "category": 5,
+    "craftedIn": [
+      6
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree8Seed.png"
+  },
+  {
+    "id": "Tree9Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree9Growable.png"
+  },
+  {
+    "id": "Tree9Seed",
+    "kind": "item",
+    "category": 5,
+    "craftedIn": [
+      6
+    ],
+    "unlock": {
+      "unit": 7,
+      "value": 5700000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree9Seed.png"
+  },
+  {
+    "id": "TreePlanter",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "oxygen": 150,
+      "energy": -40,
+      "plants": 150
+    },
+    "icon": "/images/game/items/TreePlanter.png"
+  },
+  {
+    "id": "TreePlanter2",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "oxygen": 75,
+      "plants": 75
+    },
+    "icon": "/images/game/items/TreePlanter2.png"
+  },
+  {
+    "id": "TreePlanter3",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "skeo"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "oxygen": 750,
+      "energy": -85,
+      "plants": 500,
+      "insects": 250
+    },
+    "icon": "/images/game/items/TreePlanter3.png"
+  },
+  {
+    "id": "TreeRoot",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/TreeRoot.png"
+  },
+  {
+    "id": "TreeSpreader0",
+    "kind": "building",
+    "unlock": {
+      "unit": 6,
+      "value": 40000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "oxygen": 920,
+      "energy": -31,
+      "plants": 97
+    },
+    "nextTier": "TreeSpreader1",
+    "icon": "/images/game/items/TreeSpreader0.png"
+  },
+  {
+    "id": "TreeSpreader1",
+    "kind": "building",
+    "unlock": {
+      "unit": 1,
+      "value": 600000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "oxygen": 2650,
+      "energy": -71,
+      "plants": 375
+    },
+    "nextTier": "TreeSpreader2",
+    "icon": "/images/game/items/TreeSpreader1.png"
+  },
+  {
+    "id": "TreeSpreader2",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 41500000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "oxygen": 7750,
+      "energy": -153,
+      "plants": 1450
+    },
+    "icon": "/images/game/items/TreeSpreader2.png"
+  },
+  {
+    "id": "Uranim",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Uranim.png"
+  },
+  {
+    "id": "Uraninite",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "humble"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Uraninite.png"
+  },
+  {
+    "id": "Vault1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Vault1.png"
+  },
+  {
+    "id": "Vegetable0Growable",
+    "kind": "item",
+    "category": 12,
+    "usable": 1,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Vegetable0Growable.png"
+  },
+  {
+    "id": "Vegetable0Seed",
+    "kind": "item",
+    "category": 3,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Vegetable0Seed.png"
+  },
+  {
+    "id": "Vegetable1Growable",
+    "kind": "item",
+    "category": 12,
+    "usable": 1,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Vegetable1Growable.png"
+  },
+  {
+    "id": "Vegetable1Seed",
+    "kind": "item",
+    "category": 3,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Vegetable1Seed.png"
+  },
+  {
+    "id": "Vegetable2Growable",
+    "kind": "item",
+    "category": 12,
+    "usable": 1,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Vegetable2Growable.png"
+  },
+  {
+    "id": "Vegetable2Seed",
+    "kind": "item",
+    "category": 3,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Vegetable2Seed.png"
+  },
+  {
+    "id": "Vegetable3Growable",
+    "kind": "item",
+    "category": 12,
+    "usable": 1,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Vegetable3Growable.png"
+  },
+  {
+    "id": "Vegetable3Seed",
+    "kind": "item",
+    "category": 3,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Vegetable3Seed.png"
+  },
+  {
+    "id": "VegetableGrower1",
+    "kind": "building",
+    "unlock": {
+      "unit": 1,
+      "value": 10000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -15
+    },
+    "nextTier": "VegetableGrower2",
+    "icon": "/images/game/items/VegetableGrower1.png"
+  },
+  {
+    "id": "VegetableGrower2",
+    "kind": "building",
+    "unlock": {
+      "unit": 6,
+      "value": 35000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -29.5
+    },
+    "icon": "/images/game/items/VegetableGrower2.png"
+  },
+  {
+    "id": "Vegetube1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "oxygen": 0.15,
+      "energy": -0.35
+    },
+    "nextTier": "Vegetube2",
+    "icon": "/images/game/items/Vegetube1.png"
+  },
+  {
+    "id": "Vegetube2",
+    "kind": "building",
+    "unlock": {
+      "unit": 3,
+      "value": 500
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "oxygen": 1.2,
+      "energy": -1.25
+    },
+    "nextTier": "VegetubeOutside1",
+    "icon": "/images/game/items/Vegetube2.png"
+  },
+  {
+    "id": "VegetubeOutside1",
+    "kind": "building",
+    "unlock": {
+      "unit": 1,
+      "value": 30000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "oxygen": 13,
+      "energy": -7.25
+    },
+    "icon": "/images/game/items/VegetubeOutside1.png"
+  },
+  {
+    "id": "VehicleBeacon1",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 13,
+    "craftedIn": [
+      10
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/VehicleBeacon1.png"
+  },
+  {
+    "id": "VehicleCrafter1",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 6500000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -63
+    },
+    "icon": "/images/game/items/VehicleCrafter1.png"
+  },
+  {
+    "id": "VehicleEquipmentSize1",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 3,
+    "craftedIn": [
+      10
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/VehicleEquipmentSize1.png"
+  },
+  {
+    "id": "VehicleEquipmentSize2",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 3,
+    "craftedIn": [
+      10
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/VehicleEquipmentSize2.png"
+  },
+  {
+    "id": "VehicleInventorySize1",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 2,
+    "craftedIn": [
+      10
+    ],
+    "unlock": {
+      "unit": 5,
+      "value": 17500000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/VehicleInventorySize1.png"
+  },
+  {
+    "id": "VehicleInventorySize2",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 2,
+    "craftedIn": [
+      10
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/VehicleInventorySize2.png"
+  },
+  {
+    "id": "VehicleInventorySize3",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 2,
+    "craftedIn": [
+      10
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/VehicleInventorySize3.png"
+  },
+  {
+    "id": "VehicleJetpack1",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 10,
+    "craftedIn": [
+      10
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/VehicleJetpack1.png"
+  },
+  {
+    "id": "VehicleLights1",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 4,
+    "craftedIn": [
+      10
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/VehicleLights1.png"
+  },
+  {
+    "id": "VehicleLights2",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 4,
+    "craftedIn": [
+      10
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/VehicleLights2.png"
+  },
+  {
+    "id": "VehicleLogistic1",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 16,
+    "craftedIn": [
+      10
+    ],
+    "unlock": {
+      "unit": 9,
+      "value": 6700000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/VehicleLogistic1.png"
+  },
+  {
+    "id": "VehicleOxygen1",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 1,
+    "craftedIn": [
+      10
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/VehicleOxygen1.png"
+  },
+  {
+    "id": "VehicleSpeed1",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 8,
+    "craftedIn": [
+      10
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/VehicleSpeed1.png"
+  },
+  {
+    "id": "VehicleSpeed2",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 8,
+    "craftedIn": [
+      10
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/VehicleSpeed2.png"
+  },
+  {
+    "id": "VehicleSpeed3",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 8,
+    "craftedIn": [
+      10
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/VehicleSpeed3.png"
+  },
+  {
+    "id": "VehicleSpeed4",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 14,
+    "equipable": 8,
+    "craftedIn": [
+      10
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "selenea"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/VehicleSpeed4.png"
+  },
+  {
+    "id": "VehicleTruck",
+    "kind": "item",
+    "category": 0,
+    "usable": 6,
+    "craftedIn": [
+      10
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/VehicleTruck.png"
+  },
+  {
+    "id": "VendingMachine1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/VendingMachine1.png"
+  },
+  {
+    "id": "WallInside",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/WallInside.png"
+  },
+  {
+    "id": "wallplain",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/wallplain.png"
+  },
+  {
+    "id": "WallWaterLife",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/WallWaterLife.png"
+  },
+  {
+    "id": "WardenAustel",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/WardenAustel.png"
+  },
+  {
+    "id": "WardenKey",
+    "kind": "item",
+    "category": 7,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/WardenKey.png"
+  },
+  {
+    "id": "WardensChip",
+    "kind": "item",
+    "category": 1,
+    "craftedIn": [
+      3
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/WardensChip.png"
+  },
+  {
+    "id": "WaterBottle1",
+    "kind": "item",
+    "category": 0,
+    "usable": 3,
+    "craftedIn": [
+      1,
+      2
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/WaterBottle1.png"
+  },
+  {
+    "id": "WaterCollector1",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 30000
+    },
+    "terraformStages": [
+      "Rain"
+    ],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -11
+    },
+    "icon": "/images/game/items/WaterCollector1.png"
+  },
+  {
+    "id": "WaterCollector2",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 30000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -19
+    },
+    "icon": "/images/game/items/WaterCollector2.png"
+  },
+  {
+    "id": "WaterFilter",
+    "kind": "item",
+    "category": 1,
+    "craftedIn": [
+      3
+    ],
+    "unlock": {
+      "unit": 5,
+      "value": 7000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/WaterFilter.png"
+  },
+  {
+    "id": "WaterLifeCollector1",
+    "kind": "building",
+    "unlock": {
+      "unit": 1,
+      "value": 87000000000
+    },
+    "terraformStages": [
+      "RequirementOxygenForLivables"
+    ],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -105.5
+    },
+    "icon": "/images/game/items/WaterLifeCollector1.png"
+  },
+  {
+    "id": "window",
+    "kind": "building",
+    "unlock": {
+      "unit": 4,
+      "value": 250
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/window.png"
+  },
+  {
+    "id": "WindTurbine1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "aqualis"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": 290
+    },
+    "nextTier": "EnergyGenerator2",
+    "icon": "/images/game/items/WindTurbine1.png"
+  },
+  {
+    "id": "WreckEntryLocked1",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "WreckEntryLocked2",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "WreckFusionGenerator",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "wreckpilar",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "WreckRockExplodable",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "WreckSafe",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "WreckServer",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "WreckWardrobe",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "Zeolite",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Zeolite.png"
+  }
+]
