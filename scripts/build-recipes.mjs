@@ -1,4 +1,4 @@
-// Transforme l'export AssetStudio (MonoBehaviour en JSON) en données pour le site.
+// Transforme l'export AssetStudio (MonoBehaviour en JSON + Sprite en PNG) en données pour le site.
 //
 // Usage (depuis la racine du projet) :
 //   node scripts/build-recipes.mjs   (lit extraction/extraction-data par défaut)
@@ -97,7 +97,7 @@ function findIcon(d) {
     // 1. Même fichier interne que l'objet : correspondance exacte
     const exact = spriteByKey.get(`${d.__source}|${ref.m_PathID}`);
     if (exact && ref.m_FileID === 0) return exact;
-    // 2. Autre fichier interne : on accepte seulement si un seul sprite porte ce PathID
+    // 2. Autre fichier interne : accepté seulement si un seul sprite porte ce PathID
     const candidates = spritesByPathId.get(String(ref.m_PathID)) ?? [];
     if (candidates.length === 1) return candidates[0];
   }
@@ -107,7 +107,6 @@ function findIcon(d) {
 await mkdir(ICONS_DIR, { recursive: true });
 
 // 3. Construire les objets
-const missingIcons = [];
 const items = await Promise.all(defs.map(async (d) => {
   const iconSource = findIcon(d);
   let icon;
@@ -125,7 +124,7 @@ const items = await Promise.all(defs.map(async (d) => {
   }
   return {
     id: d.id,
-    // Seuls les bâtiments ont "rotationFixed" (placement dans le monde). À confirmer sur l'export complet.
+    // Seuls les bâtiments ont "rotationFixed" (placement dans le monde)
     kind: "rotationFixed" in d ? "building" : "item",
     // Classement officiel du jeu (numéros internes, décodés dans src/lib/categories.ts)
     category: d.itemCategory,
@@ -137,6 +136,7 @@ const items = await Promise.all(defs.map(async (d) => {
     // L'unité (unlockingWorldUnit) est un numéro interne du jeu, à décoder plus tard.
     unlock: d.unlockingValue ? { unit: d.unlockingWorldUnit, value: d.unlockingValue } : undefined,
     terraformStages: (d.terraStageRequirements ?? []).map((r) => resolve(r, d)).filter(Boolean),
+    // Le jeu écrit "Toxicity" ; nos ids de planètes sont en minuscules ("toxicity")
     unlockInPlanets: (d.unlockInPlanets ?? []).map((r) => resolve(r, d)).filter(Boolean).map((p) => p.toLowerCase()),
     notAllowedPlanets: (d.notAllowedPlanetsRequirement ?? []).map((r) => resolve(r, d)).filter(Boolean).map((p) => p.toLowerCase()),
     production: Object.keys(production).length ? production : undefined,
@@ -170,6 +170,5 @@ console.log(`${items.length} objets → src/data/game-items.json`);
 console.log(`${recipes.length} recettes → src/data/recipes.json`);
 console.log(`dont ${items.filter((i) => i.internal).length} objets internes (masqués dans l'encyclopédie)`);
 console.log(`${items.filter((i) => i.icon).length} icônes copiées dans ${ICONS_DIR}`);
-if (missingIcons.length) console.warn(`⚠ ${missingIcons.length} objets visibles sans icône : ${missingIcons.join(", ")}`);
 if (unresolved.size)
   console.warn(`⚠ ${unresolved.size} référence(s) introuvable(s) (exporte tous les MonoBehaviour) : ${[...unresolved].slice(0, 10).join(", ")}…`);

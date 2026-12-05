@@ -1,7 +1,16 @@
 import type { GameItem } from "../types/game";
-import namesFr from "../data/names-fr.json";
 
 
+import namesFrGenerated from "../data/names-fr.generated.json";
+import namesFrManual from "../data/names-fr.json";
+import descriptionsFr from "../data/descriptions-fr.generated.json";
+
+const DESCRIPTIONS_FR: Record<string, string> = descriptionsFr;
+
+
+export function descriptionOf(item: GameItem): string | undefined {
+  return DESCRIPTIONS_FR[item.id];
+}
 
 export const CATEGORIES = [
   { id: "minerais", label: "Minerais" },
@@ -16,6 +25,14 @@ export const CATEGORIES = [
 
 export type CategoryId = (typeof CATEGORIES)[number]["id"];
 
+// Noms officiels du jeu, que tes corrections manuelles (names-fr.json) peuvent écraser
+const NAMES_FR: Record<string, string> = { ...namesFrGenerated, ...namesFrManual };
+
+/** Nom français officiel, sinon l'id découpé ("AirFilter1" → "Air Filter 1") */
+export function displayName(item: GameItem): string {
+  return NAMES_FR[item.id] ?? item.id.replace(/([a-z])([A-Z0-9])/g, "$1 $2").replace(/-/g, " ");
+}
+
 // Le jeu range minerais et composants dans la même catégorie (0) :
 // les minerais sont donc listés explicitement (objets sans recette, extraits du sol).
 const ORE_IDS = new Set([
@@ -24,13 +41,13 @@ const ORE_IDS = new Set([
   "Uranim", "Zeolite",
 ]);
 
-// Numéros de catégorie internes du jeu (champ itemCategory), déduits de l'export.
+
 const GAME_CATEGORY: Record<number, CategoryId> = {
   1: "equipement",
-  2: "plantes", // graines de fleurs
-  3: "plantes", // graines de légumes
-  5: "plantes", // graines d'arbres
-  6: "animaux", // larves, œufs
+  2: "plantes", 
+  3: "plantes", 
+  5: "plantes", 
+  6: "animaux", 
   12: "nourriture",
 };
 
@@ -49,10 +66,4 @@ export function categoryOf(item: GameItem): CategoryId {
     return "ressources";
   }
   return "autres";
-}
-const NAMES_FR: Record<string, string> = namesFr;
-
-/** Nom français si traduit, sinon l'id découpé ("AirFilter1" → "Air Filter 1") */
-export function displayName(item: GameItem): string {
-  return NAMES_FR[item.id] ?? item.id.replace(/([a-z])([A-Z0-9])/g, "$1 $2").replace(/-/g, " ");
 }
