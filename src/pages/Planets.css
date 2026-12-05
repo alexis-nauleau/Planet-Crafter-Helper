@@ -1,0 +1,77 @@
+.planets__intro {
+  color: var(--color-muted);
+}
+
+.planets__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1rem;
+}
+
+.planet-card {
+  padding: 1.25rem;
+  background: var(--color-panel);
+  border: 1px solid var(--color-border);
+  border-top: 4px solid var(--planet-color);
+  border-radius: 8px;
+}
+
+.planet-card__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.planet-card__header h2 {
+  margin: 0;
+  color: var(--planet-color);
+}
+
+.planet-card__tags {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.planet-card__tags span {
+  font-size: 0.7rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--planet-color) 25%, transparent);
+}
+
+.planet-card__access {
+  margin: 0.75rem 0 0.25rem;
+  font-weight: 600;
+}
+
+.planet-card__notes,
+.planet-card__empty {
+  margin: 0.25rem 0;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.planet-card__subtitle {
+  margin: 1rem 0 0.5rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--color-border);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+}
+
+.planet-card__group h4 {
+  margin: 0.75rem 0 0.35rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.planet-card__items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
