@@ -4,6 +4,7 @@ import Home from "./pages/Home";
 import Planets from "./pages/Planets";
 import Encyclopedie from "./pages/Encyclopedie";
 import Progression from "./pages/Progression";
+import Blueprints from "./pages/Blueprints";
 
 export default function App() {
   return (
@@ -15,6 +16,7 @@ export default function App() {
           <Route path="/planetes" element={<Planets />} />
           <Route path="/encyclopedie" element={<Encyclopedie />} />
           <Route path="/progression" element={<Progression />} />
+          <Route path="/plans" element={<Blueprints />} />
         </Routes>
       </main>
     </>
