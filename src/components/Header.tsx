@@ -12,6 +12,7 @@ export default function Header() {
                 <NavLink to="/planetes">Planètes</NavLink>
                 <NavLink to="/encyclopedie">Encyclopédie</NavLink>
                 <NavLink to="/progression">Progression</NavLink>
+                <NavLink to="/plans">Plans</NavLink>
             </nav>
         </header>
     );

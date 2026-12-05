@@ -1,0 +1,105 @@
+.blueprints__intro,
+.blueprints__count {
+  color: var(--color-muted);
+}
+
+.blueprints__search {
+  width: 100%;
+  max-width: 400px;
+  padding: 0.6rem 0.9rem;
+  font: inherit;
+  color: var(--color-text);
+  background: var(--color-panel);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+}
+
+.blueprints__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.blueprints__filters button {
+  padding: 0.4rem 0.9rem;
+  font: inherit;
+  color: var(--color-muted);
+  background: var(--color-panel);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.blueprints__filters button.is-active {
+  color: var(--color-bg);
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.blueprints__group h2 {
+  margin: 1.75rem 0 0.75rem;
+  font-size: 1.1rem;
+}
+
+.blueprints__group h2 span {
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.blueprints__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: var(--color-panel);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+}
+
+.blueprint {
+  display: grid;
+  grid-template-columns: auto 1fr auto auto;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 0.9rem;
+}
+
+.blueprint + .blueprint {
+  border-top: 1px solid var(--color-border);
+}
+
+.blueprint__name {
+  font-weight: 600;
+}
+
+.blueprint__planets {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.blueprint__planet {
+  font-size: 0.7rem;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--planet-color) 30%, transparent);
+}
+
+.blueprint__threshold {
+  min-width: 8rem;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+/* Mobile : le seuil passe sous le nom */
+@media (max-width: 600px) {
+  .blueprint {
+    grid-template-columns: auto 1fr;
+  }
+  .blueprint__planets,
+  .blueprint__threshold {
+    grid-column: 2;
+    text-align: left;
+  }
+}

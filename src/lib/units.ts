@@ -42,9 +42,13 @@ export function formatUnlock(unit: number, value: number): string {
     // Au-delà du plus grand préfixe : notation scientifique dans l'unité de base (1,5 × 10³¹ Ti)
     if (scaled >= 1000) return `${scientific(value)} ${def.units[0]}`.trim();
 
-    const number = scaled.toLocaleString("fr-FR", { maximumFractionDigits: 2 });
+      // Comme en jeu : toujours deux décimales ("10,00 nK")
+  const number = scaled.toLocaleString("fr-FR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
     return `${number} ${def.units[i]}`.trim();
 }
+
+/** Les jauges, dans l'ordre d'affichage */
+export const WORLD_UNIT_IDS = [5, 1, 3, 4, 6, 7, 8, 9, 11, 10];
 
 export function unitLabel(unit: number): string {
     return WORLD_UNITS[unit]?.label ?? `Unité ${unit}`;
