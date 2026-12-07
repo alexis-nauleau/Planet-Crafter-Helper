@@ -1,7 +1,8 @@
 import { useMemo, useState, type CSSProperties } from "react";
 import { itemById, planetById, visibleItems } from "../data";
 import { displayName } from "../lib/categories";
-import { formatUnlock, unitLabel, WORLD_UNIT_IDS } from "../lib/units";
+import { unitLabel, WORLD_UNIT_IDS } from "../lib/units";
+import { unlockLabel } from "../lib/stages";
 import ItemSlot from "../components/ItemSlot";
 import "./Blueprints.css";
 import UnitsLegend from "../components/UnitsLegend";
@@ -100,7 +101,7 @@ export default function Blueprints() {
                   })}
                 </span>
                 <span className="blueprint__threshold">
-                  {formatUnlock(item.unlock!.unit, item.unlock!.value)}
+                  {unlockLabel(item)}
                 </span>
               </li>
             ))}

@@ -141,7 +141,7 @@ const items = await Promise.all(defs.map(async (d) => {
     notAllowedPlanets: (d.notAllowedPlanetsRequirement ?? []).map((r) => resolve(r, d)).filter(Boolean).map((p) => p.toLowerCase()),
     production: Object.keys(production).length ? production : undefined,
     nextTier: resolve(d.nextTierGroup, d) ?? undefined,
-        // Puce de plan : l'objet dont elle débloque le plan
+    // Puce de plan : l'objet dont elle débloque le plan
     unlocks: resolve(d.unlocksGroup, d) ?? undefined,
     icon,
   };
@@ -162,14 +162,26 @@ const recipes = defs
     };
   });
 
+// 5. Phases de terraformation de chaque planète (objets PlanetData-… → allTerraStages)
+const terraStages = {};
+for (const planet of byKey.values()) {
+  if (typeof planet.id !== "string" || !Array.isArray(planet.allTerraStages)) continue;
+  terraStages[planet.id.toLowerCase()] = planet.allTerraStages
+    .map((ref) => byKey.get(`${planet.__source}|${ref.m_PathID}`))
+    .filter((stage) => stage?.id && stage.unitType === 5) // phases nommées, mesurées en Ti
+    .map((stage) => ({ id: stage.id, value: stage.startValue }))
+    .sort((a, b) => a.value - b.value);
+}
 items.sort((a, b) => a.id.localeCompare(b.id));
 recipes.sort((a, b) => a.output.localeCompare(b.output));
 
 await writeFile("src/data/game-items.json", JSON.stringify(items, null, 2) + "\n");
+await writeFile("src/data/terra-stages.json", JSON.stringify(terraStages, null, 2) + "\n");
 await writeFile("src/data/recipes.json", JSON.stringify(recipes, null, 2) + "\n");
 
 console.log(`${items.length} objets → src/data/game-items.json`);
 console.log(`${recipes.length} recettes → src/data/recipes.json`);
+console.log(`Phases de terraformation : ${Object.entries(terraStages).map(([p, s]) => `${p} (${s.length})`).join(", ")}`);
 console.log(`dont ${items.filter((i) => i.internal).length} objets internes (masqués dans l'encyclopédie)`);
 console.log(`${items.filter((i) => i.icon).length} icônes copiées dans ${ICONS_DIR}`);
 if (unresolved.size)
