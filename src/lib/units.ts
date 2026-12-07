@@ -6,7 +6,7 @@ interface WorldUnit {
     units: string[]; // du plus petit au plus grand
 }
 
-const WORLD_UNITS: Record<number, WorldUnit> = {
+ export const WORLD_UNITS: Record<number, WorldUnit> = {
     1: { label: "Oxygène", units: ["ppq", "ppt", "ppb", "ppm", "%"] },
     3: { label: "Chaleur", units: ["pK", "nK", "µK", "mK", "K"] },
     4: { label: "Pression", units: ["nPa", "µPa", "mPa", "Pa", "kPa"] },

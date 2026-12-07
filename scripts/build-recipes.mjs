@@ -141,6 +141,8 @@ const items = await Promise.all(defs.map(async (d) => {
     notAllowedPlanets: (d.notAllowedPlanetsRequirement ?? []).map((r) => resolve(r, d)).filter(Boolean).map((p) => p.toLowerCase()),
     production: Object.keys(production).length ? production : undefined,
     nextTier: resolve(d.nextTierGroup, d) ?? undefined,
+        // Puce de plan : l'objet dont elle débloque le plan
+    unlocks: resolve(d.unlocksGroup, d) ?? undefined,
     icon,
   };
 }));
