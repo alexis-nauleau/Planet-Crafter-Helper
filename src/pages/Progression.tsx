@@ -2,7 +2,8 @@ import type { CSSProperties } from "react";
 import { itemById, planetById } from "../data";
 import { checkOrder, stepDetails, steps, type ProgressionStep } from "../lib/progression";
 import { displayName } from "../lib/categories";
-import { formatUnlock, unitLabel } from "../lib/units";
+import { unitLabel } from "../lib/units";
+import { unlockLabel } from "../lib/stages";
 import { useLocalStorage } from "../hooks/UseLocalStorage";
 import type { GameItem } from "../types/game";
 import ItemSlot from "../components/ItemSlot";
@@ -16,7 +17,9 @@ if (import.meta.env.DEV) {
 /** "Se débloque à 4,15 TTi (Terraformation)" */
 function unlockText(item: GameItem): string | undefined {
   if (!item.unlock) return undefined;
-  return `${formatUnlock(item.unlock.unit, item.unlock.value)} (${unitLabel(item.unlock.unit)})`;
+    // La phase remplace le nom de la jauge quand elle existe : "4,15 TTi (phase Terraformation complète)"
+  const label = unlockLabel(item)!;
+  return label.includes("(phase") ? label : `${label} (${unitLabel(item.unlock.unit)})`;
 }
 
 function ItemRow({ item }: { item: GameItem }) {

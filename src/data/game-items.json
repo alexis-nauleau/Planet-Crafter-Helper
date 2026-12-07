@@ -842,6 +842,7 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
+    "unlocks": "AutoCrafter1",
     "icon": "/images/game/items/BlueprintAutocrafter.png"
   },
   {
@@ -851,6 +852,7 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
+    "unlocks": "BedDoubleColored",
     "icon": "/images/game/items/BlueprintBedDoubleColored.png"
   },
   {
@@ -860,6 +862,7 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
+    "unlocks": "Container3",
     "icon": "/images/game/items/BlueprintContainer3.png"
   },
   {
@@ -869,6 +872,7 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
+    "unlocks": "CookingStation1",
     "icon": "/images/game/items/BlueprintCookingStation.png"
   },
   {
@@ -878,6 +882,7 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
+    "unlocks": "DeparturePlatform",
     "icon": "/images/game/items/BlueprintDeparturePlatform.png"
   },
   {
@@ -887,6 +892,7 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
+    "unlocks": "Drone2",
     "icon": "/images/game/items/BlueprintDrone2.png"
   },
   {
@@ -896,6 +902,7 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
+    "unlocks": "EquipmentIncrease2",
     "icon": "/images/game/items/BlueprintEquipmentIncrease2.png"
   },
   {
@@ -905,6 +912,7 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
+    "unlocks": "EquipmentIncrease5",
     "icon": "/images/game/items/BlueprintEquipmentIncrease5.png"
   },
   {
@@ -914,6 +922,7 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
+    "unlocks": "Fireplace",
     "icon": "/images/game/items/BlueprintFireplace.png"
   },
   {
@@ -923,6 +932,7 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
+    "unlocks": "Flare",
     "icon": "/images/game/items/BlueprintFlare.png"
   },
   {
@@ -932,6 +942,7 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
+    "unlocks": "FountainBig",
     "icon": "/images/game/items/BlueprintFountainBig.png"
   },
   {
@@ -941,6 +952,7 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
+    "unlocks": "HologramGenerator",
     "icon": "/images/game/items/BlueprintHologramGenerator.png"
   },
   {
@@ -950,6 +962,7 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
+    "unlocks": "LightBoxMedium",
     "icon": "/images/game/items/BlueprintLightBoxMedium.png"
   },
   {
@@ -959,6 +972,7 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
+    "unlocks": "Pod9xA",
     "icon": "/images/game/items/BlueprintPod9xA.png"
   },
   {
@@ -968,6 +982,7 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
+    "unlocks": "Pod9xB",
     "icon": "/images/game/items/BlueprintPod9xB.png"
   },
   {
@@ -977,6 +992,7 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
+    "unlocks": "Pod9xC",
     "icon": "/images/game/items/BlueprintPod9xC.png"
   },
   {
@@ -986,6 +1002,7 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
+    "unlocks": "Shower1",
     "icon": "/images/game/items/BlueprintShower.png"
   },
   {
@@ -995,6 +1012,7 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
+    "unlocks": "SmartFabric",
     "icon": "/images/game/items/BlueprintSmartFabric.png"
   },
   {
@@ -1004,6 +1022,7 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
+    "unlocks": "SofaColored",
     "icon": "/images/game/items/BlueprintSofaColored.png"
   },
   {
@@ -1013,6 +1032,7 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
+    "unlocks": "SolarQuartz",
     "icon": "/images/game/items/BlueprintSolarQuartz.png"
   },
   {
@@ -1031,6 +1051,7 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
+    "unlocks": "ToxicityDiorama1",
     "icon": "/images/game/items/BlueprintToxicityDiorama1.png"
   },
   {
@@ -1040,6 +1061,7 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
+    "unlocks": "ToxicityDiorama2",
     "icon": "/images/game/items/BlueprintToxicityDiorama2.png"
   },
   {
@@ -1049,6 +1071,7 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
+    "unlocks": "TradePlatform1",
     "icon": "/images/game/items/BlueprintTradePlatform.png"
   },
   {
@@ -1058,6 +1081,7 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
+    "unlocks": "TreePlanter",
     "icon": "/images/game/items/BlueprintTreePlanter.png"
   },
   {
@@ -1067,6 +1091,7 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
+    "unlocks": "VehicleJetpack1",
     "icon": "/images/game/items/BlueprintVehicleJetpack1.png"
   },
   {
@@ -1076,6 +1101,7 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
+    "unlocks": "WallWaterLife",
     "icon": "/images/game/items/BlueprintWallWaterLife.png"
   },
   {
@@ -1085,6 +1111,7 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
+    "unlocks": "WardensChip",
     "icon": "/images/game/items/BlueprintWardensChip.png"
   },
   {
