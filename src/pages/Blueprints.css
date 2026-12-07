@@ -92,13 +92,41 @@
   color: var(--color-accent);
 }
 
+.blueprints__hint {
+  margin: -0.25rem 0 0.75rem;
+  color: var(--color-muted);
+  font-size: 0.9rem;
+}
+
+.blueprint--chip {
+  grid-template-columns: auto 1fr auto minmax(12rem, auto);
+}
+
+.blueprint__arrow {
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+.blueprint__target {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.blueprint__unknown {
+  color: var(--color-muted);
+  font-style: italic;
+}
+
 /* Mobile : le seuil passe sous le nom */
 @media (max-width: 600px) {
   .blueprint {
     grid-template-columns: auto 1fr;
   }
   .blueprint__planets,
-  .blueprint__threshold {
+  .blueprint__threshold,
+  .blueprint__arrow,
+  .blueprint__target {
     grid-column: 2;
     text-align: left;
   }
