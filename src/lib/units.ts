@@ -5,8 +5,23 @@ interface WorldUnit {
     label: string;
     units: string[]; // du plus petit au plus grand
 }
+/** Production d'une machine (champ "production" des objets) → numéro de jauge */
+const PRODUCTION_UNIT: Record<string, number> = {
+    oxygen: 1, heat: 3, pressure: 4, plants: 7, insects: 8, animals: 9, purification: 11,
+};
 
- export const WORLD_UNITS: Record<number, WorldUnit> = {
+/** "+1,50 nPa/s", ou pour l'énergie "−5 kW" (valeur négative = consommation) */
+export function formatProduction(key: string, value: number): string {
+    if (key === "energy") return `${value > 0 ? "+" : "−"}${Math.abs(value).toLocaleString("fr-FR")} kW`;
+    const unit = PRODUCTION_UNIT[key];
+    return unit ? `+${formatUnlock(unit, value)}/s` : `+${value.toLocaleString("fr-FR")}/s`;
+}
+
+export const PRODUCTION_LABELS: Record<string, string> = {
+    oxygen: "Oxygène", heat: "Chaleur", pressure: "Pression", energy: "Énergie",
+    plants: "Plantes", insects: "Insectes", animals: "Animaux", purification: "Purification",
+};
+export const WORLD_UNITS: Record<number, WorldUnit> = {
     1: { label: "Oxygène", units: ["ppq", "ppt", "ppb", "ppm", "%"] },
     3: { label: "Chaleur", units: ["pK", "nK", "µK", "mK", "K"] },
     4: { label: "Pression", units: ["nPa", "µPa", "mPa", "Pa", "kPa"] },
@@ -42,8 +57,8 @@ export function formatUnlock(unit: number, value: number): string {
     // Au-delà du plus grand préfixe : notation scientifique dans l'unité de base (1,5 × 10³¹ Ti)
     if (scaled >= 1000) return `${scientific(value)} ${def.units[0]}`.trim();
 
-      // Comme en jeu : toujours deux décimales ("10,00 nK")
-  const number = scaled.toLocaleString("fr-FR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    // Comme en jeu : toujours deux décimales ("10,00 nK")
+    const number = scaled.toLocaleString("fr-FR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
     return `${number} ${def.units[i]}`.trim();
 }
 
