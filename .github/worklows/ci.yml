@@ -1,0 +1,23 @@
+# Vérifie le projet à chaque push et à chaque pull request :
+# types TypeScript, puis tests. Le résultat s'affiche sur GitHub (coche verte ou croix rouge).
+name: CI
+
+on:
+  push:
+    branches: [main, dev]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test

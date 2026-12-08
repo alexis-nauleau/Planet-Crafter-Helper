@@ -1,0 +1,220 @@
+{
+  "aqualis": [
+    {
+      "id": "Flooded",
+      "value": 0
+    },
+    {
+      "id": "SeismicActivity",
+      "value": 10000000
+    },
+    {
+      "id": "Corals",
+      "value": 200000000
+    },
+    {
+      "id": "SeismicShocks",
+      "value": 1000000000
+    },
+    {
+      "id": "WaterPlants",
+      "value": 9000000000
+    },
+    {
+      "id": "Breathable",
+      "value": 100000000000
+    },
+    {
+      "id": "Life",
+      "value": 1100000000000
+    },
+    {
+      "id": "Complete",
+      "value": 7000000000000
+    }
+  ],
+  "humble": [
+    {
+      "id": "Barren",
+      "value": 0
+    },
+    {
+      "id": "Bluesky",
+      "value": 175000
+    },
+    {
+      "id": "Clouds",
+      "value": 350000
+    },
+    {
+      "id": "Rain",
+      "value": 875000
+    },
+    {
+      "id": "Water",
+      "value": 3000000
+    },
+    {
+      "id": "Lakes",
+      "value": 50000000
+    },
+    {
+      "id": "Moss",
+      "value": 200000000
+    },
+    {
+      "id": "Herbs",
+      "value": 700000000
+    },
+    {
+      "id": "Trees",
+      "value": 2000000000
+    },
+    {
+      "id": "Insects",
+      "value": 8000000000
+    },
+    {
+      "id": "Breathable",
+      "value": 32000000000
+    },
+    {
+      "id": "Fish",
+      "value": 120000000000
+    },
+    {
+      "id": "Amphibians",
+      "value": 425000000000
+    },
+    {
+      "id": "Mammals",
+      "value": 1250000000000
+    },
+    {
+      "id": "Complete",
+      "value": 4000000000000
+    }
+  ],
+  "selenea": [
+    {
+      "id": "Barren",
+      "value": 0
+    },
+    {
+      "id": "WaterCycle",
+      "value": 150000000
+    },
+    {
+      "id": "Plants",
+      "value": 1500000000
+    },
+    {
+      "id": "ClearSky",
+      "value": 20000000000
+    },
+    {
+      "id": "Breathable",
+      "value": 250000000000
+    },
+    {
+      "id": "Life",
+      "value": 1000000000000
+    },
+    {
+      "id": "Complete",
+      "value": 5000000000000
+    }
+  ],
+  "skeo": [
+    {
+      "id": "Dead",
+      "value": 0
+    },
+    {
+      "id": "IceMelting",
+      "value": 350000000
+    },
+    {
+      "id": "Monsoon",
+      "value": 2000000000
+    },
+    {
+      "id": "Savannah",
+      "value": 35000000000
+    },
+    {
+      "id": "Breathable",
+      "value": 750000000000
+    },
+    {
+      "id": "Herds",
+      "value": 2500000000000
+    },
+    {
+      "id": "Complete",
+      "value": 8000000000000
+    }
+  ],
+  "toxicity": [
+    {
+      "id": "ToxicWasteland",
+      "value": 0
+    },
+    {
+      "id": "ToxicDust",
+      "value": 200000
+    },
+    {
+      "id": "AcidRains",
+      "value": 500000
+    },
+    {
+      "id": "ToxicEruptions",
+      "value": 2000000
+    },
+    {
+      "id": "ClearSky",
+      "value": 5000000
+    },
+    {
+      "id": "VegetationRenewal",
+      "value": 10000000
+    },
+    {
+      "id": "CleanAtmosphere",
+      "value": 50000000
+    },
+    {
+      "id": "CleanWaterCycle",
+      "value": 150000000
+    },
+    {
+      "id": "Plants",
+      "value": 1000000000
+    },
+    {
+      "id": "CleanOceans",
+      "value": 7000000000
+    },
+    {
+      "id": "Insects",
+      "value": 45000000000
+    },
+    {
+      "id": "Breathable",
+      "value": 350000000000
+    },
+    {
+      "id": "Life",
+      "value": 1500000000000
+    },
+    {
+      "id": "Complete",
+      "value": 6500000000000
+    }
+  ],
+  "orbital": [],
+  "prime": [],
+  "test": [],
+  "aetherion": []
+}

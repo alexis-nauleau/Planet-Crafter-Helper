@@ -1,0 +1,131 @@
+.item-detail {
+  --planet-color: var(--color-accent);
+}
+
+.item-detail__back {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: var(--color-muted);
+  text-decoration: none;
+}
+.item-detail__back:hover {
+  color: var(--color-accent);
+}
+
+.item-detail__header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+}
+
+.item-detail__info {
+  flex: 1;
+  min-width: 260px;
+}
+
+.item-detail__category {
+  margin: 0;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-muted);
+}
+
+.item-detail__header h1 {
+  margin: 0.2rem 0 0.5rem;
+}
+
+.item-detail__badges {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.item-detail__badges span {
+  font-size: 0.75rem;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--planet-color) 30%, transparent);
+}
+
+.item-detail__description {
+  max-width: 60ch;
+  line-height: 1.5;
+}
+
+.item-detail__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.item-detail__panel {
+  padding: 1rem 1.1rem;
+  background: var(--color-panel);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+}
+
+.item-detail__panel h2 {
+  margin: 0 0 0.75rem;
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-muted);
+}
+
+.item-detail__panel h2 span {
+  font-weight: 400;
+}
+
+.item-detail__panel small {
+  color: var(--color-muted);
+}
+
+.item-detail__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.item-detail__list--grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 0.25rem;
+}
+
+.item-detail__production {
+  margin: 0;
+}
+
+.item-detail__production div {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.3rem 0;
+}
+
+.item-detail__production div + div {
+  border-top: 1px solid var(--color-border);
+}
+
+.item-detail__production dt {
+  color: var(--color-muted);
+}
+
+.item-detail__production dd {
+  margin: 0;
+  font-weight: 600;
+  color: var(--color-terraformed);
+  font-variant-numeric: tabular-nums;
+}
+
+.item-detail__production .is-negative dd {
+  color: var(--color-accent);
+}
+
+.item-detail__empty {
+  color: var(--color-muted);
+}

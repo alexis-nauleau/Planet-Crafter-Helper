@@ -1,0 +1,25 @@
+.item-link {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.35rem 0.5rem;
+  border-radius: 6px;
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.item-link:hover,
+.item-link:focus-visible {
+  background: color-mix(in srgb, var(--color-accent) 12%, transparent);
+}
+
+.item-link span {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+}
+
+.item-link small {
+  color: var(--color-muted);
+  font-size: 0.8rem;
+}

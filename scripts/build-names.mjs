@@ -35,6 +35,7 @@ if (column === -1) throw new Error(`Langue "${LANGUAGE}" introuvable. Disponible
 
 const names = {};
 const descriptions = {};
+const stages = {};
 for (const line of lines) {
   const cols = line.split("*");
   const key = cols[0];
@@ -42,10 +43,13 @@ for (const line of lines) {
   if (!text) continue;
   if (key.startsWith("GROUP_NAME_")) names[key.slice("GROUP_NAME_".length)] = text;
   else if (key.startsWith("GROUP_DESC_")) descriptions[key.slice("GROUP_DESC_".length)] = text;
+    else if (key.startsWith("TERRASTAGE_")) stages[key.slice("TERRASTAGE_".length)] = text;
 }
 
 await writeFile(`src/data/names-${SUFFIX}.generated.json`, JSON.stringify(names, null, 2) + "\n");
 await writeFile(`src/data/descriptions-${SUFFIX}.generated.json`, JSON.stringify(descriptions, null, 2) + "\n");
+await writeFile(`src/data/stages-${SUFFIX}.generated.json`, JSON.stringify(stages, null, 2) + "\n");
+console.log(`${Object.keys(stages).length} phases de terraformation → src/data/stages-${SUFFIX}.generated.json`);
 console.log(`${Object.keys(names).length} noms → src/data/names-${SUFFIX}.generated.json`);
 console.log(`${Object.keys(descriptions).length} descriptions → src/data/descriptions-${SUFFIX}.generated.json`);
 

@@ -1,4 +1,5 @@
 import type { CSSProperties } from "react";
+import { Link } from "react-router-dom";
 import type { GameItem } from "../types/game";
 import { itemById, planetById, recipeByOutput } from "../data";
 import { originPlanets } from "../lib/origin";
@@ -14,7 +15,7 @@ export default function ItemCard({ item }: { item: GameItem }) {
   const description = descriptionOf(item);
 
   return (
-    <article className="item-card">
+    <Link to={`/objet/${encodeURIComponent(item.id)}`} className="item-card">
       <ItemSlot
         icon={item.icon}
         label={displayName(item)}
@@ -50,6 +51,6 @@ export default function ItemCard({ item }: { item: GameItem }) {
           })}
         </div>
       )}
-    </article>
+    </Link>
   );
 }

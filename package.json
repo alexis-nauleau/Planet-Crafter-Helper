@@ -7,7 +7,12 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "data": "node scripts/build-recipes.mjs && node scripts/build-names.mjs",
+    "typecheck": "tsc -b",
+    "news": "node scripts/fetch-news.mjs",
+    "test": "vitest run",
+    "achievements": "node --env-file-if-exists=.env scripts/fetch-achievements.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",
@@ -26,6 +31,7 @@
     "globals": "^17.14.0",
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.73.0",
-    "vite": "^8.4.0"
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   }
 }
