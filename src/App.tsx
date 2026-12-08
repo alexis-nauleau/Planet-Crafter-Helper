@@ -6,6 +6,7 @@ import Encyclopedie from "./pages/Encyclopedie";
 import Progression from "./pages/Progression";
 import Blueprints from "./pages/Blueprints";
 import ItemDetail from "./pages/ItemDetail";
+import Achievements from "./pages/Achievements";
 
 export default function App() {
   return (
@@ -19,6 +20,7 @@ export default function App() {
           <Route path="/progression" element={<Progression />} />
           <Route path="/plans" element={<Blueprints />} />
           <Route path="/objet/:id" element={<ItemDetail />} />
+          <Route path="/succes" element={<Achievements />} />
         </Routes>
       </main>
     </>
