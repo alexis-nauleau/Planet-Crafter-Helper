@@ -1,6 +1,6 @@
 # Planet Crafter Guide
 
-![CI](https://github.com/alexis-nauleau/planet-crafter-guide/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/alexis-nauleau/Planet-Crafter-Helper/actions/workflows/ci.yml/badge.svg)
 
 Encyclopédie et planificateur de progression pour le jeu **The Planet Crafter** (Miju Games).
 
