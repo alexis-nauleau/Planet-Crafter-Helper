@@ -25,8 +25,3 @@ export type RarityId = (typeof RARITIES)[number]["id"];
 export function rarityOf(percent: number): RarityId {
   return RARITIES.find((r) => percent >= r.min)!.id;
 }
-const DESCRIPTIONS_FR: Record<string, string> = descriptionsFr;
-
-export function descriptionFr(id: string): string | undefined {
-  return DESCRIPTIONS_FR[id];
-}
