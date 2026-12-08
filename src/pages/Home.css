@@ -1,0 +1,161 @@
+.home {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+/* Accroche */
+.home__hero {
+  padding: 2.5rem 0 1rem;
+}
+
+.home__hero h1 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+}
+
+.home__hero p {
+  max-width: 55ch;
+  font-size: 1.15rem;
+  line-height: 1.5;
+}
+
+.home__hero strong {
+  color: var(--color-accent);
+}
+
+.home__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.home__button {
+  display: inline-block;
+  padding: 0.65rem 1.2rem;
+  border: 1px solid var(--color-accent);
+  border-radius: 6px;
+  color: var(--color-accent);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.home__button:hover {
+  background: color-mix(in srgb, var(--color-accent) 15%, transparent);
+}
+
+/* Texte sombre sur orange : le blanc ne serait pas assez contrasté */
+.home__button--primary {
+  background: var(--color-accent);
+  color: var(--color-bg);
+}
+
+.home__button--primary:hover {
+  background: var(--color-accent-dark);
+  border-color: var(--color-accent-dark);
+}
+
+/* Cartes des sections */
+.home__sections {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.home__card {
+  padding: 1.25rem;
+  background: var(--color-panel);
+  border: 1px solid var(--color-border);
+  border-top: 3px solid var(--color-accent);
+  border-radius: 8px;
+  color: var(--color-text);
+  text-decoration: none;
+  transition: transform 0.15s, border-color 0.15s;
+}
+
+.home__card:hover,
+.home__card:focus-visible {
+  transform: translateY(-2px);
+  border-color: var(--color-accent);
+}
+
+.home__card h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.home__stat {
+  margin: 0.35rem 0 0.75rem;
+  color: var(--color-gold);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.home__card p:last-child {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+/* Bas de page : news + le jeu */
+.home__bottom {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.home__news,
+.home__about {
+  padding: 1.25rem;
+  background: var(--color-panel);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+}
+
+.home__news h2,
+.home__about h2 {
+  margin: 0 0 1rem;
+  font-size: 1rem;
+}
+
+.home__news ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.home__news li {
+  display: flex;
+  flex-direction: column;
+  padding: 0.6rem 0;
+}
+
+.home__news li + li {
+  border-top: 1px solid var(--color-border);
+}
+
+.home__news a {
+  color: var(--color-text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.home__news a:hover {
+  color: var(--color-accent);
+}
+
+.home__news time {
+  font-size: 0.85rem;
+  color: var(--color-muted);
+}
+
+.home__muted {
+  color: var(--color-muted);
+}
+
+.home__disclaimer {
+  margin-top: 1rem;
+  font-size: 0.8rem;
+}

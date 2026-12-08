@@ -9,7 +9,8 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "data": "node scripts/build-recipes.mjs && node scripts/build-names.mjs",
-    "typecheck": "tsc -b"
+    "typecheck": "tsc -b",
+    "news": "node scripts/fetch-news.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",
