@@ -26,3 +26,5 @@ dist-ssr
 # Fichiers extraits du jeu (proriété de Miju Games)
 extraction/
 public/images/game/
+.env
+

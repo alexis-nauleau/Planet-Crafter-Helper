@@ -11,7 +11,8 @@
     "data": "node scripts/build-recipes.mjs && node scripts/build-names.mjs",
     "typecheck": "tsc -b",
     "news": "node scripts/fetch-news.mjs",
-        "test": "vitest run"
+    "test": "vitest run",
+    "achievements": "node --env-file-if-exists=.env scripts/fetch-achievements.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",
