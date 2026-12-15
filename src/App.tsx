@@ -7,6 +7,7 @@ import Progression from "./pages/Progression";
 import Blueprints from "./pages/Blueprints";
 import ItemDetail from "./pages/ItemDetail";
 import Achievements from "./pages/Achievements";
+import Login from "./pages/Login";
 
 export default function App() {
   return (
@@ -21,6 +22,7 @@ export default function App() {
           <Route path="/plans" element={<Blueprints />} />
           <Route path="/objet/:id" element={<ItemDetail />} />
           <Route path="/succes" element={<Achievements />} />
+          <Route path="/connexion" element={<Login />} />
         </Routes>
       </main>
     </>

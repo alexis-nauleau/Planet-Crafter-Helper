@@ -1,4 +1,3 @@
-# Logs
 logs
 *.log
 npm-debug.log*
@@ -12,7 +11,6 @@ dist
 dist-ssr
 *.local
 
-# Editor directories and files
 .vscode/*
 !.vscode/extensions.json
 .idea
@@ -23,8 +21,6 @@ dist-ssr
 *.sln
 *.sw?
 
-# Fichiers extraits du jeu (proriété de Miju Games)
-extraction/
-public/images/game/
-.env
 
+extraction/
+.env
