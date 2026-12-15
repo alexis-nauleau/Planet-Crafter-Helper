@@ -156,3 +156,19 @@
     text-align: left;
   }
 }
+.achievements__sync {
+  margin: 0 0 1rem;
+  padding: 0.6rem 0.9rem;
+  font-size: 0.9rem;
+  border-left: 3px solid var(--color-terraformed);
+  background: rgb(119 186 170 / 0.08);
+}
+
+.achievements__sync.is-error {
+  border-left-color: var(--color-gold);
+  background: rgb(215 155 67 / 0.1);
+}
+
+.achievement__check input:disabled {
+  cursor: default;
+}
