@@ -1,5 +1,6 @@
 import { useLayoutEffect, useRef, useState } from "react";
 import { NavLink, useLocation } from "react-router-dom";
+import { useSteamUser } from "../hooks/useSteamUser";
 import "./Header.css";
 
 const LINKS = [
@@ -23,6 +24,9 @@ interface Flight {
 
 export default function Header() {
   const { pathname } = useLocation();
+  const session = useSteamUser();
+  const connected = session.status === "connected";
+  const links = connected ? LINKS.filter((l) => l.to !== "/connexion") : LINKS;
   const listRef = useRef<HTMLUListElement>(null);
   const [flight, setFlight] = useState<Flight>({ x: 0, y: 0, from: 0, dir: 1, visible: false, id: 0 });
 
@@ -46,7 +50,7 @@ export default function Header() {
     const observer = new ResizeObserver(() => place(false));
     observer.observe(list);
     return () => observer.disconnect();
-  }, [pathname]);
+  }, [pathname, connected]);
 
   const trailLeft = Math.min(flight.from, flight.x);
   const trailWidth = Math.abs(flight.x - flight.from);
@@ -57,43 +61,55 @@ export default function Header() {
         Planet Crafter <span>Guide</span>
       </NavLink>
 
-      <nav className="nav" aria-label="Navigation principale">
-        <ul ref={listRef} className="nav__list">
-          {LINKS.map(({ to, label }) => (
-            <li key={to}>
-              <NavLink to={to} end={to === "/"} className="nav__link">
-                {label}
-              </NavLink>
-            </li>
-          ))}
-        </ul>
-
-        {flight.visible && trailWidth > 0 && (
-          <span
-            key={flight.id}
-            className="nav__trail"
-            data-dir={flight.dir}
-            style={{ left: trailLeft, width: trailWidth, top: flight.y }}
-            aria-hidden="true"
-          />
+      <div className="header__side">
+        {connected && (
+          <div className="header__user">
+            <img src={session.user.avatar} alt="" width={32} height={32} />
+            <span className="header__user-name">{session.user.name}</span>
+            <a href="/api/auth/logout" className="header__logout">
+              Déconnexion
+            </a>
+          </div>
         )}
 
-        <span
-          className={`nav__rocket${flight.visible ? " is-visible" : ""}`}
-          data-dir={flight.dir}
-          style={{ transform: `translate(${flight.x}px, ${flight.y}px)` }}
-          aria-hidden="true"
-        >
-          <svg viewBox="0 0 32 16" width="32" height="16">
-            <g className="nav__rocket-body">
-              <path className="nav__flame" d="M6 5.5 L0 8 L6 10.5 Z" />
-              <path d="M7 4 L3 1.5 L5 5 Z M7 12 L3 14.5 L5 11 Z" className="nav__fins" />
-              <path d="M6 5 H22 Q30 6 31 8 Q30 10 22 11 H6 Z" className="nav__hull" />
-              <circle cx="21" cy="8" r="1.8" className="nav__window" />
-            </g>
-          </svg>
-        </span>
-      </nav>
+        <nav className="nav" aria-label="Navigation principale">
+          <ul ref={listRef} className="nav__list">
+            {links.map(({ to, label }) => (
+              <li key={to}>
+                <NavLink to={to} end={to === "/"} className="nav__link">
+                  {label}
+                </NavLink>
+              </li>
+            ))}
+          </ul>
+
+          {flight.visible && trailWidth > 0 && (
+            <span
+              key={flight.id}
+              className="nav__trail"
+              data-dir={flight.dir}
+              style={{ left: trailLeft, width: trailWidth, top: flight.y }}
+              aria-hidden="true"
+            />
+          )}
+
+          <span
+            className={`nav__rocket${flight.visible ? " is-visible" : ""}`}
+            data-dir={flight.dir}
+            style={{ transform: `translate(${flight.x}px, ${flight.y}px)` }}
+            aria-hidden="true"
+          >
+            <svg viewBox="0 0 32 16" width="32" height="16">
+              <g className="nav__rocket-body">
+                <path className="nav__flame" d="M6 5.5 L0 8 L6 10.5 Z" />
+                <path d="M7 4 L3 1.5 L5 5 Z M7 12 L3 14.5 L5 11 Z" className="nav__fins" />
+                <path d="M6 5 H22 Q30 6 31 8 Q30 10 22 11 H6 Z" className="nav__hull" />
+                <circle cx="21" cy="8" r="1.8" className="nav__window" />
+              </g>
+            </svg>
+          </span>
+        </nav>
+      </div>
     </header>
   );
 }

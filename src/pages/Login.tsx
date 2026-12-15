@@ -1,11 +1,10 @@
 import { useEffect, useRef, useState } from "react";
+import { useSearchParams } from "react-router-dom";
+import { useSteamUser } from "../hooks/useSteamUser";
 import "./Login.css";
 
-/**  connexion Steam  */
+/** Fonction serveur qui lance la connexion Steam */
 const LOGIN_URL = "/api/auth/steam";
-
-/** Passe à true quand la fonction serveur sera en ligne */
-const STEAM_LOGIN_READY = false;
 const LAUNCH_DURATION = 2600;
 
 const BOOT_LINES = [
@@ -14,10 +13,12 @@ const BOOT_LINES = [
   "Partagé : identifiant Steam public, succès",
 ];
 
-type Phase = "idle" | "launching" | "unavailable";
+type Phase = "idle" | "launching";
 
 export default function Login() {
   const [phase, setPhase] = useState<Phase>("idle");
+  const [params] = useSearchParams();
+  const session = useSteamUser();
   const timer = useRef<number>(undefined);
 
   useEffect(() => () => window.clearTimeout(timer.current), []);
@@ -26,10 +27,7 @@ export default function Login() {
     if (phase === "launching") return;
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     setPhase("launching");
-    timer.current = window.setTimeout(
-      () => (STEAM_LOGIN_READY ? window.location.assign(LOGIN_URL) : setPhase("unavailable")),
-      reduced ? 0 : LAUNCH_DURATION,
-    );
+    timer.current = window.setTimeout(() => window.location.assign(LOGIN_URL), reduced ? 0 : LAUNCH_DURATION);
   }
 
   return (
@@ -74,14 +72,26 @@ export default function Login() {
           ))}
         </ul>
 
-        <button type="button" className="login__steam" onClick={launch} disabled={phase === "launching"}>
-          <img src="/images/logo_steam.svg" alt="" width={66} height={22} />
-          {phase === "launching" ? "Décollage…" : "Se connecter avec Steam"}
-        </button>
+        {session.status === "connected" ? (
+          <div className="login__connected">
+            <img src={session.user.avatar} alt="" width={48} height={48} />
+            <p>
+              Connecté en tant que <strong>{session.user.name}</strong>
+            </p>
+            <a href="/api/auth/logout" className="login__logout">
+              Se déconnecter
+            </a>
+          </div>
+        ) : (
+          <button type="button" className="login__steam" onClick={launch} disabled={phase === "launching"}>
+            <img src="/images/logo_steam.svg" alt="" width={66} height={22} />
+            {phase === "launching" ? "Décollage…" : "Se connecter avec Steam"}
+          </button>
+        )}
 
-        <p className="login__note" role="status">
-          {phase === "unavailable"
-            ? "Décollage réussi, mais la connexion Steam n'est pas encore branchée sur ce site."
+        <p className={`login__note${params.has("erreur") ? " is-error" : ""}`} role="status">
+          {params.has("erreur")
+            ? "La connexion Steam a échoué ou a été annulée. Vous pouvez réessayer."
             : "Vos succès s'afficheront si vos détails de jeu sont publics dans vos paramètres de confidentialité Steam."}
         </p>
       </div>
