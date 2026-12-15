@@ -3,6 +3,7 @@ import { planets } from "../data";
 import { accessLabel, exclusiveItemsByCategory } from "../lib/planets";
 import { displayName } from "../lib/categories";
 import ItemSlot from "../components/ItemSlot";
+import SteamLink from "../components/Steamlink";
 import "./Planets.css";
 
 export default function Planets() {
@@ -35,6 +36,12 @@ export default function Planets() {
 
               <p className="planet-card__access">{accessLabel(planet)}</p>
               {planet.notes && <p className="planet-card__notes">{planet.notes}</p>}
+
+              {planet.steamAppId && (
+                <div className="planet-card__steam">
+                  <SteamLink appId={planet.steamAppId} label={`DLC ${planet.name} sur Steam`} />
+                </div>
+              )}
 
               {total === 0 ? (
                 <p className="planet-card__empty">Aucun objet exclusif.</p>

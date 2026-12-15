@@ -5,7 +5,9 @@
     "type": "planet",
     "dlc": false,
     "color": "#f9750c",
-    "access": { "kind": "start" },
+    "access": {
+      "kind": "start"
+    },
     "exclusiveResources": [],
     "notes": "Planète du jeu de base."
   },
@@ -15,17 +17,29 @@
     "type": "planet",
     "dlc": true,
     "color": "#7fb8e6",
-    "access": { "kind": "start-or-rocket", "from": ["prime"] },
+    "access": {
+      "kind": "start-or-rocket",
+      "from": [
+        "prime"
+      ]
+    },
     "exclusiveResources": [],
-    "notes": "DLC payant. Environ moitié moins grande que Prime."
+    "notes": "DLC payant. Environ moitié moins grande que Prime.",
+    "steamAppId": 3142540
   },
   {
     "id": "toxicity",
     "name": "Toxicity",
+    "steamAppId": 4078590,
     "type": "planet",
     "dlc": true,
     "color": "#7ccf4f",
-    "access": { "kind": "start-or-rocket", "from": ["prime"] },
+    "access": {
+      "kind": "start-or-rocket",
+      "from": [
+        "prime"
+      ]
+    },
     "exclusiveResources": [],
     "notes": "DLC payant."
   },
@@ -35,7 +49,12 @@
     "type": "moon",
     "dlc": false,
     "color": "#b8b8c8",
-    "access": { "kind": "start-or-rocket", "from": ["prime"] },
+    "access": {
+      "kind": "start-or-rocket",
+      "from": [
+        "prime"
+      ]
+    },
     "exclusiveResources": [],
     "notes": "Lune gratuite, peut servir de point de départ. Ressource exclusive : sélénium."
   },
@@ -45,7 +64,15 @@
     "type": "moon",
     "dlc": false,
     "color": "#f08ac0",
-    "access": { "kind": "rocket", "from": ["prime", "humble", "toxicity", "selenea"] },
+    "access": {
+      "kind": "rocket",
+      "from": [
+        "prime",
+        "humble",
+        "toxicity",
+        "selenea"
+      ]
+    },
     "noFreshStart": true,
     "exclusiveResources": [],
     "notes": "Lune gratuite, accessible après la fin de partie sur une autre planète. Ressource exclusive : phosphore."
@@ -56,9 +83,37 @@
     "type": "moon",
     "dlc": false,
     "color": "#d79b43",
-    "access": { "kind": "rocket", "from": ["prime", "toxicity", "humble", "selenea"] },
+    "access": {
+      "kind": "rocket",
+      "from": [
+        "prime",
+        "toxicity",
+        "humble",
+        "selenea"
+      ]
+    },
     "noFreshStart": true,
     "exclusiveResources": [],
     "notes": "Lune gratuite. Nécessite une planète entièrement terraformée."
+  },
+  {
+    "id": "magnetaris",
+    "steamAppId": 5478920,
+    "name": "Magnetaris",
+    "type": "planet",
+    "dlc": true,
+    "color": "#a96bc6",
+    "access": {
+      "kind": "start-or-rocket",
+      "from": [
+        "prime",
+        "humble",
+        "toxicity",
+        "selenea",
+        "aqualis",
+        "skeo"
+      ]
+    },
+    "notes": "DLC payant. Planète battue par des tempêtes magnétiques, qui cessent à 1,50 GTi de terraformation. Une jauge propre, la stabilisation magnétique (en teslas), débloque ses objets."
   }
 ]

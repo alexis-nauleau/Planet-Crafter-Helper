@@ -1,81 +1,48 @@
-// Transforme l'export AssetStudio (MonoBehaviour en JSON + Sprite en PNG) en données pour le site.
-//
-// Usage (depuis la racine du projet) :
-//   node scripts/build-recipes.mjs   (lit extraction/extraction-data par défaut)
-//
-// Produit :
-//   src/data/game-items.json  tous les objets et bâtiments du jeu (id, type, déblocage, production)
-//   src/data/recipes.json     les recettes : { output, ingredients: [{ item, qty }] }
-//   public/images/game/items/ l'icône exacte de chaque objet (si les Sprite ont été exportés)
-
 import { readdir, readFile, writeFile, copyFile, mkdir } from "node:fs/promises";
-import { join, relative, dirname } from "node:path";
+import { join, relative } from "node:path";
 
 const inputDir = process.argv[2] ?? "extraction/extraction-data";
-const FILE_PATTERN = /^(.+?)\s*(?:@|__)(-?\d+)\.(json|png)$/i; // "Drill1 @117562.json" → nom + PathID + extension
-const TEXTURES_DIR = "extraction/Assets/Texture2D"; // export AssetRipper : icônes nommées comme l'objet
+const FILE_PATTERN = /^(.+?)\s*(?:@|__)(-?\d+)\.(json|png)$/i;
+const TEXTURES_DIR = "extraction/Assets/Texture2D";
 const ICONS_DIR = "public/images/game/items";
+const INTERNAL_PATTERNS = [/Hatched$/, /Growable$/, /Explodable$/, /^Procedural/, /^Skin-/, /^Wreck/i, /^EscapePod/, /^Debris/];
+const PRODUCTION_KEYS = ["Oxygen", "Pressure", "Heat", "Energy", "Plants", "Insects", "Animals", "Purification", "MagneticStabilization"];
 
-// 1. Lire tous les fichiers exportés
-async function* walk(dir) {
-  for (const entry of await readdir(dir, { withFileTypes: true })) {
-    const p = join(dir, entry.name);
-    if (entry.isDirectory()) yield* walk(p);
-    else yield { path: p, name: entry.name };
-  }
-}
-
-// Un PathID n'est unique qu'à l'intérieur d'un même fichier interne du jeu.
-// L'export étant groupé par "source file name", chaque sous-dossier = un fichier interne.
-// La clé d'un objet est donc "sous-dossier|PathID".
 const byKey = new Map();
-const spriteByKey = new Map(); // "sous-dossier|PathID" → chemin du PNG exporté
+const spriteByKey = new Map();
+const spritesByPathId = new Map();
 let fileCount = 0;
-for await (const file of walk(inputDir)) {
-  const match = file.name.match(FILE_PATTERN);
+
+for (const entry of await readdir(inputDir, { recursive: true, withFileTypes: true })) {
+  const match = entry.isFile() && entry.name.match(FILE_PATTERN);
   if (!match) continue;
-  const source = relative(inputDir, dirname(file.path));
+  const path = join(entry.parentPath, entry.name);
+  const key = `${relative(inputDir, entry.parentPath)}|${match[2]}`;
   if (match[3].toLowerCase() === "png") {
-    spriteByKey.set(`${source}|${match[2]}`, file.path);
+    spriteByKey.set(key, path);
+    spritesByPathId.set(match[2], [...(spritesByPathId.get(match[2]) ?? []), path]);
     continue;
   }
   try {
-    const data = JSON.parse(await readFile(file.path, "utf8"));
-    data.__source = source;
-    byKey.set(`${source}|${match[2]}`, data);
+    byKey.set(key, { ...JSON.parse(await readFile(path, "utf8")), __source: relative(inputDir, entry.parentPath) });
     fileCount++;
   } catch {
-    console.warn(`JSON illisible, ignoré : ${file.name}`);
+    console.warn(`JSON illisible, ignoré : ${entry.name}`);
   }
 }
 console.log(`${fileCount} fichiers JSON lus, ${spriteByKey.size} sprites`);
 
-// 2. Garder uniquement les définitions d'objets du jeu (elles ont un "id" et une recette)
-const isGameObjectDef = (d) => typeof d.id === "string" && Array.isArray(d.recipeIngredients);
-const defs = [...byKey.values()].filter(isGameObjectDef);
-
-// Traduit une référence { m_FileID, m_PathID } en nom lisible.
-// m_FileID = 0 : l'objet visé est dans le même fichier interne que l'objet qui le référence.
 const unresolved = new Set();
 function resolve(ref, from) {
   if (!ref || ref.m_PathID === 0) return null;
-  const target = ref.m_FileID === 0 ? byKey.get(`${from.__source}|${ref.m_PathID}`) : undefined;
-  if (!target) {
-    unresolved.add(`${ref.m_FileID}:${ref.m_PathID}`);
-    return `?${ref.m_PathID}`;
-  }
-  return target.id ?? target.m_Name;
+  const target = ref.m_FileID === 0 && byKey.get(`${from.__source}|${ref.m_PathID}`);
+  if (target) return target.id ?? target.m_Name;
+  unresolved.add(`${ref.m_FileID}:${ref.m_PathID}`);
+  return `?${ref.m_PathID}`;
 }
+const resolveAll = (refs, from) => (refs ?? []).map((r) => resolve(r, from)).filter(Boolean);
+const resolvePlanets = (refs, from) => resolveAll(refs, from).map((p) => p.toLowerCase());
 
-// Objets qui existent dans les fichiers mais que le joueur ne fabrique pas directement
-// (états internes, éléments de décor, cosmétiques). À compléter si tu repères d'autres motifs.
-const INTERNAL_PATTERNS = [
-  /Hatched$/, /Growable$/, /Explodable$/, /^Procedural/, /^Skin-/,
-  /^Wreck/i, /^EscapePod/, /^Debris/,
-];
-const isInternal = (d) => d.hideInCrafter || INTERNAL_PATTERNS.some((re) => re.test(d.id));
-
-// Icônes : 1) le sprite exact référencé par l'objet  2) sinon une texture qui porte le nom de l'id
 const textureByName = new Map();
 try {
   for (const name of await readdir(TEXTURES_DIR))
@@ -83,104 +50,108 @@ try {
 } catch {
   console.warn(`Dossier ${TEXTURES_DIR} introuvable : pas de repli sur les textures`);
 }
-// Index secondaire : PathID → sprites, toutes sources confondues.
-// Utilisé quand l'icône est rangée dans un autre fichier interne que l'objet (m_FileID ≠ 0).
-const spritesByPathId = new Map();
-for (const [key, path] of spriteByKey) {
-  const pathId = key.split("|")[1];
-  spritesByPathId.set(pathId, [...(spritesByPathId.get(pathId) ?? []), path]);
-}
 
 function findIcon(d) {
-  const ref = d.icon;
-  if (ref && ref.m_PathID !== 0) {
-    // 1. Même fichier interne que l'objet : correspondance exacte
-    const exact = spriteByKey.get(`${d.__source}|${ref.m_PathID}`);
-    if (exact && ref.m_FileID === 0) return exact;
-    // 2. Autre fichier interne : accepté seulement si un seul sprite porte ce PathID
-    const candidates = spritesByPathId.get(String(ref.m_PathID)) ?? [];
+  const { m_FileID, m_PathID } = d.icon ?? {};
+  if (m_PathID) {
+    const exact = spriteByKey.get(`${d.__source}|${m_PathID}`);
+    if (exact && m_FileID === 0) return exact;
+    const candidates = spritesByPathId.get(String(m_PathID)) ?? [];
     if (candidates.length === 1) return candidates[0];
   }
-  // 3. Repli : une texture qui porte le nom de l'objet
   return textureByName.get(d.id.toLowerCase());
 }
+
+const planetDefs = [...byKey.values()].filter(
+  (p) => typeof p.id === "string" && Array.isArray(p.allTerraStages) && p.showInBuild,
+);
+const planetsByStage = new Map();
+for (const p of planetDefs)
+  for (const ref of p.allTerraStages) {
+    const key = `${p.__source}|${ref.m_PathID}`;
+    planetsByStage.set(key, [...(planetsByStage.get(key) ?? []), p.id.toLowerCase()]);
+  }
+const planetsByUnit = (unit) => {
+  const owners = planetDefs.filter((p) => p.units?.includes(unit));
+  return owners.length === 1 ? [owners[0].id.toLowerCase()] : [];
+};
+
+function requirementsOf(d) {
+  return (d.terraStageRequirements ?? []).flatMap((ref) => {
+    const key = `${d.__source}|${ref.m_PathID}`;
+    const r = ref.m_FileID === 0 && byKey.get(key);
+    if (!r || r.unitType === undefined) return [];
+    const planets = planetsByStage.get(key) ?? planetsByUnit(r.unitType);
+    const base = { unit: r.unitType, value: r.startValue, stage: r.id || undefined };
+    return planets.length ? planets.map((planet) => ({ planet, ...base })) : [base];
+  });
+}
+
+const defs = [...byKey.values()].filter((d) => typeof d.id === "string" && Array.isArray(d.recipeIngredients));
 await mkdir(ICONS_DIR, { recursive: true });
 
-// 3. Construire les objets
 const items = await Promise.all(defs.map(async (d) => {
   const iconSource = findIcon(d);
-  let icon;
-  if (iconSource) {
-    await copyFile(iconSource, join(ICONS_DIR, `${d.id}.png`));
-    icon = `/images/game/items/${d.id}.png`;
-  }
-  // Un objet sans icône n'apparaît dans aucun menu du jeu : on le considère comme interne.
-  const internal = isInternal(d) || !iconSource;
-
-  const production = {};
-  for (const key of ["Oxygen", "Pressure", "Heat", "Energy", "Plants", "Insects", "Animals", "Purification"]) {
-    const v = d[`unitGeneration${key}`];
-    if (v) production[key.toLowerCase()] = v;
-  }
+  if (iconSource) await copyFile(iconSource, join(ICONS_DIR, `${d.id}.png`));
+  const production = Object.fromEntries(
+    PRODUCTION_KEYS.filter((k) => d[`unitGeneration${k}`]).map((k) => [k.toLowerCase(), d[`unitGeneration${k}`]]),
+  );
   return {
     id: d.id,
-    // Seuls les bâtiments ont "rotationFixed" (placement dans le monde)
     kind: "rotationFixed" in d ? "building" : "item",
-    // Classement officiel du jeu (numéros internes, décodés dans src/lib/categories.ts)
     category: d.itemCategory,
     subCategory: d.itemSubCategory || undefined,
     equipable: d.equipableType || undefined,
     usable: d.usableType || undefined,
     craftedIn: d.craftableInList?.length ? d.craftableInList : undefined,
-    internal: internal || undefined,
-    // L'unité (unlockingWorldUnit) est un numéro interne du jeu, à décoder plus tard.
+    internal: d.hideInCrafter || INTERNAL_PATTERNS.some((re) => re.test(d.id)) || !iconSource || undefined,
     unlock: d.unlockingValue ? { unit: d.unlockingWorldUnit, value: d.unlockingValue } : undefined,
-    terraformStages: (d.terraStageRequirements ?? []).map((r) => resolve(r, d)).filter(Boolean),
-    // Le jeu écrit "Toxicity" ; nos ids de planètes sont en minuscules ("toxicity")
-    unlockInPlanets: (d.unlockInPlanets ?? []).map((r) => resolve(r, d)).filter(Boolean).map((p) => p.toLowerCase()),
-    notAllowedPlanets: (d.notAllowedPlanetsRequirement ?? []).map((r) => resolve(r, d)).filter(Boolean).map((p) => p.toLowerCase()),
+    terraformStages: resolveAll(d.terraStageRequirements, d),
+    requirements: requirementsOf(d).length ? requirementsOf(d) : undefined,
+    unlockInPlanets: resolvePlanets(d.unlockInPlanets, d),
+    notAllowedPlanets: resolvePlanets(d.notAllowedPlanetsRequirement, d),
     production: Object.keys(production).length ? production : undefined,
     nextTier: resolve(d.nextTierGroup, d) ?? undefined,
-    // Puce de plan : l'objet dont elle débloque le plan
     unlocks: resolve(d.unlocksGroup, d) ?? undefined,
-    icon,
+    icon: iconSource ? `/images/game/items/${d.id}.png` : undefined,
   };
 }));
 
-// 4. Construire les recettes : la quantité = nombre de répétitions de l'ingrédient
 const recipes = defs
   .filter((d) => d.recipeIngredients.length > 0)
   .map((d) => {
     const counts = new Map();
-    for (const ref of d.recipeIngredients) {
-      const name = resolve(ref, d);
-      if (name) counts.set(name, (counts.get(name) ?? 0) + 1);
-    }
-    return {
-      output: d.id,
-      ingredients: [...counts].map(([item, qty]) => ({ item, qty })),
-    };
+    for (const name of resolveAll(d.recipeIngredients, d)) counts.set(name, (counts.get(name) ?? 0) + 1);
+    return { output: d.id, ingredients: [...counts].map(([item, qty]) => ({ item, qty })) };
   });
 
-// 5. Phases de terraformation de chaque planète (objets PlanetData-… → allTerraStages)
-const terraStages = {};
-for (const planet of byKey.values()) {
-  if (typeof planet.id !== "string" || !Array.isArray(planet.allTerraStages)) continue;
-  terraStages[planet.id.toLowerCase()] = planet.allTerraStages
-    .map((ref) => byKey.get(`${planet.__source}|${ref.m_PathID}`))
-    .filter((stage) => stage?.id && stage.unitType === 5) // phases nommées, mesurées en Ti
-    .map((stage) => ({ id: stage.id, value: stage.startValue }))
-    .sort((a, b) => a.value - b.value);
-}
+const terraStages = Object.fromEntries(
+  [...byKey.values()]
+    .filter((planet) => typeof planet.id === "string" && Array.isArray(planet.allTerraStages) && planet.showInBuild)
+    .map((planet) => [
+      planet.id.toLowerCase(),
+      planet.allTerraStages
+        .map((ref) => byKey.get(`${planet.__source}|${ref.m_PathID}`))
+        .filter((stage) => stage?.id && stage.unitType === 5)
+        .map((stage) => ({ id: stage.id, value: stage.startValue }))
+        .sort((a, b) => a.value - b.value),
+    ])
+    .sort(([a], [b]) => a.localeCompare(b)),
+);
+
 items.sort((a, b) => a.id.localeCompare(b.id));
 recipes.sort((a, b) => a.output.localeCompare(b.output));
-
-await writeFile("src/data/game-items.json", JSON.stringify(items, null, 2) + "\n");
-await writeFile("src/data/terra-stages.json", JSON.stringify(terraStages, null, 2) + "\n");
-await writeFile("src/data/recipes.json", JSON.stringify(recipes, null, 2) + "\n");
+const save = (file, data) => writeFile(`src/data/${file}`, JSON.stringify(data, null, 2) + "\n");
+await save("game-items.json", items);
+await save("terra-stages.json", terraStages);
+await save("recipes.json", recipes);
 
 console.log(`${items.length} objets → src/data/game-items.json`);
 console.log(`${recipes.length} recettes → src/data/recipes.json`);
+const withReq = items.filter((i) => i.requirements);
+const reqPlanets = {};
+for (const i of withReq) for (const r of i.requirements) reqPlanets[r.planet ?? "toutes"] = (reqPlanets[r.planet ?? "toutes"] ?? 0) + 1;
+console.log(`Conditions par planète : ${withReq.length} objets (${Object.entries(reqPlanets).map(([p, n]) => `${p} ${n}`).join(", ")})`);
 console.log(`Phases de terraformation : ${Object.entries(terraStages).map(([p, s]) => `${p} (${s.length})`).join(", ")}`);
 console.log(`dont ${items.filter((i) => i.internal).length} objets internes (masqués dans l'encyclopédie)`);
 console.log(`${items.filter((i) => i.icon).length} icônes copiées dans ${ICONS_DIR}`);

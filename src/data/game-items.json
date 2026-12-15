@@ -113,6 +113,18 @@
       "value": 2000000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -131,6 +143,18 @@
       "value": 25000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -182,6 +206,23 @@
     "terraformStages": [
       "RequirementOxygenForLivables"
     ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 10000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 2500000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -217,6 +258,14 @@
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "icon": "/images/game/items/AnimalEffigie10.png"
+  },
+  {
+    "id": "AnimalEffigie11",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/AnimalEffigie11.png"
   },
   {
     "id": "AnimalEffigie2",
@@ -356,6 +405,23 @@
     "terraformStages": [
       "RequirementOxygenForLivables"
     ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 100000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 5000000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -412,6 +478,23 @@
     "terraformStages": [
       "RequirementOxygenForLivables"
     ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 10000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 2500000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -430,6 +513,23 @@
     },
     "terraformStages": [
       "RequirementOxygenForLivables"
+    ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 10000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 2500000000
+      }
     ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -746,6 +846,23 @@
     "terraformStages": [
       "RequirementOxygenForLivables"
     ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -765,6 +882,23 @@
     },
     "terraformStages": [
       "RequirementOxygenForLivables"
+    ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000000
+      }
     ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -799,6 +933,18 @@
       "value": 12000000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 10000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 10000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -964,6 +1110,26 @@
     "notAllowedPlanets": [],
     "unlocks": "LightBoxMedium",
     "icon": "/images/game/items/BlueprintLightBoxMedium.png"
+  },
+  {
+    "id": "BlueprintMagnetarisDioramaSmugglers",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "unlocks": "MagnetarisDioramaSmugglers",
+    "icon": "/images/game/items/BlueprintMagnetarisDioramaSmugglers.png"
+  },
+  {
+    "id": "BlueprintMagnetarisDioramaWardenStudy",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "unlocks": "MagnetarisDioramaWardenStudy",
+    "icon": "/images/game/items/BlueprintMagnetarisDioramaWardenStudy.png"
   },
   {
     "id": "BlueprintPod9xA",
@@ -1674,6 +1840,23 @@
     "terraformStages": [
       "RequirementOxygenForLivables"
     ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -1691,6 +1874,23 @@
     },
     "terraformStages": [
       "RequirementOxygenForLivables"
+    ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000000
+      }
     ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -1711,6 +1911,23 @@
     "terraformStages": [
       "RequirementOxygenForLivables"
     ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -1726,6 +1943,23 @@
     "terraformStages": [
       "RequirementOxygenForLivables"
     ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000000
+      }
+    ],
     "unlockInPlanets": [
       "aqualis"
     ],
@@ -1735,6 +1969,20 @@
       "insects": 9160
     },
     "icon": "/images/game/items/ButterflyFarm3.png"
+  },
+  {
+    "id": "CactusPot1",
+    "kind": "building",
+    "unlock": {
+      "unit": 7,
+      "value": 500000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/CactusPot1.png"
   },
   {
     "id": "canister",
@@ -1852,6 +2100,35 @@
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": []
+  },
+  {
+    "id": "ContainerMagnetism1",
+    "kind": "building",
+    "unlock": {
+      "unit": 12,
+      "value": 280000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "nextTier": "ContainerMagnetism2",
+    "icon": "/images/game/items/ContainerMagnetism1.png"
+  },
+  {
+    "id": "ContainerMagnetism2",
+    "kind": "building",
+    "unlock": {
+      "unit": 12,
+      "value": 9000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/ContainerMagnetism2.png"
   },
   {
     "id": "ContainerToxic1",
@@ -2102,6 +2379,18 @@
     "id": "Destructor1",
     "kind": "building",
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -2236,6 +2525,18 @@
       "value": 21000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 50000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 50000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -2254,6 +2555,18 @@
       "value": 41000000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 10000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 10000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -2272,6 +2585,18 @@
       "value": 23000000000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 100000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 100000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -2363,6 +2688,23 @@
     "terraformStages": [
       "RequirementOxygenForLivables"
     ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -2384,7 +2726,9 @@
     "id": "EndingExplosives",
     "kind": "building",
     "terraformStages": [],
-    "unlockInPlanets": [],
+    "unlockInPlanets": [
+      "prime"
+    ],
     "notAllowedPlanets": [],
     "icon": "/images/game/items/EndingExplosives.png"
   },
@@ -2580,6 +2924,22 @@
     "notAllowedPlanets": []
   },
   {
+    "id": "EscapePodInterplanetaryWithCraftingStation",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "EscapePodMagnetaris",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
     "id": "EscapePodToxicity",
     "kind": "building",
     "internal": true,
@@ -2634,6 +2994,23 @@
     "terraformStages": [
       "RequirementOxygenForLivables"
     ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 10000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 10000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -2649,6 +3026,23 @@
     "kind": "building",
     "terraformStages": [
       "RequirementOxygenForLivables"
+    ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 10000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 10000000
+      }
     ],
     "unlockInPlanets": [
       "aqualis"
@@ -3136,6 +3530,23 @@
     "terraformStages": [
       "RequirementOxygenForLivables"
     ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 10000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 2500000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -3155,6 +3566,23 @@
     },
     "terraformStages": [
       "RequirementOxygenForLivables"
+    ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 10000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 2500000000
+      }
     ],
     "unlockInPlanets": [
       "aqualis"
@@ -3181,6 +3609,18 @@
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "icon": "/images/game/items/Flare.png"
+  },
+  {
+    "id": "FloatingWater",
+    "kind": "item",
+    "category": 0,
+    "usable": 3,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/FloatingWater.png"
   },
   {
     "id": "FloorAngleGlass",
@@ -3478,6 +3918,35 @@
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "icon": "/images/game/items/Frog16Hatched.png"
+  },
+  {
+    "id": "Frog17Eggs",
+    "kind": "item",
+    "category": 6,
+    "subCategory": 5,
+    "craftedIn": [
+      7
+    ],
+    "unlock": {
+      "unit": 6,
+      "value": 100000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog17Eggs.png"
+  },
+  {
+    "id": "Frog17Hatched",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Frog17Hatched.png"
   },
   {
     "id": "Frog1Eggs",
@@ -4113,6 +4582,54 @@
     "icon": "/images/game/items/GoldenEffigie9.png"
   },
   {
+    "id": "GoldenMagnetarisEffigie1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/GoldenMagnetarisEffigie1.png"
+  },
+  {
+    "id": "GoldenMagnetarisEffigie2",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/GoldenMagnetarisEffigie2.png"
+  },
+  {
+    "id": "GoldenMagnetarisEffigie3",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/GoldenMagnetarisEffigie3.png"
+  },
+  {
+    "id": "GoldenMagnetarisEffigie4",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/GoldenMagnetarisEffigie4.png"
+  },
+  {
+    "id": "GoldenMagnetarisEffigie5",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/GoldenMagnetarisEffigie5.png"
+  },
+  {
+    "id": "GoldenMagnetarisEffigie6",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/GoldenMagnetarisEffigie6.png"
+  },
+  {
     "id": "GoldenToxicityEffigie1",
     "kind": "building",
     "terraformStages": [],
@@ -4168,6 +4685,18 @@
       "value": 150000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 50000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 50000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -4187,6 +4716,14 @@
     },
     "terraformStages": [
       "Insects"
+    ],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 5,
+        "value": 45000000000,
+        "stage": "Insects"
+      }
     ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4233,6 +4770,18 @@
       "value": 80000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 50000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 50000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -4251,6 +4800,18 @@
       "value": 63000000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 10000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 10000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -4269,6 +4830,18 @@
       "value": 8300000000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 100000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 100000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -4412,6 +4985,18 @@
       "value": 1000000000000000000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 50000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 100000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -4523,6 +5108,20 @@
     "icon": "/images/game/items/Jetpack5.png"
   },
   {
+    "id": "JukeBox1",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 5000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/JukeBox1.png"
+  },
+  {
     "id": "Keycard1",
     "kind": "item",
     "category": 9,
@@ -4551,6 +5150,20 @@
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "icon": "/images/game/items/Ladder.png"
+  },
+  {
+    "id": "LanternFloor1",
+    "kind": "building",
+    "unlock": {
+      "unit": 5,
+      "value": 800000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/LanternFloor1.png"
   },
   {
     "id": "LarvaeBase1",
@@ -4603,12 +5216,35 @@
       "value": 345000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
       "energy": -55
     },
+    "nextTier": "LaunchPlatform2",
     "icon": "/images/game/items/LaunchPlatform.png"
+  },
+  {
+    "id": "LaunchPlatform2",
+    "kind": "building",
+    "unlock": {
+      "unit": 10,
+      "value": 2.5e+36
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -255
+    },
+    "icon": "/images/game/items/LaunchPlatform2.png"
   },
   {
     "id": "LavaLamp1",
@@ -4638,6 +5274,108 @@
     "icon": "/images/game/items/LightBoxMedium.png"
   },
   {
+    "id": "LightingCollector1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "magneticstabilization": 1.25
+    },
+    "nextTier": "LightingCollector2",
+    "icon": "/images/game/items/LightingCollector1.png"
+  },
+  {
+    "id": "LightingCollector2",
+    "kind": "building",
+    "unlock": {
+      "unit": 12,
+      "value": 75000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "magneticstabilization": 37
+    },
+    "nextTier": "LightingCollector3",
+    "icon": "/images/game/items/LightingCollector2.png"
+  },
+  {
+    "id": "LightingCollector3",
+    "kind": "building",
+    "unlock": {
+      "unit": 12,
+      "value": 1700000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "magneticstabilization": 795
+    },
+    "icon": "/images/game/items/LightingCollector3.png"
+  },
+  {
+    "id": "LightningProtection1",
+    "kind": "item",
+    "category": 1,
+    "equipable": 21,
+    "craftedIn": [
+      14
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/LightningProtection1.png"
+  },
+  {
+    "id": "LightningProtection2",
+    "kind": "item",
+    "category": 1,
+    "equipable": 21,
+    "craftedIn": [
+      14
+    ],
+    "unlock": {
+      "unit": 12,
+      "value": 10000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/LightningProtection2.png"
+  },
+  {
+    "id": "LightningProtection3",
+    "kind": "item",
+    "category": 1,
+    "equipable": 21,
+    "craftedIn": [
+      14
+    ],
+    "unlock": {
+      "unit": 12,
+      "value": 100000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/LightningProtection3.png"
+  },
+  {
     "id": "Locker1",
     "kind": "building",
     "terraformStages": [],
@@ -4655,6 +5393,108 @@
     "icon": "/images/game/items/Magnesium.png"
   },
   {
+    "id": "MagnetarEnergyCell",
+    "kind": "item",
+    "category": 4,
+    "craftedIn": [
+      14
+    ],
+    "unlock": {
+      "unit": 12,
+      "value": 75000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MagnetarEnergyCell.png"
+  },
+  {
+    "id": "MagnetarEnergyCell2",
+    "kind": "item",
+    "category": 4,
+    "craftedIn": [
+      14
+    ],
+    "unlock": {
+      "unit": 12,
+      "value": 1000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MagnetarEnergyCell2.png"
+  },
+  {
+    "id": "MagnetarisDioramaSmugglers",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MagnetarisDioramaSmugglers.png"
+  },
+  {
+    "id": "MagnetarisDioramaWardenStudy",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MagnetarisDioramaWardenStudy.png"
+  },
+  {
+    "id": "MagnetarLightning",
+    "kind": "item",
+    "category": 14,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MagnetarLightning.png"
+  },
+  {
+    "id": "MagnetarOrganic",
+    "kind": "item",
+    "category": 14,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MagnetarOrganic.png"
+  },
+  {
+    "id": "MagnetarPlasma",
+    "kind": "item",
+    "category": 14,
+    "craftedIn": [
+      14
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MagnetarPlasma.png"
+  },
+  {
+    "id": "MagnetarQuantic",
+    "kind": "item",
+    "category": 14,
+    "craftedIn": [
+      14
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MagnetarQuantic.png"
+  },
+  {
     "id": "MagnetarQuartz",
     "kind": "item",
     "category": 0,
@@ -4667,6 +5507,88 @@
     ],
     "notAllowedPlanets": [],
     "icon": "/images/game/items/MagnetarQuartz.png"
+  },
+  {
+    "id": "MagnetarWater",
+    "kind": "item",
+    "category": 14,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MagnetarWater.png"
+  },
+  {
+    "id": "MagnetarWaterCollector1",
+    "kind": "building",
+    "unlock": {
+      "unit": 12,
+      "value": 9000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -29,
+      "magneticstabilization": 379
+    },
+    "icon": "/images/game/items/MagnetarWaterCollector1.png"
+  },
+  {
+    "id": "MagnetismCraftStation1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -0.5
+    },
+    "icon": "/images/game/items/MagnetismCraftStation1.png"
+  },
+  {
+    "id": "MagnetismStabilizer1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MagnetismStabilizer1.png"
+  },
+  {
+    "id": "Magnets1",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      14
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Magnets1.png"
+  },
+  {
+    "id": "Magnets2",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      14
+    ],
+    "unlock": {
+      "unit": 12,
+      "value": 1500000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Magnets2.png"
   },
   {
     "id": "MapChip",
@@ -4711,6 +5633,15 @@
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "icon": "/images/game/items/MicroPlastics.png"
+  },
+  {
+    "id": "Minable-Neodymium",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Minable-Neodymium.png"
   },
   {
     "id": "Minable-Tungsten",
@@ -4890,6 +5821,61 @@
     "icon": "/images/game/items/MultiToolLight3.png"
   },
   {
+    "id": "MultiToolMagnet1",
+    "kind": "item",
+    "category": 1,
+    "equipable": 20,
+    "craftedIn": [
+      14,
+      1,
+      2
+    ],
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MultiToolMagnet1.png"
+  },
+  {
+    "id": "MultiToolMagnet2",
+    "kind": "item",
+    "category": 1,
+    "equipable": 20,
+    "craftedIn": [
+      14
+    ],
+    "unlock": {
+      "unit": 12,
+      "value": 950000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MultiToolMagnet2.png"
+  },
+  {
+    "id": "MultiToolMagnet3",
+    "kind": "item",
+    "category": 1,
+    "equipable": 20,
+    "craftedIn": [
+      14
+    ],
+    "unlock": {
+      "unit": 12,
+      "value": 36000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/MultiToolMagnet3.png"
+  },
+  {
     "id": "MultiToolMineSpeed1",
     "kind": "item",
     "category": 1,
@@ -5043,6 +6029,18 @@
       "value": 1850000000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 100000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 100000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -5110,6 +6108,18 @@
       "value": 155000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 50000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 50000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [
       "aqualis"
@@ -5130,6 +6140,18 @@
       "value": 364500000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [
       "aqualis"
@@ -5150,6 +6172,18 @@
       "value": 11110000000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 10000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 10000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [
       "aqualis"
@@ -5390,6 +6424,77 @@
     "icon": "/images/game/items/PlanetViewer1.png"
   },
   {
+    "id": "PlasmaCollector1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -0.15,
+      "magneticstabilization": 1.1
+    },
+    "nextTier": "PlasmaCollector2",
+    "icon": "/images/game/items/PlasmaCollector1.png"
+  },
+  {
+    "id": "PlasmaCollector2",
+    "kind": "building",
+    "unlock": {
+      "unit": 12,
+      "value": 25000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -18,
+      "magneticstabilization": 68
+    },
+    "nextTier": "PlasmaCollector3",
+    "icon": "/images/game/items/PlasmaCollector2.png"
+  },
+  {
+    "id": "PlasmaCollector3",
+    "kind": "building",
+    "unlock": {
+      "unit": 12,
+      "value": 5000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -284,
+      "magneticstabilization": 1298
+    },
+    "nextTier": "PlasmaCollector4",
+    "icon": "/images/game/items/PlasmaCollector3.png"
+  },
+  {
+    "id": "PlasmaCollector4",
+    "kind": "building",
+    "unlock": {
+      "unit": 12,
+      "value": 5800000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -502,
+      "magneticstabilization": 21200
+    },
+    "icon": "/images/game/items/PlasmaCollector4.png"
+  },
+  {
     "id": "PlasticPolymer",
     "kind": "item",
     "category": 0,
@@ -5477,6 +6582,18 @@
       "value": 250000000000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [
       "selenea",
@@ -5527,6 +6644,46 @@
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "icon": "/images/game/items/Poster13.png"
+  },
+  {
+    "id": "Poster14",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Poster14.png"
+  },
+  {
+    "id": "Poster15",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Poster15.png"
+  },
+  {
+    "id": "Poster16",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Poster16.png"
+  },
+  {
+    "id": "Poster17",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Poster17.png"
+  },
+  {
+    "id": "Poster18",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Poster18.png"
   },
   {
     "id": "Poster2",
@@ -5740,6 +6897,65 @@
     "icon": "/images/game/items/QuasarQuartz.png"
   },
   {
+    "id": "ReactivableDroneStation",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "ReactivableFoodGenerator",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "ReactivableLaunchPlatform2",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "ReactivableMagnetismStabilizer1",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "production": {
+      "magneticstabilization": 795
+    }
+  },
+  {
+    "id": "ReactivableOreExtractor2Aluminium",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "ReactivableOreExtractor2Ice",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "ReactivableOreExtractor2RocketReactor",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
     "id": "RecyclingMachine",
     "kind": "building",
     "terraformStages": [],
@@ -5949,6 +7165,42 @@
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "icon": "/images/game/items/RocketInsects2.png"
+  },
+  {
+    "id": "RocketMagneticStabilization1",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
+    "unlock": {
+      "unit": 12,
+      "value": 1100000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RocketMagneticStabilization1.png"
+  },
+  {
+    "id": "RocketMagneticStabilization2",
+    "kind": "item",
+    "category": 0,
+    "craftedIn": [
+      4
+    ],
+    "unlock": {
+      "unit": 12,
+      "value": 400000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/RocketMagneticStabilization2.png"
   },
   {
     "id": "RocketMap1",
@@ -6260,6 +7512,19 @@
       "energy": -0.4
     },
     "icon": "/images/game/items/ScreenEnergy.png"
+  },
+  {
+    "id": "ScreenMagnetism1",
+    "kind": "building",
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "production": {
+      "energy": -1.25
+    },
+    "icon": "/images/game/items/ScreenMagnetism1.png"
   },
   {
     "id": "ScreenMap1",
@@ -6639,6 +7904,18 @@
       "value": 2500000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -6657,6 +7934,18 @@
       "value": 500000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 10000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 10000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -7062,6 +8351,34 @@
     "icon": "/images/game/items/Skin-24.png"
   },
   {
+    "id": "Skin-25",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Skin-25.png"
+  },
+  {
+    "id": "Skin-26",
+    "kind": "item",
+    "category": 1,
+    "subCategory": 13,
+    "equipable": 15,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Skin-26.png"
+  },
+  {
     "id": "SkinDisplayer",
     "kind": "building",
     "terraformStages": [],
@@ -7154,6 +8471,14 @@
   },
   {
     "id": "SpaceMultiplierInsects",
+    "kind": "building",
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": []
+  },
+  {
+    "id": "SpaceMultiplierMagneticStabilization",
     "kind": "building",
     "internal": true,
     "terraformStages": [],
@@ -7925,6 +9250,34 @@
     "icon": "/images/game/items/Tree18Seed.png"
   },
   {
+    "id": "Tree19Growable",
+    "kind": "item",
+    "category": 0,
+    "internal": true,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree19Growable.png"
+  },
+  {
+    "id": "Tree19Seed",
+    "kind": "item",
+    "category": 5,
+    "craftedIn": [
+      6
+    ],
+    "unlock": {
+      "unit": 12,
+      "value": 1000000000000
+    },
+    "terraformStages": [],
+    "unlockInPlanets": [
+      "magnetaris"
+    ],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/Tree19Seed.png"
+  },
+  {
     "id": "Tree1Growable",
     "kind": "item",
     "category": 0,
@@ -8201,6 +9554,18 @@
       "value": 40000000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 100000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 100000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -8219,6 +9584,18 @@
       "value": 600000000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 100000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 100000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -8237,6 +9614,18 @@
       "value": 41500000000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -8712,12 +10101,30 @@
     "icon": "/images/game/items/WallWaterLife.png"
   },
   {
+    "id": "WardenArtefact1",
+    "kind": "item",
+    "category": 0,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/WardenArtefact1.png"
+  },
+  {
     "id": "WardenAustel",
     "kind": "building",
     "terraformStages": [],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "icon": "/images/game/items/WardenAustel.png"
+  },
+  {
+    "id": "WardenDecipheringCodex",
+    "kind": "item",
+    "category": 7,
+    "terraformStages": [],
+    "unlockInPlanets": [],
+    "notAllowedPlanets": [],
+    "icon": "/images/game/items/WardenDecipheringCodex.png"
   },
   {
     "id": "WardenKey",
@@ -8764,6 +10171,30 @@
     "terraformStages": [
       "Rain"
     ],
+    "requirements": [
+      {
+        "planet": "humble",
+        "unit": 5,
+        "value": 875000,
+        "stage": "Rain"
+      },
+      {
+        "planet": "prime",
+        "unit": 5,
+        "value": 875000,
+        "stage": "Rain"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 10000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -8779,6 +10210,18 @@
       "value": 30000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 10000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 100000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -8811,6 +10254,13 @@
     },
     "terraformStages": [
       "RequirementOxygenForLivables"
+    ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      }
     ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
