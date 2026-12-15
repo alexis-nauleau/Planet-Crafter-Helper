@@ -6,7 +6,7 @@ import { categoryLabel, descriptionOf, displayName } from "../lib/categories";
 import { originPlanets } from "../lib/origin";
 import { previousTier, unlockedByChips, usedIn } from "../lib/relations";
 import { unlockLabel } from "../lib/stages";
-import { formatProduction, PRODUCTION_LABELS, unitLabel } from "../lib/units";
+import { formatProduction, formatUnlock, PRODUCTION_LABELS, unitLabel } from "../lib/units";
 import ItemSlot from "../components/ItemSlot";
 import ItemLink from "../components/ItemLink";
 import "./ItemDetail.css";
@@ -34,6 +34,9 @@ export default function ItemDetail() {
   const production = Object.entries(item.production ?? {});
   const prev = previousTier(item.id);
   const chips = unlockedByChips(item.id);
+  const requirements = item.requirements ?? [];
+  const planetRequirements = requirements.filter((r) => r.planet);
+  const globalRequirements = requirements.filter((r) => !r.planet);
   const get = (itemId?: string) => (itemId ? itemById.get(itemId) : undefined);
 
   return (
@@ -62,7 +65,7 @@ export default function ItemDetail() {
       </header>
 
       <div className="item-detail__grid">
-        {(unlock || chips.length > 0) && (
+        {(unlock || chips.length > 0 || requirements.length > 0) && (
           <section className="item-detail__panel">
             <h2>Déblocage</h2>
             {unlock && item.unlock && (
@@ -71,6 +74,36 @@ export default function ItemDetail() {
                 <br />
                 <small>Jauge : {unitLabel(item.unlock.unit)}</small>
               </p>
+            )}
+            {planetRequirements.length > 0 && (
+              <>
+                <p>Sur certaines planètes, cette condition est remplacée par :</p>
+                <ul className="item-detail__requirements">
+                  {planetRequirements.map((r, i) => {
+                    const planet = planetById.get(r.planet!);
+                    return (
+                      <li key={i} style={{ "--planet-color": planet?.color } as CSSProperties}>
+                        <span>{planet?.name ?? r.planet}</span>
+                        <strong>{formatUnlock(r.unit, r.value)}</strong>
+                        <small>{unitLabel(r.unit)}</small>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </>
+            )}
+            {globalRequirements.length > 0 && (
+              <>
+                <p>Il faut aussi, sur toutes les planètes :</p>
+                <ul className="item-detail__requirements">
+                  {globalRequirements.map((r, i) => (
+                    <li key={i}>
+                      <strong>{formatUnlock(r.unit, r.value)}</strong>
+                      <small>{unitLabel(r.unit)}</small>
+                    </li>
+                  ))}
+                </ul>
+              </>
             )}
             {chips.length > 0 && (
               <>

@@ -75,3 +75,6 @@
   flex-wrap: wrap;
   gap: 0.35rem;
 }
+.planet-card__steam {
+  margin: 0.25rem 0 1rem;
+}
