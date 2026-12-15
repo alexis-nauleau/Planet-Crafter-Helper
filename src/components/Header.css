@@ -164,3 +164,83 @@
     display: none;
   }
 }
+@media (max-width: 640px) {
+  .header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.75rem;
+  }
+
+  .nav {
+    padding-bottom: 0;
+  }
+
+  .nav__list {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .nav__link {
+    padding: 0.6rem 0.75rem;
+    border-left: 3px solid transparent;
+  }
+
+  .nav__link.active {
+    border-left-color: var(--color-accent);
+    background: rgb(249 117 12 / 0.08);
+  }
+
+  .nav__rocket,
+  .nav__trail {
+    display: none;
+  }
+}
+/* ---------- Joueur connecté ---------- */
+
+.header__side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5rem;
+}
+
+.header__user {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.25rem 0.75rem 0.25rem 0.25rem;
+  font-size: 0.85rem;
+  background: rgb(255 255 255 / 0.04);
+  border: 1px solid rgb(253 227 191 / 0.15);
+  border-radius: 999px;
+}
+
+.header__user img {
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--color-accent);
+}
+
+.header__user-name {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.header__logout {
+  color: var(--color-muted);
+  font-size: 0.75rem;
+}
+
+.header__logout:hover,
+.header__logout:focus-visible {
+  color: var(--color-accent);
+}
+
+@media (max-width: 640px) {
+  .header__side {
+    align-items: stretch;
+  }
+
+  .header__user {
+    align-self: flex-start;
+  }
+}
