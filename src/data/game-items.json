@@ -820,8 +820,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Bee1Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Bee1Larvae",
@@ -1326,8 +1325,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly10Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly10Larvae",
@@ -1353,8 +1351,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly11Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly11Larvae",
@@ -1364,8 +1361,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly11Larvae.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly12Hatched",
@@ -1374,8 +1370,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly12Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly12Larvae",
@@ -1385,8 +1380,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly12Larvae.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly13Hatched",
@@ -1395,8 +1389,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly13Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly13Larvae",
@@ -1406,8 +1399,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly13Larvae.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly14Hatched",
@@ -1416,8 +1408,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly14Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly14Larvae",
@@ -1427,8 +1418,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly14Larvae.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly15Hatched",
@@ -1447,8 +1437,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly15Larvae.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly16Hatched",
@@ -1457,8 +1446,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly16Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly16Larvae",
@@ -1484,8 +1472,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly17Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly17Larvae",
@@ -1524,8 +1511,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly18Larvae.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly19Hatched",
@@ -1534,8 +1520,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly19Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly19Larvae",
@@ -1548,8 +1533,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly19Larvae.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly1Hatched",
@@ -1580,8 +1564,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly20Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly20Larvae",
@@ -1591,8 +1574,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly20Larvae.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly21Hatched",
@@ -1629,8 +1611,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly2Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly2Larvae",
@@ -1643,8 +1624,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly2Larvae.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly3Hatched",
@@ -1653,8 +1633,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly3Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly3Larvae",
@@ -1667,8 +1646,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly3Larvae.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly4Hatched",
@@ -1677,8 +1655,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly4Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly4Larvae",
@@ -1691,8 +1668,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly4Larvae.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly5Hatched",
@@ -1701,8 +1677,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly5Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly5Larvae",
@@ -1715,8 +1690,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly5Larvae.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly6Hatched",
@@ -1725,8 +1699,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly6Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly6Larvae",
@@ -1739,8 +1712,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly6Larvae.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly7Hatched",
@@ -1749,8 +1721,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly7Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly7Larvae",
@@ -1772,8 +1743,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Butterfly8Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Butterfly8Larvae",
@@ -3146,8 +3116,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Fish10Eggs.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Fish10Hatched",
@@ -3156,8 +3125,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Fish10Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Fish11Eggs",
@@ -3170,8 +3138,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Fish11Eggs.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Fish11Hatched",
@@ -3180,8 +3147,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Fish11Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Fish12Eggs",
@@ -3194,8 +3160,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Fish12Eggs.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Fish12Hatched",
@@ -3204,8 +3169,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Fish12Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Fish13Eggs",
@@ -3218,8 +3182,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Fish13Eggs.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Fish13Hatched",
@@ -3228,8 +3191,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Fish13Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Fish14Eggs",
@@ -3244,8 +3206,7 @@
     "unlockInPlanets": [
       "selenea"
     ],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Fish14Eggs.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Fish14Hatched",
@@ -3254,8 +3215,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Fish14Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Fish15Eggs",
@@ -3270,8 +3230,7 @@
     "unlockInPlanets": [
       "aqualis"
     ],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Fish15Eggs.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Fish15Hatched",
@@ -3280,8 +3239,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Fish15Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Fish1Eggs",
@@ -3307,8 +3265,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Fish1Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Fish2Eggs",
@@ -3331,8 +3288,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Fish2Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Fish3Eggs",
@@ -3380,8 +3336,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Fish4Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Fish5Eggs",
@@ -3407,8 +3362,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Fish5Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Fish6Eggs",
@@ -3434,8 +3388,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Fish6Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Fish7Eggs",
@@ -3448,8 +3401,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Fish7Eggs.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Fish7Hatched",
@@ -3458,8 +3410,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Fish7Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Fish8Eggs",
@@ -3472,8 +3423,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Fish8Eggs.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Fish8Hatched",
@@ -3482,8 +3432,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Fish8Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Fish9Eggs",
@@ -3496,8 +3445,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Fish9Eggs.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Fish9Hatched",
@@ -3747,8 +3695,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Frog10Eggs.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Frog10Hatched",
@@ -3757,8 +3704,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Frog10Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Frog11Eggs",
@@ -3771,8 +3717,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Frog11Eggs.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Frog11Hatched",
@@ -3781,8 +3726,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Frog11Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Frog12Eggs",
@@ -3795,8 +3739,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Frog12Eggs.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Frog12Hatched",
@@ -3805,8 +3748,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Frog12Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Frog13Eggs",
@@ -3819,8 +3761,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Frog13Eggs.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Frog13Hatched",
@@ -3829,8 +3770,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Frog13Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Frog14Eggs",
@@ -3858,8 +3798,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Frog14Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Frog15Eggs",
@@ -3887,8 +3826,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Frog15Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Frog16Eggs",
@@ -3916,8 +3854,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Frog16Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Frog17Eggs",
@@ -3945,8 +3882,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Frog17Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Frog1Eggs",
@@ -3972,8 +3908,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Frog1Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Frog2Eggs",
@@ -3999,8 +3934,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Frog2Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Frog3Eggs",
@@ -4013,8 +3947,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Frog3Eggs.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Frog3Hatched",
@@ -4023,8 +3956,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Frog3Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Frog4Eggs",
@@ -4050,8 +3982,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Frog4Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Frog5Eggs",
@@ -4077,8 +4008,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Frog5Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Frog6Eggs",
@@ -4091,8 +4021,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Frog6Eggs.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Frog6Hatched",
@@ -4101,8 +4030,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Frog6Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Frog7Eggs",
@@ -4128,8 +4056,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Frog7Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Frog8Eggs",
@@ -4142,8 +4069,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Frog8Eggs.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Frog8Hatched",
@@ -4152,8 +4078,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Frog8Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Frog9Eggs",
@@ -4179,8 +4104,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Frog9Hatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "FrogDisplayer1",
@@ -4205,8 +4129,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/FrogGoldEggs.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "FrogGoldHatched",
@@ -4215,8 +4138,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/FrogGoldHatched.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "FuseAnimals1",
@@ -7655,8 +7577,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Seed0Growable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Seed1",
@@ -7685,8 +7606,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Seed10HumbleGrowable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Seed11Humble",
@@ -7706,8 +7626,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Seed11HumbleGrowable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Seed1Growable",
@@ -7716,8 +7635,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Seed1Growable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Seed2",
@@ -7735,8 +7653,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Seed2Growable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Seed3",
@@ -7754,8 +7671,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Seed3Growable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Seed4",
@@ -7773,8 +7689,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Seed4Growable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Seed5",
@@ -7792,8 +7707,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Seed5Growable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Seed6",
@@ -7811,8 +7725,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Seed6Growable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Seed7Humble",
@@ -7832,8 +7745,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Seed7HumbleGrowable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Seed8Humble",
@@ -7853,8 +7765,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Seed8HumbleGrowable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Seed9Humble",
@@ -7874,8 +7785,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Seed9HumbleGrowable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "SeedGold",
@@ -7893,8 +7803,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/SeedGoldGrowable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "SeedSpreader1",
@@ -8057,8 +7966,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Skin-01.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Skin-02",
@@ -8069,8 +7977,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Skin-02.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Skin-03",
@@ -8081,8 +7988,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Skin-03.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Skin-04",
@@ -8093,8 +7999,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Skin-04.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Skin-05",
@@ -8105,8 +8010,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Skin-05.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Skin-06",
@@ -8117,8 +8021,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Skin-06.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Skin-07",
@@ -8129,8 +8032,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Skin-07.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Skin-08",
@@ -8141,8 +8043,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Skin-08.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Skin-09",
@@ -8153,8 +8054,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Skin-09.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Skin-10",
@@ -8165,8 +8065,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Skin-10.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Skin-11",
@@ -8177,8 +8076,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Skin-11.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Skin-12",
@@ -8189,8 +8087,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Skin-12.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Skin-13",
@@ -8201,8 +8098,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Skin-13.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Skin-14",
@@ -8213,8 +8109,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Skin-14.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Skin-15",
@@ -8225,8 +8120,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Skin-15.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Skin-16",
@@ -8237,8 +8131,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Skin-16.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Skin-17",
@@ -8249,8 +8142,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Skin-17.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Skin-18",
@@ -8263,8 +8155,7 @@
     "unlockInPlanets": [
       "humble"
     ],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Skin-18.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Skin-19",
@@ -8277,8 +8168,7 @@
     "unlockInPlanets": [
       "humble"
     ],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Skin-19.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Skin-20",
@@ -8291,8 +8181,7 @@
     "unlockInPlanets": [
       "selenea"
     ],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Skin-20.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Skin-21",
@@ -8305,8 +8194,7 @@
     "unlockInPlanets": [
       "aqualis"
     ],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Skin-21.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Skin-22",
@@ -8319,8 +8207,7 @@
     "unlockInPlanets": [
       "toxicity"
     ],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Skin-22.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Skin-23",
@@ -8333,8 +8220,7 @@
     "unlockInPlanets": [
       "toxicity"
     ],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Skin-23.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Skin-24",
@@ -8347,8 +8233,7 @@
     "unlockInPlanets": [
       "skeo"
     ],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Skin-24.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Skin-25",
@@ -8361,8 +8246,7 @@
     "unlockInPlanets": [
       "magnetaris"
     ],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Skin-25.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Skin-26",
@@ -8375,8 +8259,7 @@
     "unlockInPlanets": [
       "magnetaris"
     ],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Skin-26.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "SkinDisplayer",
@@ -9028,8 +8911,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Tree0Growable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Tree0Seed",
@@ -9047,8 +8929,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Tree10Growable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Tree10Seed",
@@ -9066,8 +8947,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Tree11Growable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Tree11Seed",
@@ -9085,8 +8965,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Tree12Growable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Tree12Seed",
@@ -9104,8 +8983,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Tree13Growable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Tree13Seed",
@@ -9123,8 +9001,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Tree14Growable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Tree14Seed",
@@ -9144,8 +9021,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Tree15Growable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Tree15Seed",
@@ -9172,8 +9048,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Tree16Growable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Tree16Seed",
@@ -9200,8 +9075,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Tree17Growable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Tree17Seed",
@@ -9228,8 +9102,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Tree18Growable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Tree18Seed",
@@ -9256,8 +9129,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Tree19Growable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Tree19Seed",
@@ -9284,8 +9156,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Tree1Growable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Tree1Seed",
@@ -9306,8 +9177,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Tree2Growable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Tree2Seed",
@@ -9328,8 +9198,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Tree3Growable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Tree3Seed",
@@ -9354,8 +9223,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Tree4Growable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Tree4Seed",
@@ -9380,8 +9248,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Tree5Growable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Tree5Seed",
@@ -9406,8 +9273,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Tree6Growable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Tree6Seed",
@@ -9432,8 +9298,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Tree7Growable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Tree7Seed",
@@ -9445,8 +9310,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Tree7Seed.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Tree8Growable",
@@ -9455,8 +9319,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Tree8Growable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Tree8Seed",
@@ -9477,8 +9340,7 @@
     "internal": true,
     "terraformStages": [],
     "unlockInPlanets": [],
-    "notAllowedPlanets": [],
-    "icon": "/images/game/items/Tree9Growable.png"
+    "notAllowedPlanets": []
   },
   {
     "id": "Tree9Seed",

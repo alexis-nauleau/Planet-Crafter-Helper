@@ -1,4 +1,4 @@
-import { readdir, readFile, writeFile, copyFile, mkdir } from "node:fs/promises";
+import { readdir, readFile, writeFile, copyFile, mkdir, rm } from "node:fs/promises";
 import { join, relative } from "node:path";
 
 const inputDir = process.argv[2] ?? "extraction/extraction-data";
@@ -88,11 +88,11 @@ function requirementsOf(d) {
 }
 
 const defs = [...byKey.values()].filter((d) => typeof d.id === "string" && Array.isArray(d.recipeIngredients));
-await mkdir(ICONS_DIR, { recursive: true });
+const iconSources = new Map();
 
-const items = await Promise.all(defs.map(async (d) => {
+const items = defs.map((d) => {
   const iconSource = findIcon(d);
-  if (iconSource) await copyFile(iconSource, join(ICONS_DIR, `${d.id}.png`));
+  if (iconSource) iconSources.set(d.id, iconSource);
   const production = Object.fromEntries(
     PRODUCTION_KEYS.filter((k) => d[`unitGeneration${k}`]).map((k) => [k.toLowerCase(), d[`unitGeneration${k}`]]),
   );
@@ -115,7 +115,7 @@ const items = await Promise.all(defs.map(async (d) => {
     unlocks: resolve(d.unlocksGroup, d) ?? undefined,
     icon: iconSource ? `/images/game/items/${d.id}.png` : undefined,
   };
-}));
+});
 
 const recipes = defs
   .filter((d) => d.recipeIngredients.length > 0)
@@ -124,6 +124,13 @@ const recipes = defs
     for (const name of resolveAll(d.recipeIngredients, d)) counts.set(name, (counts.get(name) ?? 0) + 1);
     return { output: d.id, ingredients: [...counts].map(([item, qty]) => ({ item, qty })) };
   });
+
+const ingredients = new Set(recipes.flatMap((r) => r.ingredients.map((i) => i.item)));
+const published = new Set(items.filter((i) => i.icon && (!i.internal || ingredients.has(i.id))).map((i) => i.id));
+for (const item of items) if (!published.has(item.id)) item.icon = undefined;
+await rm(ICONS_DIR, { recursive: true, force: true });
+await mkdir(ICONS_DIR, { recursive: true });
+await Promise.all([...published].map((id) => copyFile(iconSources.get(id), join(ICONS_DIR, `${id}.png`))));
 
 const terraStages = Object.fromEntries(
   [...byKey.values()]
@@ -154,6 +161,6 @@ for (const i of withReq) for (const r of i.requirements) reqPlanets[r.planet ?? 
 console.log(`Conditions par planète : ${withReq.length} objets (${Object.entries(reqPlanets).map(([p, n]) => `${p} ${n}`).join(", ")})`);
 console.log(`Phases de terraformation : ${Object.entries(terraStages).map(([p, s]) => `${p} (${s.length})`).join(", ")}`);
 console.log(`dont ${items.filter((i) => i.internal).length} objets internes (masqués dans l'encyclopédie)`);
-console.log(`${items.filter((i) => i.icon).length} icônes copiées dans ${ICONS_DIR}`);
+console.log(`${published.size} icônes copiées dans ${ICONS_DIR} (sur ${iconSources.size} trouvées : les objets internes inutilisés sont écartés)`);
 if (unresolved.size)
   console.warn(`⚠ ${unresolved.size} référence(s) introuvable(s) (exporte tous les MonoBehaviour) : ${[...unresolved].slice(0, 10).join(", ")}…`);

@@ -1,0 +1,305 @@
+.login {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: calc(100vh - 80px);
+  padding: 3rem 1rem;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+/* ---------- Ciel étoilé et planète ---------- */
+
+.login__sky {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(1px 1px at 12% 18%, #fff8 50%, transparent),
+    radial-gradient(1px 1px at 78% 12%, #fff9 50%, transparent),
+    radial-gradient(1.5px 1.5px at 35% 72%, #fff7 50%, transparent),
+    radial-gradient(1px 1px at 88% 64%, #fff8 50%, transparent),
+    radial-gradient(1px 1px at 55% 30%, #fff6 50%, transparent),
+    radial-gradient(1.5px 1.5px at 22% 88%, #fff7 50%, transparent),
+    radial-gradient(1px 1px at 66% 85%, #fff6 50%, transparent),
+    radial-gradient(circle at 50% 135%, rgb(249 117 12 / 0.45), rgb(201 60 5 / 0.15) 35%, transparent 60%),
+    var(--color-bg);
+  animation: login-twinkle 6s ease-in-out infinite alternate;
+}
+
+@keyframes login-twinkle {
+  to {
+    filter: brightness(1.35);
+  }
+}
+
+/* ---------- Panneau en verre ---------- */
+
+.login__panel {
+  position: relative;
+  width: min(420px, 100%);
+  padding: 2.5rem 2rem 2rem;
+  text-align: center;
+  background: linear-gradient(160deg, rgb(255 255 255 / 0.08), rgb(255 255 255 / 0.02));
+  border: 1px solid rgb(253 227 191 / 0.18);
+  border-radius: 6px;
+  backdrop-filter: blur(14px) saturate(1.3);
+  box-shadow:
+    0 0 0 1px rgb(0 0 0 / 0.4),
+    0 20px 60px rgb(0 0 0 / 0.55),
+    inset 0 0 40px rgb(249 117 12 / 0.06);
+  overflow: hidden;
+}
+
+/* Lignes de scan */
+.login__panel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(180deg, rgb(255 255 255 / 0.035) 0 1px, transparent 1px 4px);
+}
+
+/* Balayage lumineux */
+.login__panel::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -30%;
+  height: 30%;
+  pointer-events: none;
+  background: linear-gradient(180deg, transparent, rgb(249 117 12 / 0.08), transparent);
+  animation: login-sweep 5s linear infinite;
+}
+
+@keyframes login-sweep {
+  to {
+    top: 130%;
+  }
+}
+
+/* Coins façon interface du jeu */
+.login__corner {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  border-color: var(--color-accent);
+  border-style: solid;
+  border-width: 0;
+}
+.login__corner--tl { top: 8px; left: 8px; border-top-width: 2px; border-left-width: 2px; }
+.login__corner--tr { top: 8px; right: 8px; border-top-width: 2px; border-right-width: 2px; }
+.login__corner--bl { bottom: 8px; left: 8px; border-bottom-width: 2px; border-left-width: 2px; }
+.login__corner--br { bottom: 8px; right: 8px; border-bottom-width: 2px; border-right-width: 2px; }
+
+/* ---------- Pas de tir et fusée ---------- */
+
+.login__pad {
+  position: relative;
+  height: 170px;
+  margin-bottom: 1rem;
+}
+
+.login__rocket {
+  position: absolute;
+  left: 50%;
+  bottom: 14px;
+  margin-left: -30px;
+  overflow: visible;
+  filter: drop-shadow(0 0 8px rgb(249 117 12 / 0.35));
+  animation: login-hover 3s ease-in-out infinite;
+}
+
+@keyframes login-hover {
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+.login__hull { fill: var(--color-text); }
+.login__fins { fill: var(--color-accent-dark); }
+.login__stripe { fill: var(--color-accent); }
+.login__window { fill: var(--color-terraformed); stroke: var(--color-accent-dark); stroke-width: 2; }
+.login__flame-outer { fill: var(--color-accent); }
+.login__flame-inner { fill: #ffe7a8; }
+
+.login__flame {
+  transform-origin: 30px 112px;
+  transform: scaleY(0.25);
+  opacity: 0.7;
+  animation: login-idle-flame 0.15s infinite alternate;
+}
+
+@keyframes login-idle-flame {
+  to {
+    transform: scaleY(0.32);
+  }
+}
+
+.login__platform {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 120px;
+  height: 14px;
+  margin-left: -60px;
+  border-top: 2px solid var(--color-accent);
+  background: repeating-linear-gradient(135deg, rgb(249 117 12 / 0.35) 0 6px, transparent 6px 12px);
+  clip-path: polygon(8% 0, 92% 0, 100% 100%, 0 100%);
+}
+
+.login__smoke span {
+  position: absolute;
+  left: 50%;
+  bottom: 6px;
+  width: 34px;
+  height: 34px;
+  margin-left: -17px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgb(253 227 191 / 0.55), transparent 70%);
+  opacity: 0;
+}
+
+/* ---------- Textes ---------- */
+
+.login__kicker {
+  margin: 0;
+  color: var(--color-accent);
+  font-size: 0.75rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+}
+
+.login__title {
+  margin: 0.25rem 0 1.25rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.login__boot {
+  margin: 0 0 1.5rem;
+  padding: 0.75rem 1rem;
+  list-style: none;
+  text-align: left;
+  font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
+  font-size: 0.78rem;
+  color: var(--color-terraformed);
+  background: rgb(0 0 0 / 0.3);
+  border-left: 2px solid var(--color-terraformed);
+}
+
+.login__boot li {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  opacity: 0;
+  animation: login-line 0.4s steps(12) forwards;
+}
+.login__boot li:nth-child(1) { animation-delay: 0.3s; }
+.login__boot li:nth-child(2) { animation-delay: 0.9s; }
+.login__boot li:nth-child(3) { animation-delay: 1.5s; }
+
+@keyframes login-line {
+  from { opacity: 1; clip-path: inset(0 100% 0 0); }
+  to { opacity: 1; clip-path: inset(0 0 0 0); }
+}
+
+.login__steam {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.85rem 1rem;
+  font: inherit;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--color-text);
+  background: linear-gradient(180deg, rgb(249 117 12 / 0.25), rgb(201 60 5 / 0.2));
+  border: 1px solid var(--color-accent);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: box-shadow 0.2s, background 0.2s;
+}
+
+.login__steam:hover:not(:disabled),
+.login__steam:focus-visible {
+  background: linear-gradient(180deg, rgb(249 117 12 / 0.4), rgb(201 60 5 / 0.3));
+  box-shadow: 0 0 18px rgb(249 117 12 / 0.45);
+}
+
+.login__steam:disabled {
+  cursor: wait;
+  opacity: 0.8;
+}
+
+.login__note {
+  margin: 1rem 0 0;
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+
+.is-unavailable .login__note {
+  color: var(--color-gold);
+}
+
+/* ---------- Décollage ---------- */
+
+.is-launching .login__rocket {
+  animation: login-launch 2.6s cubic-bezier(0.55, 0, 0.9, 0.4) forwards;
+}
+
+.is-launching .login__flame {
+  animation: login-thrust 0.08s infinite alternate;
+  opacity: 1;
+}
+
+.is-launching .login__smoke span {
+  animation: login-smoke 1.6s ease-out forwards;
+}
+.is-launching .login__smoke span:nth-child(1) { --dx: -70px; animation-delay: 0.2s; }
+.is-launching .login__smoke span:nth-child(2) { --dx: 70px; animation-delay: 0.3s; }
+.is-launching .login__smoke span:nth-child(3) { --dx: -40px; animation-delay: 0.5s; }
+.is-launching .login__smoke span:nth-child(4) { --dx: 45px; animation-delay: 0.6s; }
+
+.is-launching .login__panel {
+  animation: login-rumble 0.09s 6 linear;
+}
+
+@keyframes login-launch {
+  0% { transform: translateY(0); }
+  8% { transform: translate(-1px, 1px); }
+  14% { transform: translate(1px, -1px); }
+  20% { transform: translateY(-4px); }
+  100% { transform: translateY(-900px); }
+}
+
+@keyframes login-thrust {
+  from { transform: scaleY(1); }
+  to { transform: scaleY(1.35); }
+}
+
+@keyframes login-smoke {
+  0% { opacity: 0.9; transform: translate(0, 0) scale(0.6); }
+  100% { opacity: 0; transform: translate(var(--dx), -10px) scale(2.6); }
+}
+
+@keyframes login-rumble {
+  25% { transform: translate(1px, 0); }
+  75% { transform: translate(-1px, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .login__sky,
+  .login__panel::after,
+  .login__rocket,
+  .login__flame,
+  .is-launching .login__panel {
+    animation: none;
+  }
+  .login__boot li {
+    animation: none;
+    opacity: 1;
+  }
+}
