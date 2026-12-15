@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { planets, recipes, visibleItems } from "../data";
 import newsJson from "../data/news.json";
 import { steps } from "../lib/progression";
+import SteamLink from "../components/Steamlink";
 import "./Home.css";
 
 interface News {
@@ -11,11 +12,8 @@ interface News {
 }
 
 const news = newsJson as News[];
-const STEAM_URL = "https://store.steampowered.com/app/1284190/";
-
 const stepCount = steps.filter((s) => !s.optional).length;
 const blueprintCount = visibleItems.filter((i) => (i.unlock && i.unlock.value > 0) || i.unlocks).length;
-
 const SECTIONS = [
   {
     to: "/progression",
@@ -99,9 +97,7 @@ export default function Home() {
           <p>
             <em>The Planet Crafter</em> est un jeu de survie et de terraformation développé par Miju Games.
           </p>
-          <a href={STEAM_URL} target="_blank" rel="noreferrer" className="home__button">
-            Voir sur Steam ↗
-          </a>
+          <SteamLink appId={1284190} />
           <p className="home__muted home__disclaimer">
             Projet de fan non officiel, sans lien avec Miju Games. Les données sont extraites des fichiers du jeu.
           </p>

@@ -10,10 +10,15 @@ vi.mock("../data", () => {
     { ...base, id: "Selenium", kind: "item", unlockInPlanets: ["selenea"] },
     { ...base, id: "Tree15Seed", kind: "item", unlockInPlanets: ["selenea"] },
     { ...base, id: "Backpack7", kind: "item", unlockInPlanets: [] },
+    { ...base, id: "Amber", kind: "item", unlockInPlanets: ["skeo"] },
+    { ...base, id: "MagnetarQuartz", kind: "item", unlockInPlanets: ["skeo"] },
+    { ...base, id: "LightingCollector1", kind: "item", unlockInPlanets: ["magnetaris"] },
   ];
   const recipes = [
     { output: "Tree15Seed", ingredients: [{ item: "Phosphorus", qty: 1 }, { item: "Iron", qty: 2 }] },
     { output: "Backpack7", ingredients: [{ item: "Selenium", qty: 2 }, { item: "Tree15Seed", qty: 1 }] },
+    { output: "MagnetarQuartz", ingredients: [{ item: "Amber", qty: 1 }] },
+    { output: "LightingCollector1", ingredients: [{ item: "MagnetarQuartz", qty: 1 }, { item: "Iron", qty: 1 }] },
   ];
   return {
     visibleItems: items,
@@ -27,6 +32,8 @@ vi.mock("../data/progression.json", () => ({
   default: [
     { id: "selenea", planet: "selenea", title: "", description: "" },
     { id: "aqualis", planet: "aqualis", title: "", description: "" },
+    { id: "magnetaris", planet: "magnetaris", title: "", description: "" },
+    { id: "skeo", planet: "skeo", title: "", description: "" },
     { id: "endgame", kind: "endgame", title: "", description: "" },
   ],
 }));
@@ -51,6 +58,16 @@ describe("stepDetails", () => {
 
   it("trouve les objets de fin de partie (matériaux de plusieurs planètes)", () => {
     expect(stepDetails(step("endgame")).endgameItems.map((i) => i.id)).toEqual(["Backpack7"]);
+  });
+});
+
+describe("quartz", () => {
+  it("ne crée pas de dépendance : il se ramasse sur plusieurs planètes", () => {
+    expect(stepDetails(step("magnetaris")).needs).toEqual([]);
+  });
+
+  it("n'est pas à rapporter, et sa recette facultative non plus", () => {
+    expect(stepDetails(step("skeo")).bringBack).toEqual([]);
   });
 });
 

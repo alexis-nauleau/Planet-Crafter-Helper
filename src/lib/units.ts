@@ -4,10 +4,11 @@
 interface WorldUnit {
     label: string;
     units: string[]; // du plus petit au plus grand
+
 }
-/** Production d'une machine (champ "production" des objets) → numéro de jauge */
 const PRODUCTION_UNIT: Record<string, number> = {
     oxygen: 1, heat: 3, pressure: 4, plants: 7, insects: 8, animals: 9, purification: 11,
+    magneticStabilization: 12,
 };
 
 /** "+1,50 nPa/s", ou pour l'énergie "−5 kW" (valeur négative = consommation) */
@@ -20,7 +21,9 @@ export function formatProduction(key: string, value: number): string {
 export const PRODUCTION_LABELS: Record<string, string> = {
     oxygen: "Oxygène", heat: "Chaleur", pressure: "Pression", energy: "Énergie",
     plants: "Plantes", insects: "Insectes", animals: "Animaux", purification: "Purification",
+    magneticstabilization: "Stabilisation magnétique",
 };
+
 export const WORLD_UNITS: Record<number, WorldUnit> = {
     1: { label: "Oxygène", units: ["ppq", "ppt", "ppb", "ppm", "%"] },
     3: { label: "Chaleur", units: ["pK", "nK", "µK", "mK", "K"] },
@@ -32,6 +35,7 @@ export const WORLD_UNITS: Record<number, WorldUnit> = {
     9: { label: "Animaux", units: ["g", "kg", "t", "kt", "Mt", "Gt", "Tt"] },
     10: { label: "Terraformation du système", units: ["Ti", "kTi", "MTi", "GTi", "TTi", "PTi", "ETi", "ZTi", "YTi"] },
     11: { label: "Purification", units: ["", "k", "M", "G", "T", "P"] },
+        12: { label: "Stabilisation magnétique", units: ["nT", "µT", "mT", "T", "kT"] },
 };
 const SUPERSCRIPT = "⁰¹²³⁴⁵⁶⁷⁸⁹";
 
@@ -57,13 +61,13 @@ export function formatUnlock(unit: number, value: number): string {
     // Au-delà du plus grand préfixe : notation scientifique dans l'unité de base (1,5 × 10³¹ Ti)
     if (scaled >= 1000) return `${scientific(value)} ${def.units[0]}`.trim();
 
-    // Comme en jeu : toujours deux décimales ("10,00 nK")
+    //  toujours deux décimales 
     const number = scaled.toLocaleString("fr-FR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
     return `${number} ${def.units[i]}`.trim();
 }
 
 /** Les jauges, dans l'ordre d'affichage */
-export const WORLD_UNIT_IDS = [5, 1, 3, 4, 6, 7, 8, 9, 11, 10];
+export const WORLD_UNIT_IDS = [5, 1, 3, 4, 6, 7, 8, 9, 11, 12, 10];
 
 export function unitLabel(unit: number): string {
     return WORLD_UNITS[unit]?.label ?? `Unité ${unit}`;

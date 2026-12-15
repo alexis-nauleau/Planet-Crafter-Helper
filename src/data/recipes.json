@@ -937,6 +937,24 @@
     ]
   },
   {
+    "output": "BlueprintMagnetarisDioramaSmugglers",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "BlueprintMagnetarisDioramaWardenStudy",
+    "ingredients": [
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      }
+    ]
+  },
+  {
     "output": "BlueprintPod9xA",
     "ingredients": [
       {
@@ -1547,6 +1565,19 @@
     ]
   },
   {
+    "output": "CactusPot1",
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "qty": 1
+      },
+      {
+        "item": "Fertilizer1",
+        "qty": 1
+      }
+    ]
+  },
+  {
     "output": "canister",
     "ingredients": [
       {
@@ -1688,6 +1719,36 @@
       },
       {
         "item": "Aluminium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ContainerMagnetism1",
+    "ingredients": [
+      {
+        "item": "MagnetarLightning",
+        "qty": 2
+      },
+      {
+        "item": "Magnets1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ContainerMagnetism2",
+    "ingredients": [
+      {
+        "item": "MagnetarLightning",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarQuantic",
+        "qty": 1
+      },
+      {
+        "item": "Magnets2",
         "qty": 1
       }
     ]
@@ -3115,6 +3176,23 @@
     ]
   },
   {
+    "output": "Frog17Eggs",
+    "ingredients": [
+      {
+        "item": "Frog1Eggs",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen3",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarOrganic",
+        "qty": 1
+      }
+    ]
+  },
+  {
     "output": "Frog1Eggs",
     "ingredients": [
       {
@@ -4027,6 +4105,19 @@
     ]
   },
   {
+    "output": "JukeBox1",
+    "ingredients": [
+      {
+        "item": "Bioplastic1",
+        "qty": 2
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      }
+    ]
+  },
+  {
     "output": "Keycard1",
     "ingredients": [
       {
@@ -4053,6 +4144,19 @@
       },
       {
         "item": "Cobalt",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "LanternFloor1",
+    "ingredients": [
+      {
+        "item": "MagnetarQuantic",
+        "qty": 1
+      },
+      {
+        "item": "Iron",
         "qty": 1
       }
     ]
@@ -4109,6 +4213,35 @@
     ]
   },
   {
+    "output": "LaunchPlatform2",
+    "ingredients": [
+      {
+        "item": "CosmicQuartz",
+        "qty": 1
+      },
+      {
+        "item": "CircuitBoard1",
+        "qty": 1
+      },
+      {
+        "item": "Rod-alloy",
+        "qty": 1
+      },
+      {
+        "item": "FuseTradeRocketsSpeed1",
+        "qty": 2
+      },
+      {
+        "item": "FuseEnergy1",
+        "qty": 1
+      },
+      {
+        "item": "FusionEnergyCell",
+        "qty": 3
+      }
+    ]
+  },
+  {
     "output": "LavaLamp1",
     "ingredients": [
       {
@@ -4148,10 +4281,218 @@
     ]
   },
   {
+    "output": "LightingCollector1",
+    "ingredients": [
+      {
+        "item": "Minable-Neodymium",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarPlasma",
+        "qty": 1
+      },
+      {
+        "item": "Iron",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "LightingCollector2",
+    "ingredients": [
+      {
+        "item": "Magnets1",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarPlasma",
+        "qty": 1
+      },
+      {
+        "item": "Iron",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "LightingCollector3",
+    "ingredients": [
+      {
+        "item": "Magnets2",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarPlasma",
+        "qty": 1
+      },
+      {
+        "item": "Alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "LightningProtection1",
+    "ingredients": [
+      {
+        "item": "Cobalt",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarPlasma",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "LightningProtection2",
+    "ingredients": [
+      {
+        "item": "LightningProtection1",
+        "qty": 1
+      },
+      {
+        "item": "Magnets1",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarPlasma",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarQuantic",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "LightningProtection3",
+    "ingredients": [
+      {
+        "item": "LightningProtection2",
+        "qty": 1
+      },
+      {
+        "item": "Magnets2",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarEnergyCell",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      }
+    ]
+  },
+  {
     "output": "Locker1",
     "ingredients": [
       {
         "item": "Iron",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "MagnetarEnergyCell",
+    "ingredients": [
+      {
+        "item": "MagnetarLightning",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarQuantic",
+        "qty": 1
+      },
+      {
+        "item": "Magnets1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "MagnetarEnergyCell2",
+    "ingredients": [
+      {
+        "item": "MagnetarEnergyCell",
+        "qty": 1
+      },
+      {
+        "item": "Magnets2",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarWater",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "MagnetarisDioramaSmugglers",
+    "ingredients": [
+      {
+        "item": "Aluminium",
+        "qty": 1
+      },
+      {
+        "item": "Magnets1",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarQuartz",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "MagnetarisDioramaWardenStudy",
+    "ingredients": [
+      {
+        "item": "Aluminium",
+        "qty": 1
+      },
+      {
+        "item": "Magnets2",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarQuartz",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "MagnetarPlasma",
+    "ingredients": [
+      {
+        "item": "MagnetarLightning",
+        "qty": 2
+      },
+      {
+        "item": "MagnetarQuartz",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "MagnetarQuantic",
+    "ingredients": [
+      {
+        "item": "MagnetarOrganic",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarWater",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarPlasma",
         "qty": 1
       }
     ]
@@ -4169,6 +4510,66 @@
       },
       {
         "item": "OxygenCapsule1",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "MagnetarWaterCollector1",
+    "ingredients": [
+      {
+        "item": "Magnets2",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarQuantic",
+        "qty": 1
+      },
+      {
+        "item": "Rod-alloy",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "MagnetismCraftStation1",
+    "ingredients": [
+      {
+        "item": "Minable-Neodymium",
+        "qty": 2
+      },
+      {
+        "item": "MagnetarPlasma",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Magnets1",
+    "ingredients": [
+      {
+        "item": "Minable-Neodymium",
+        "qty": 2
+      },
+      {
+        "item": "MagnetarPlasma",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Magnets2",
+    "ingredients": [
+      {
+        "item": "Magnets1",
+        "qty": 6
+      },
+      {
+        "item": "MagnetarLightning",
+        "qty": 2
+      },
+      {
+        "item": "MagnetarPlasma",
         "qty": 1
       }
     ]
@@ -4390,6 +4791,57 @@
       },
       {
         "item": "MultiToolLight2",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "MultiToolMagnet1",
+    "ingredients": [
+      {
+        "item": "Minable-Neodymium",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarPlasma",
+        "qty": 1
+      },
+      {
+        "item": "Magnesium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "MultiToolMagnet2",
+    "ingredients": [
+      {
+        "item": "Magnets1",
+        "qty": 2
+      },
+      {
+        "item": "MultiToolMagnet1",
+        "qty": 1
+      },
+      {
+        "item": "Osmium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "MultiToolMagnet3",
+    "ingredients": [
+      {
+        "item": "Magnets2",
+        "qty": 2
+      },
+      {
+        "item": "MultiToolMagnet2",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarEnergyCell",
         "qty": 1
       }
     ]
@@ -4934,6 +5386,82 @@
       },
       {
         "item": "Zeolite",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "PlasmaCollector1",
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "qty": 1
+      },
+      {
+        "item": "Minable-Neodymium",
+        "qty": 1
+      },
+      {
+        "item": "Iron",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "PlasmaCollector2",
+    "ingredients": [
+      {
+        "item": "Titanium",
+        "qty": 1
+      },
+      {
+        "item": "Magnets1",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarEnergyCell",
+        "qty": 1
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "PlasmaCollector3",
+    "ingredients": [
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Magnets2",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarEnergyCell",
+        "qty": 1
+      },
+      {
+        "item": "Aluminium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "PlasmaCollector4",
+    "ingredients": [
+      {
+        "item": "Alloy",
+        "qty": 1
+      },
+      {
+        "item": "Magnets2",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarEnergyCell2",
         "qty": 1
       }
     ]
@@ -5602,6 +6130,32 @@
     ]
   },
   {
+    "output": "RocketMagneticStabilization1",
+    "ingredients": [
+      {
+        "item": "RocketReactor",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarEnergyCell",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "RocketMagneticStabilization2",
+    "ingredients": [
+      {
+        "item": "RocketReactor",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarEnergyCell2",
+        "qty": 1
+      }
+    ]
+  },
+  {
     "output": "RocketMap1",
     "ingredients": [
       {
@@ -5986,6 +6540,23 @@
       },
       {
         "item": "Magnesium",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "ScreenMagnetism1",
+    "ingredients": [
+      {
+        "item": "MagnetarPlasma",
+        "qty": 1
+      },
+      {
+        "item": "Magnets1",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarQuantic",
         "qty": 1
       }
     ]
@@ -6951,6 +7522,23 @@
       },
       {
         "item": "Amber",
+        "qty": 1
+      },
+      {
+        "item": "Mutagen4",
+        "qty": 1
+      }
+    ]
+  },
+  {
+    "output": "Tree19Seed",
+    "ingredients": [
+      {
+        "item": "TreeRoot",
+        "qty": 1
+      },
+      {
+        "item": "MagnetarOrganic",
         "qty": 1
       },
       {

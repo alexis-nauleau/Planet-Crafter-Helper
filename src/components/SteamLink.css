@@ -1,0 +1,20 @@
+.steam-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  background: var(--color-panel);
+  color: var(--color-text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.steam-link:hover {
+  border-color: var(--color-accent);
+}
+
+.steam-link img {
+  flex-shrink: 0;
+}

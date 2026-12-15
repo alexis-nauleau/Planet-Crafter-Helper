@@ -1,18 +1,5 @@
-// Récupère les succès Steam du jeu : noms, descriptions et icônes (en anglais : le studio ne les a
-// pas traduits sur Steam), avec une traduction française des descriptions,
-// plus le pourcentage mondial de joueurs qui les ont débloqués.
-//
-// Usage : npm run achievements   (lit la clé STEAM_API_KEY dans le fichier .env)
-// Produit : src/data/achievements.json
-//
-// La clé API Steam est secrète : elle reste dans .env (exclu de Git), jamais dans le code.
-// Elle s'obtient gratuitement sur https://steamcommunity.com/dev/apikey
-
 import { writeFile } from "node:fs/promises";
 
-// Les succès n'existent qu'en anglais sur Steam : traduction non officielle des descriptions,
-// avec les termes officiels du jeu (noms d'objets et de phases du fichier de traduction).
-// Les succès cachés n'ont pas de description publique, donc pas de traduction.
 const DESCRIPTIONS_FR = {
   CRAFT_POD: "Construisez votre premier habitacle",
   FOUND_IRIDIUM: "Trouvez de l'iridium",
@@ -64,7 +51,7 @@ const DESCRIPTIONS_FR = {
   CRAFT_COOKIE: "Cuisinez un biscuit",
 };
 
-const APP_ID = 1284190; // The Planet Crafter
+const APP_ID = 1284190;
 const KEY = process.env.STEAM_API_KEY;
 if (!KEY) {
   console.error("Clé manquante : ajoute STEAM_API_KEY=ta_clé dans le fichier .env (voir .env.example)");
@@ -77,15 +64,12 @@ async function getJson(url, label) {
   return response.json();
 }
 
-// 1. Le schéma (avec clé) : noms, descriptions et icônes.
-//    l=french renverra le français si le studio traduit un jour ses succès.
 const schema = await getJson(
   `https://api.steampowered.com/ISteamUserStats/GetSchemaForGame/v2/?key=${KEY}&appid=${APP_ID}&l=french`,
   "Schéma des succès",
 );
 const definitions = schema.game?.availableGameStats?.achievements ?? [];
 
-// 2. Les pourcentages mondiaux (sans clé)
 const global = await getJson(
   `https://api.steampowered.com/ISteamUserStats/GetGlobalAchievementPercentagesForApp/v2/?gameid=${APP_ID}`,
   "Pourcentages mondiaux",
@@ -94,21 +78,19 @@ const percentById = new Map(
   (global.achievementpercentages?.achievements ?? []).map((a) => [a.name, Number(a.percent)]),
 );
 
-// 3. Fusion
 const achievements = definitions
   .map((a) => ({
     id: a.name,
     name: a.displayName,
-    description: a.description ?? "", // absente pour certains succès cachés
+    description: a.description ?? "",
     descriptionFr: DESCRIPTIONS_FR[a.name],
     hidden: a.hidden === 1,
     icon: a.icon,
     iconGray: a.icongray,
     percent: Math.round((percentById.get(a.name) ?? 0) * 10) / 10,
   }))
-  .sort((a, b) => b.percent - a.percent); // du plus courant au plus rare
+  .sort((a, b) => b.percent - a.percent);
 
-// Un succès ajouté par une mise à jour du jeu n'aura pas encore de traduction : on le signale
 const untranslated = achievements.filter((a) => a.description && !a.descriptionFr).map((a) => a.id);
 if (untranslated.length) console.warn(`⚠ Sans traduction française : ${untranslated.join(", ")}`);
 
