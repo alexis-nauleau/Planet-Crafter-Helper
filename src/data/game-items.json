@@ -113,6 +113,18 @@
       "value": 2000000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -131,6 +143,18 @@
       "value": 25000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -181,6 +205,23 @@
     },
     "terraformStages": [
       "RequirementOxygenForLivables"
+    ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 10000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 2500000000
+      }
     ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -364,6 +405,23 @@
     "terraformStages": [
       "RequirementOxygenForLivables"
     ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 100000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 5000000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -420,6 +478,23 @@
     "terraformStages": [
       "RequirementOxygenForLivables"
     ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 10000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 2500000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -438,6 +513,23 @@
     },
     "terraformStages": [
       "RequirementOxygenForLivables"
+    ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 10000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 2500000000
+      }
     ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -754,6 +846,23 @@
     "terraformStages": [
       "RequirementOxygenForLivables"
     ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -773,6 +882,23 @@
     },
     "terraformStages": [
       "RequirementOxygenForLivables"
+    ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000000
+      }
     ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -807,6 +933,18 @@
       "value": 12000000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 10000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 10000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -1702,6 +1840,23 @@
     "terraformStages": [
       "RequirementOxygenForLivables"
     ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -1719,6 +1874,23 @@
     },
     "terraformStages": [
       "RequirementOxygenForLivables"
+    ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000000
+      }
     ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -1739,6 +1911,23 @@
     "terraformStages": [
       "RequirementOxygenForLivables"
     ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -1753,6 +1942,23 @@
     "kind": "building",
     "terraformStages": [
       "RequirementOxygenForLivables"
+    ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000000
+      }
     ],
     "unlockInPlanets": [
       "aqualis"
@@ -2173,6 +2379,18 @@
     "id": "Destructor1",
     "kind": "building",
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -2307,6 +2525,18 @@
       "value": 21000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 50000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 50000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -2325,6 +2555,18 @@
       "value": 41000000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 10000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 10000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -2343,6 +2585,18 @@
       "value": 23000000000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 100000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 100000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -2433,6 +2687,23 @@
     },
     "terraformStages": [
       "RequirementOxygenForLivables"
+    ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000000
+      }
     ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -2723,6 +2994,23 @@
     "terraformStages": [
       "RequirementOxygenForLivables"
     ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 10000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 10000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -2738,6 +3026,23 @@
     "kind": "building",
     "terraformStages": [
       "RequirementOxygenForLivables"
+    ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 10000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 10000000
+      }
     ],
     "unlockInPlanets": [
       "aqualis"
@@ -3225,6 +3530,23 @@
     "terraformStages": [
       "RequirementOxygenForLivables"
     ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 10000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 2500000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -3244,6 +3566,23 @@
     },
     "terraformStages": [
       "RequirementOxygenForLivables"
+    ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 10000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 2500000000
+      }
     ],
     "unlockInPlanets": [
       "aqualis"
@@ -4346,6 +4685,18 @@
       "value": 150000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 50000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 50000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -4365,6 +4716,14 @@
     },
     "terraformStages": [
       "Insects"
+    ],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 5,
+        "value": 45000000000,
+        "stage": "Insects"
+      }
     ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
@@ -4411,6 +4770,18 @@
       "value": 80000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 50000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 50000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -4429,6 +4800,18 @@
       "value": 63000000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 10000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 10000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -4447,6 +4830,18 @@
       "value": 8300000000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 100000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 100000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -4590,6 +4985,18 @@
       "value": 1000000000000000000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 50000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 100000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -4809,6 +5216,13 @@
       "value": 345000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -5615,6 +6029,18 @@
       "value": 1850000000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 100000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 100000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -5682,6 +6108,18 @@
       "value": 155000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 50000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 50000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [
       "aqualis"
@@ -5702,6 +6140,18 @@
       "value": 364500000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [
       "aqualis"
@@ -5722,6 +6172,18 @@
       "value": 11110000000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 10000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 10000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [
       "aqualis"
@@ -6120,6 +6582,18 @@
       "value": 250000000000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [
       "selenea",
@@ -7430,6 +7904,18 @@
       "value": 2500000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -7448,6 +7934,18 @@
       "value": 500000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 10000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 10000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -9056,6 +9554,18 @@
       "value": 40000000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 100000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 100000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -9074,6 +9584,18 @@
       "value": 600000000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 100000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 100000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -9092,6 +9614,18 @@
       "value": 41500000000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 1000000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -9637,6 +10171,30 @@
     "terraformStages": [
       "Rain"
     ],
+    "requirements": [
+      {
+        "planet": "humble",
+        "unit": 5,
+        "value": 875000,
+        "stage": "Rain"
+      },
+      {
+        "planet": "prime",
+        "unit": 5,
+        "value": 875000,
+        "stage": "Rain"
+      },
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 1000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 10000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -9652,6 +10210,18 @@
       "value": 30000
     },
     "terraformStages": [],
+    "requirements": [
+      {
+        "planet": "toxicity",
+        "unit": 11,
+        "value": 10000000
+      },
+      {
+        "planet": "magnetaris",
+        "unit": 12,
+        "value": 100000000
+      }
+    ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],
     "production": {
@@ -9684,6 +10254,13 @@
     },
     "terraformStages": [
       "RequirementOxygenForLivables"
+    ],
+    "requirements": [
+      {
+        "unit": 1,
+        "value": 300000,
+        "stage": "RequirementOxygenForLivables"
+      }
     ],
     "unlockInPlanets": [],
     "notAllowedPlanets": [],

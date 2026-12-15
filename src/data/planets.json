@@ -24,11 +24,13 @@
       ]
     },
     "exclusiveResources": [],
-    "notes": "DLC payant. Environ moitié moins grande que Prime."
+    "notes": "DLC payant. Environ moitié moins grande que Prime.",
+    "steamAppId": 3142540
   },
   {
     "id": "toxicity",
     "name": "Toxicity",
+    "steamAppId": 4078590,
     "type": "planet",
     "dlc": true,
     "color": "#7ccf4f",
@@ -96,6 +98,7 @@
   },
   {
     "id": "magnetaris",
+    "steamAppId": 5478920,
     "name": "Magnetaris",
     "type": "planet",
     "dlc": true,

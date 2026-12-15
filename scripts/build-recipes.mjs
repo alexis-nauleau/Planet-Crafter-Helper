@@ -62,6 +62,31 @@ function findIcon(d) {
   return textureByName.get(d.id.toLowerCase());
 }
 
+const planetDefs = [...byKey.values()].filter(
+  (p) => typeof p.id === "string" && Array.isArray(p.allTerraStages) && p.showInBuild,
+);
+const planetsByStage = new Map();
+for (const p of planetDefs)
+  for (const ref of p.allTerraStages) {
+    const key = `${p.__source}|${ref.m_PathID}`;
+    planetsByStage.set(key, [...(planetsByStage.get(key) ?? []), p.id.toLowerCase()]);
+  }
+const planetsByUnit = (unit) => {
+  const owners = planetDefs.filter((p) => p.units?.includes(unit));
+  return owners.length === 1 ? [owners[0].id.toLowerCase()] : [];
+};
+
+function requirementsOf(d) {
+  return (d.terraStageRequirements ?? []).flatMap((ref) => {
+    const key = `${d.__source}|${ref.m_PathID}`;
+    const r = ref.m_FileID === 0 && byKey.get(key);
+    if (!r || r.unitType === undefined) return [];
+    const planets = planetsByStage.get(key) ?? planetsByUnit(r.unitType);
+    const base = { unit: r.unitType, value: r.startValue, stage: r.id || undefined };
+    return planets.length ? planets.map((planet) => ({ planet, ...base })) : [base];
+  });
+}
+
 const defs = [...byKey.values()].filter((d) => typeof d.id === "string" && Array.isArray(d.recipeIngredients));
 await mkdir(ICONS_DIR, { recursive: true });
 
@@ -82,6 +107,7 @@ const items = await Promise.all(defs.map(async (d) => {
     internal: d.hideInCrafter || INTERNAL_PATTERNS.some((re) => re.test(d.id)) || !iconSource || undefined,
     unlock: d.unlockingValue ? { unit: d.unlockingWorldUnit, value: d.unlockingValue } : undefined,
     terraformStages: resolveAll(d.terraStageRequirements, d),
+    requirements: requirementsOf(d).length ? requirementsOf(d) : undefined,
     unlockInPlanets: resolvePlanets(d.unlockInPlanets, d),
     notAllowedPlanets: resolvePlanets(d.notAllowedPlanetsRequirement, d),
     production: Object.keys(production).length ? production : undefined,
@@ -122,6 +148,10 @@ await save("recipes.json", recipes);
 
 console.log(`${items.length} objets → src/data/game-items.json`);
 console.log(`${recipes.length} recettes → src/data/recipes.json`);
+const withReq = items.filter((i) => i.requirements);
+const reqPlanets = {};
+for (const i of withReq) for (const r of i.requirements) reqPlanets[r.planet ?? "toutes"] = (reqPlanets[r.planet ?? "toutes"] ?? 0) + 1;
+console.log(`Conditions par planète : ${withReq.length} objets (${Object.entries(reqPlanets).map(([p, n]) => `${p} ${n}`).join(", ")})`);
 console.log(`Phases de terraformation : ${Object.entries(terraStages).map(([p, s]) => `${p} (${s.length})`).join(", ")}`);
 console.log(`dont ${items.filter((i) => i.internal).length} objets internes (masqués dans l'encyclopédie)`);
 console.log(`${items.filter((i) => i.icon).length} icônes copiées dans ${ICONS_DIR}`);

@@ -8,39 +8,41 @@ const SUFFIX = LANGUAGE === "french" ? "fr" : LANGUAGE;
 const file = (await readdir(LOCALIZATION_DIR)).find((f) => f.startsWith("LocalizationSpaceCrafter"));
 if (!file) throw new Error(`Aucun fichier LocalizationSpaceCrafter dans ${LOCALIZATION_DIR}`);
 
-const lines = (await readFile(join(LOCALIZATION_DIR, file), "utf8"))
+const [header, ...lines] = (await readFile(join(LOCALIZATION_DIR, file), "utf8"))
   .replace(/^\uFEFF/, "")
   .split(/\r?\n/)
-  .filter((l) => l.trim());
+  .filter((l) => l.trim())
+  .map((l) => l.split("*"));
 
-const header = lines[0].split("*");
 const column = header.indexOf(LANGUAGE);
 if (column === -1) throw new Error(`Langue "${LANGUAGE}" introuvable. Disponibles : ${header.slice(2).join(", ")}`);
 
-const names = {};
-const descriptions = {};
-const stages = {};
-for (const line of lines) {
-  const cols = line.split("*");
-  const key = cols[0];
-  const text = cols[column]?.trim();
-  if (!text) continue;
-  if (key.startsWith("GROUP_NAME_")) names[key.slice("GROUP_NAME_".length)] = text;
-  else if (key.startsWith("GROUP_DESC_")) descriptions[key.slice("GROUP_DESC_".length)] = text;
-  else if (key.startsWith("TERRASTAGE_")) stages[key.slice("TERRASTAGE_".length)] = text;
+const outputs = {
+  stages: { prefix: "TERRASTAGE_", label: "phases de terraformation", data: {} },
+  names: { prefix: "GROUP_NAME_", label: "noms", data: {} },
+  descriptions: { prefix: "GROUP_DESC_", label: "descriptions", data: {} },
+};
+for (const [key, ...cols] of [header, ...lines]) {
+  const text = cols[column - 1]?.trim();
+  const target = text && Object.values(outputs).find((o) => key.startsWith(o.prefix));
+  if (target) target.data[key.slice(target.prefix.length)] = text;
 }
 
-await writeFile(`src/data/names-${SUFFIX}.generated.json`, JSON.stringify(names, null, 2) + "\n");
-await writeFile(`src/data/descriptions-${SUFFIX}.generated.json`, JSON.stringify(descriptions, null, 2) + "\n");
-await writeFile(`src/data/stages-${SUFFIX}.generated.json`, JSON.stringify(stages, null, 2) + "\n");
-console.log(`${Object.keys(stages).length} phases de terraformation → src/data/stages-${SUFFIX}.generated.json`);
-console.log(`${Object.keys(names).length} noms → src/data/names-${SUFFIX}.generated.json`);
-console.log(`${Object.keys(descriptions).length} descriptions → src/data/descriptions-${SUFFIX}.generated.json`);
+for (const [name, { label, data }] of Object.entries(outputs)) {
+  const path = `src/data/${name}-${SUFFIX}.generated.json`;
+  await writeFile(path, JSON.stringify(data, null, 2) + "\n");
+  console.log(`${Object.keys(data).length} ${label} → ${path}`);
+}
 
 try {
   const items = JSON.parse(await readFile("src/data/game-items.json", "utf8"));
-  const missing = items.filter((i) => !i.internal && !names[i.id]).map((i) => i.id);
+  const manual = JSON.parse(await readFile(`src/data/names-${SUFFIX}.json`, "utf8").catch(() => "{}"));
+  const named = (id) => outputs.names.data[id] || manual[id];
+  const missing = items
+    .filter((i) => !i.internal && !named(i.id) && !named(i.id.replace(/^Blueprint/, "")) && !named(i.id.replace(/^Blueprint/, "") + "1"))
+    .map((i) => i.id);
   if (missing.length) console.warn(`⚠ ${missing.length} objets visibles sans nom traduit : ${missing.join(", ")}`);
   else console.log("✓ Tous les objets visibles ont un nom traduit");
-} catch {
+} catch (error) {
+  console.warn(`⚠ Vérification des noms impossible : ${error.message}`);
 }
