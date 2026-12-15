@@ -43,5 +43,12 @@
     "optional": true,
     "title": "Toxicity (DLC, facultatif)",
     "description": "Presque rien ne dépend des matériaux de Toxicity : visitez-la quand vous le souhaitez."
+  },
+    {
+    "id": "magnetaris",
+    "planet": "magnetaris",
+    "optional": true,
+    "title": "Magnetaris (DLC, facultatif)",
+    "description": "Planète de départ possible, qui ne dépend d'aucune autre. Ses matériaux, récoltés grâce à la foudre et au plasma, ne servent qu'à ses propres objets : visitez-la quand vous le souhaitez."
   }
 ]

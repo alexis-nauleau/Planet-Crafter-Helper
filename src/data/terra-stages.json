@@ -95,6 +95,134 @@
       "value": 4000000000000
     }
   ],
+  "magnetaris": [
+    {
+      "id": "MagneticWorld",
+      "value": 0
+    },
+    {
+      "id": "MagneticStorms",
+      "value": 1000
+    },
+    {
+      "id": "EndOfAtmosphericDust",
+      "value": 175000
+    },
+    {
+      "id": "MagneticAuroras",
+      "value": 750000
+    },
+    {
+      "id": "MagneticAnomalies",
+      "value": 2950000
+    },
+    {
+      "id": "AsteroidBelt",
+      "value": 6500000
+    },
+    {
+      "id": "WaterCycle",
+      "value": 10000000
+    },
+    {
+      "id": "Bluesky",
+      "value": 250000000
+    },
+    {
+      "id": "VegetationRenewal",
+      "value": 750000000
+    },
+    {
+      "id": "EndOfElectricStorms",
+      "value": 1500000000
+    },
+    {
+      "id": "Insects",
+      "value": 9000000000
+    },
+    {
+      "id": "FloatingIslands",
+      "value": 50000000000
+    },
+    {
+      "id": "Breathable",
+      "value": 350000000000
+    },
+    {
+      "id": "MagneticStabilisation",
+      "value": 1000000000000
+    },
+    {
+      "id": "Life",
+      "value": 2500000000000
+    },
+    {
+      "id": "Complete",
+      "value": 8500000000000
+    }
+  ],
+  "prime": [
+    {
+      "id": "Barren",
+      "value": 0
+    },
+    {
+      "id": "Bluesky",
+      "value": 175000
+    },
+    {
+      "id": "Clouds",
+      "value": 350000
+    },
+    {
+      "id": "Rain",
+      "value": 875000
+    },
+    {
+      "id": "Water",
+      "value": 3000000
+    },
+    {
+      "id": "Lakes",
+      "value": 50000000
+    },
+    {
+      "id": "Moss",
+      "value": 200000000
+    },
+    {
+      "id": "Herbs",
+      "value": 700000000
+    },
+    {
+      "id": "Trees",
+      "value": 2000000000
+    },
+    {
+      "id": "Insects",
+      "value": 8000000000
+    },
+    {
+      "id": "Breathable",
+      "value": 32000000000
+    },
+    {
+      "id": "Fish",
+      "value": 120000000000
+    },
+    {
+      "id": "Amphibians",
+      "value": 425000000000
+    },
+    {
+      "id": "Mammals",
+      "value": 1250000000000
+    },
+    {
+      "id": "Complete",
+      "value": 4000000000000
+    }
+  ],
   "selenea": [
     {
       "id": "Barren",
@@ -212,9 +340,5 @@
       "id": "Complete",
       "value": 6500000000000
     }
-  ],
-  "orbital": [],
-  "prime": [],
-  "test": [],
-  "aetherion": []
+  ]
 }

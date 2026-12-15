@@ -20,6 +20,13 @@ export const steps = progressionJson as ProgressionStep[];
 
 /* ---------- Dépendances entre planètes ---------- */
 
+/**
+ * Les quartz se ramassent sur plusieurs planètes, même si le jeu les rattache à une seule
+ * et leur donne une recette facultative : ni leur planète ni leur recette ne créent de dépendance.
+ */
+const isGathered = (id: ItemId) => /Quartz$/.test(id);
+const ingredientsOf = (id: ItemId) => (isGathered(id) ? [] : recipeByOutput.get(id)?.ingredients ?? []);
+
 const planetsCache = new Map<ItemId, Set<PlanetId>>();
 
 /** Planètes nécessaires pour obtenir un objet : la sienne + celles de toute sa recette */
@@ -27,8 +34,8 @@ function planetsOf(id: ItemId, path: ItemId[] = []): Set<PlanetId> {
   const cached = planetsCache.get(id);
   if (cached) return cached;
   if (path.includes(id)) return new Set();
-  const result = new Set<PlanetId>(itemById.get(id)?.unlockInPlanets ?? []);
-  for (const ing of recipeByOutput.get(id)?.ingredients ?? [])
+  const result = new Set<PlanetId>(isGathered(id) ? [] : itemById.get(id)?.unlockInPlanets ?? []);
+  for (const ing of ingredientsOf(id))
     for (const p of planetsOf(ing.item, [...path, id])) result.add(p);
   planetsCache.set(id, result);
   return result;
@@ -44,7 +51,7 @@ function ingredientPlanets(id: ItemId): Set<PlanetId> {
 
 /** Tous les objets présents dans l'arbre de recette d'un objet */
 function recipeTree(id: ItemId, acc = new Set<ItemId>()): Set<ItemId> {
-  for (const ing of recipeByOutput.get(id)?.ingredients ?? []) {
+  for (const ing of ingredientsOf(id)) {
     if (acc.has(ing.item)) continue;
     acc.add(ing.item);
     recipeTree(ing.item, acc);
@@ -91,7 +98,7 @@ export function stepDetails(step: ProgressionStep): StepDetails {
     let uses = false;
     for (const id of tree) {
       const ing = itemById.get(id);
-      if (ing?.unlockInPlanets.includes(planet)) {
+      if (ing?.unlockInPlanets.includes(planet) && !isGathered(id)) {
         uses = true;
         if (!ing.internal) bringBack.set(id, ing);
       }
