@@ -3,15 +3,10 @@ import { planets, recipes, visibleItems } from "../data";
 import newsJson from "../data/news.json";
 import { steps } from "../lib/progression";
 import SteamLink from "../components/Steamlink";
+import { useLatestNews, type News } from "../hooks/useLatestNews";
 import "./Home.css";
 
-interface News {
-  title: string;
-  url: string;
-  date: string;
-}
 
-const news = newsJson as News[];
 const stepCount = steps.filter((s) => !s.optional).length;
 const blueprintCount = visibleItems.filter((i) => (i.unlock && i.unlock.value > 0) || i.unlocks).length;
 const SECTIONS = [
@@ -45,6 +40,7 @@ const formatDate = (iso: string) =>
   new Date(iso).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
 
 export default function Home() {
+    const news = useLatestNews(newsJson as News[]);
   return (
     <div className="home">
       <section className="home__hero">
